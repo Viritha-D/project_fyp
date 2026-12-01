@@ -1,0 +1,1550 @@
+{
+ "about": "Development queries (queries_v2), regenerated with frozen rank_batch / rank_batch_v23. Selection set: lambda and the trigger threshold 0.0134 were chosen on it.",
+ "n": 55,
+ "top5_mismatches_vs_saved_results": {
+  "stacked_top5": 0,
+  "blend_top5": 0
+ },
+ "rows": [
+  {
+   "query_id": "Q01",
+   "group": "vague",
+   "query_text": "what are the 'standard' test problems for multi objective stuff",
+   "blend": {
+    "p1": 0.1807794186592013,
+    "margin": 0.0500548564413166,
+    "entropy5": 1.573093733202628,
+    "agree": 1.0,
+    "n_cands": 26.0,
+    "log_len": 2.3978952727983707,
+    "stacked_p1": 0.1807794186592013,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.1807794186592013,
+    "margin": 0.041224806643158585,
+    "entropy5": 1.573093733202628,
+    "agree": 1.0,
+    "n_cands": 26.0,
+    "log_len": 2.3978952727983707,
+    "stacked_p1": 0.1807794186592013,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q02",
+   "group": "continuous single-objective",
+   "query_text": "want to compare against this years single objective competition winners on the same functions, 10D and 20D, bound constrained. which is the newest set?",
+   "blend": {
+    "p1": 0.14740631053219388,
+    "margin": -0.0754049853681647,
+    "entropy5": 1.522649217953302,
+    "agree": 2.0,
+    "n_cands": 24.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.22281129590035859,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.22281129590035859,
+    "margin": 0.0754049853681647,
+    "entropy5": 1.522649217953302,
+    "agree": 0.0,
+    "n_cands": 24.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.22281129590035859,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q03",
+   "group": "vague",
+   "query_text": "i have a fitness function from a simulator that takes ~2 min per eval. what should i even test on first",
+   "blend": {
+    "p1": 0.006052938432762458,
+    "margin": -0.00639163759695419,
+    "entropy5": 1.5802278481773824,
+    "agree": 0.0,
+    "n_cands": 27.0,
+    "log_len": 3.091042453358316,
+    "stacked_p1": 0.044843740289803924,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.044843740289803924,
+    "margin": 0.013918885838576856,
+    "entropy5": 1.5802278481773824,
+    "agree": 0.0,
+    "n_cands": 27.0,
+    "log_len": 3.091042453358316,
+    "stacked_p1": 0.044843740289803924,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q04",
+   "group": "multi-objective",
+   "query_text": "my MOEA is for dynamic problems, the pareto front moves every 10 generations or so. need standard dynamic multi-objective test problems",
+   "blend": {
+    "p1": 0.06838825791671438,
+    "margin": 0.039861172016952745,
+    "entropy5": 1.536496318716048,
+    "agree": 3.0,
+    "n_cands": 27.0,
+    "log_len": 3.091042453358316,
+    "stacked_p1": 0.1281025756975931,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.1281025756975931,
+    "margin": 0.029116793589731932,
+    "entropy5": 1.536496318716048,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 3.091042453358316,
+    "stacked_p1": 0.1281025756975931,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q05",
+   "group": "combinatorial",
+   "query_text": "my TSP heuristic should scale to really large instances, 10k+ cities, some clustered. which instance libraries have that with best known tours",
+   "blend": {
+    "p1": 0.05749684751137215,
+    "margin": 0.024590265285438666,
+    "entropy5": 1.5849021050379175,
+    "agree": 2.0,
+    "n_cands": 23.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.05749684751137215,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.05749684751137215,
+    "margin": 0.01289868777953395,
+    "entropy5": 1.5849021050379175,
+    "agree": 2.0,
+    "n_cands": 23.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.05749684751137215,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q06",
+   "group": "machine learning",
+   "query_text": "evolving boolean programs / classifier systems on tasks where address bits select one data bit, or where the output depends on whether the number of ones is odd or even",
+   "blend": {
+    "p1": 0.011635523189408931,
+    "margin": -0.002808097258258759,
+    "entropy5": 1.3624200577067027,
+    "agree": 2.0,
+    "n_cands": 29.0,
+    "log_len": 3.4339872044851463,
+    "stacked_p1": 0.07295762522580877,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.07295762522580877,
+    "margin": 0.043316604438504124,
+    "entropy5": 1.3624200577067027,
+    "agree": 0.0,
+    "n_cands": 29.0,
+    "log_len": 3.4339872044851463,
+    "stacked_p1": 0.07295762522580877,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q07",
+   "group": "combinatorial",
+   "query_text": "road salting / waste collection type routing where the demand is on the streets not on nodes, and the demands are uncertain",
+   "blend": {
+    "p1": 0.07579554670134601,
+    "margin": 0.07084841928671848,
+    "entropy5": 1.1877653893220301,
+    "agree": 1.0,
+    "n_cands": 25.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.07579554670134601,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.07579554670134601,
+    "margin": 0.0515167824023087,
+    "entropy5": 1.1877653893220301,
+    "agree": 1.0,
+    "n_cands": 25.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.07579554670134601,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q08",
+   "group": "control / RL",
+   "query_text": "procedural content generation, evolving levels for 2D platformer games and dungeons for adventure games, judged by playability",
+   "blend": {
+    "p1": 0.08872152998997775,
+    "margin": 0.06260123158193841,
+    "entropy5": 1.3975900541089532,
+    "agree": 2.0,
+    "n_cands": 24.0,
+    "log_len": 2.8903717578961645,
+    "stacked_p1": 0.08872152998997775,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.08872152998997775,
+    "margin": 0.06260123158193841,
+    "entropy5": 1.3975900541089532,
+    "agree": 2.0,
+    "n_cands": 24.0,
+    "log_len": 2.8903717578961645,
+    "stacked_p1": 0.08872152998997775,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q09",
+   "group": "continuous single-objective",
+   "query_text": "looking for functions with big flat plateaus where fitness only changes in steps, so small moves dont change anything at all. 10 to 30 variables is fine",
+   "blend": {
+    "p1": 0.08607685319252113,
+    "margin": 0.028414779888850973,
+    "entropy5": 1.596056071565255,
+    "agree": 0.0,
+    "n_cands": 26.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.08607685319252113,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.08607685319252113,
+    "margin": 0.018875879991255562,
+    "entropy5": 1.596056071565255,
+    "agree": 0.0,
+    "n_cands": 26.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.08607685319252113,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q10",
+   "group": "multi-objective",
+   "query_text": "structural optimisation with two objectives, min weight and min displacement for truss structures. which test cases are common",
+   "blend": {
+    "p1": 0.0325243189218288,
+    "margin": 0.004740591193434812,
+    "entropy5": 1.5683292590478728,
+    "agree": 1.0,
+    "n_cands": 26.0,
+    "log_len": 2.9444389791664403,
+    "stacked_p1": 0.0690242776442256,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.0690242776442256,
+    "margin": 0.017046028698390656,
+    "entropy5": 1.5683292590478728,
+    "agree": 0.0,
+    "n_cands": 26.0,
+    "log_len": 2.9444389791664403,
+    "stacked_p1": 0.0690242776442256,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q11",
+   "group": "multi-objective",
+   "query_text": "my constraint handling for MOEAs needs problems where infeasible barriers sit right in front of the true front. two objectives, maybe 15 vars",
+   "blend": {
+    "p1": 0.3621712182602348,
+    "margin": 0.337539510532029,
+    "entropy5": 1.3647811029622794,
+    "agree": 4.0,
+    "n_cands": 25.0,
+    "log_len": 3.1780538303479458,
+    "stacked_p1": 0.3621712182602348,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.3621712182602348,
+    "margin": 0.23665154155623097,
+    "entropy5": 1.3647811029622794,
+    "agree": 4.0,
+    "n_cands": 25.0,
+    "log_len": 3.1780538303479458,
+    "stacked_p1": 0.3621712182602348,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q12",
+   "group": "multi-objective",
+   "query_text": "scheduling with two objectives, makespan and total energy (or tardiness) on a flow line. need bi-objective instances",
+   "blend": {
+    "p1": 0.05854132662309104,
+    "margin": 0.04124627537295352,
+    "entropy5": 1.4581158980925697,
+    "agree": 1.0,
+    "n_cands": 28.0,
+    "log_len": 2.8903717578961645,
+    "stacked_p1": 0.11968663577419957,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.11968663577419957,
+    "margin": 0.0008291809346142182,
+    "entropy5": 1.4581158980925697,
+    "agree": 0.0,
+    "n_cands": 28.0,
+    "log_len": 2.8903717578961645,
+    "stacked_p1": 0.11968663577419957,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q13",
+   "group": "multi-objective",
+   "query_text": "is there a tunable multi objective problem on bit strings where i can control how correlated the objectives are and how rugged each one is?",
+   "blend": {
+    "p1": 0.04213218174142304,
+    "margin": 0.018263599325315755,
+    "entropy5": 1.592948921856702,
+    "agree": 1.0,
+    "n_cands": 27.0,
+    "log_len": 3.258096538021482,
+    "stacked_p1": 0.061444587825253055,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.061444587825253055,
+    "margin": 0.014756130877944348,
+    "entropy5": 1.592948921856702,
+    "agree": 0.0,
+    "n_cands": 27.0,
+    "log_len": 3.258096538021482,
+    "stacked_p1": 0.061444587825253055,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q14",
+   "group": "continuous single-objective",
+   "query_text": "Im benchmarking a SHADE variant on a competition style testbed, 30 functions, 10/30/50/100 dimesions and a budget of 10000*D evals. what set matches that setup?",
+   "blend": {
+    "p1": 0.05111872839023108,
+    "margin": 0.021949966643616703,
+    "entropy5": 1.4290787918044388,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 3.258096538021482,
+    "stacked_p1": 0.13923421489607093,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.13923421489607093,
+    "margin": 0.08811548650583986,
+    "entropy5": 1.4290787918044388,
+    "agree": 0.0,
+    "n_cands": 27.0,
+    "log_len": 3.258096538021482,
+    "stacked_p1": 0.13923421489607093,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q15",
+   "group": "multi-objective",
+   "query_text": "many-objective, 8 to 15 obj, with a few hundred decision variables. my algorithm uses variable grouping. what test problems scale like that",
+   "blend": {
+    "p1": 0.0738780907498239,
+    "margin": 0.03953656382756773,
+    "entropy5": 1.4559722093125869,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.12200287057176556,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.12200287057176556,
+    "margin": 0.0257512710832091,
+    "entropy5": 1.4559722093125869,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.12200287057176556,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q16",
+   "group": "machine learning",
+   "query_text": "doing GP symbolic regression and want ground-truth physics style equations so i can check if it recovers the exact formula",
+   "blend": {
+    "p1": 0.012183481168349336,
+    "margin": -0.00026848212662462963,
+    "entropy5": 1.566364411255615,
+    "agree": 2.0,
+    "n_cands": 29.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.03250626711300503,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.03250626711300503,
+    "margin": 0.0051540640442981275,
+    "entropy5": 1.566364411255615,
+    "agree": 0.0,
+    "n_cands": 29.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.03250626711300503,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q17",
+   "group": "machine learning",
+   "query_text": "Im evolving models to predict house prices and concrete compressive strength, small regression datasets. what do others report on",
+   "blend": {
+    "p1": 0.10133923608113597,
+    "margin": 0.04584852880969617,
+    "entropy5": 1.488103649477392,
+    "agree": 1.0,
+    "n_cands": 27.0,
+    "log_len": 2.995732273553991,
+    "stacked_p1": 0.10133923608113597,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.10133923608113597,
+    "margin": 0.04584852880969617,
+    "entropy5": 1.488103649477392,
+    "agree": 1.0,
+    "n_cands": 27.0,
+    "log_len": 2.995732273553991,
+    "stacked_p1": 0.10133923608113597,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q18",
+   "group": "combinatorial",
+   "query_text": "trying to colour graphs with as few colours as possible using a hybrid GA. need standard graph instances, some random some structured",
+   "blend": {
+    "p1": 0.024935784018937184,
+    "margin": -0.03736171822072831,
+    "entropy5": 1.4512109478193758,
+    "agree": 1.0,
+    "n_cands": 25.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.07623897282849083,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.07623897282849083,
+    "margin": 0.013941470588825333,
+    "entropy5": 1.4512109478193758,
+    "agree": 0.0,
+    "n_cands": 25.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.07623897282849083,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q19",
+   "group": "combinatorial",
+   "query_text": "need instances for ordering the rows/cols of a matrix to maximise the sum above the diagonal. sizes 50 to 250",
+   "blend": {
+    "p1": 0.03989269839942879,
+    "margin": 0.026401147131505057,
+    "entropy5": 1.5511239887612325,
+    "agree": 1.0,
+    "n_cands": 22.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.03989269839942879,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.03989269839942879,
+    "margin": 0.010476519712848353,
+    "entropy5": 1.5511239887612325,
+    "agree": 1.0,
+    "n_cands": 22.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.03989269839942879,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q20",
+   "group": "multi-objective",
+   "query_text": "teaching NSGA-II vs MOEA/D in a lab session, need really simple bi-objective problems with 1 or 2 variables so we can plot both spaces",
+   "blend": {
+    "p1": 0.3154037258436001,
+    "margin": 0.29935000475137424,
+    "entropy5": 1.1755817279842828,
+    "agree": 1.0,
+    "n_cands": 25.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.3154037258436001,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.3154037258436001,
+    "margin": 0.23096582381033245,
+    "entropy5": 1.1755817279842828,
+    "agree": 1.0,
+    "n_cands": 25.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.3154037258436001,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q21",
+   "group": "combinatorial",
+   "query_text": "uni course timetabling: rooms, periods, curricula, soft constraints for student clashes. what instance sets are used in papers?",
+   "blend": {
+    "p1": 0.17182113723868422,
+    "margin": 0.16961226776078614,
+    "entropy5": 1.1877421066526281,
+    "agree": 3.0,
+    "n_cands": 26.0,
+    "log_len": 2.9444389791664403,
+    "stacked_p1": 0.17182113723868422,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.17182113723868422,
+    "margin": 0.1380452493186828,
+    "entropy5": 1.1877421066526281,
+    "agree": 3.0,
+    "n_cands": 26.0,
+    "log_len": 2.9444389791664403,
+    "stacked_p1": 0.17182113723868422,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q22",
+   "group": "machine learning",
+   "query_text": "feature selection on EEG signals for classifying seizures / mental states, lots of channels and only a few subjects",
+   "blend": {
+    "p1": 0.19512890081305678,
+    "margin": 0.07823218297124612,
+    "entropy5": 1.4097398842737112,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 2.995732273553991,
+    "stacked_p1": 0.19512890081305678,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.19512890081305678,
+    "margin": 0.07823218297124612,
+    "entropy5": 1.4097398842737112,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 2.995732273553991,
+    "stacked_p1": 0.19512890081305678,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q23",
+   "group": "vague",
+   "query_text": "my problem is kind of like scheduling but not exactly sure which type tbh",
+   "blend": {
+    "p1": 0.029230929322580024,
+    "margin": -0.012725403686337459,
+    "entropy5": 1.5498571057872408,
+    "agree": 1.0,
+    "n_cands": 26.0,
+    "log_len": 2.70805020110221,
+    "stacked_p1": 0.06566965980912856,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.06566965980912856,
+    "margin": 0.023713326800211078,
+    "entropy5": 1.5498571057872408,
+    "agree": 0.0,
+    "n_cands": 26.0,
+    "log_len": 2.70805020110221,
+    "stacked_p1": 0.06566965980912856,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q24",
+   "group": "continuous single-objective",
+   "query_text": "Is there a test set where the goal is to hit the optimum to like 10 correct digits on a few really hard functions? want to see how far my DE can push accuracy",
+   "blend": {
+    "p1": 0.06674614817887589,
+    "margin": 0.05532725836741537,
+    "entropy5": 1.4999131345596879,
+    "agree": 1.0,
+    "n_cands": 26.0,
+    "log_len": 3.5553480614894135,
+    "stacked_p1": 0.06674614817887589,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.06674614817887589,
+    "margin": 0.038661902324725585,
+    "entropy5": 1.4999131345596879,
+    "agree": 1.0,
+    "n_cands": 26.0,
+    "log_len": 3.5553480614894135,
+    "stacked_p1": 0.06674614817887589,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q25",
+   "group": "continuous single-objective",
+   "query_text": "made a new grey wolf style optimizer and my supervisor wants the usual classic test functions, the smooth bowl one plus a couple of multimodal ones, all at 30 dims. which ones should i include",
+   "blend": {
+    "p1": 0.09297732640394592,
+    "margin": -0.006782323833737683,
+    "entropy5": 1.529834860485593,
+    "agree": 1.0,
+    "n_cands": 27.0,
+    "log_len": 3.58351893845611,
+    "stacked_p1": 0.0997596502376836,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.0997596502376836,
+    "margin": 0.006782323833737683,
+    "entropy5": 1.529834860485593,
+    "agree": 1.0,
+    "n_cands": 27.0,
+    "log_len": 3.58351893845611,
+    "stacked_p1": 0.0997596502376836,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q26",
+   "group": "control / RL",
+   "query_text": "sparse reward control: an underpowered car stuck in a valley that has to rock back and forth to get up the hill. both continuous and discrete versions",
+   "blend": {
+    "p1": 0.0413835652786807,
+    "margin": 0.024494278047147433,
+    "entropy5": 1.5998783490637347,
+    "agree": 1.0,
+    "n_cands": 30.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.0449059231427864,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.0449059231427864,
+    "margin": 0.0035223578641057005,
+    "entropy5": 1.5998783490637347,
+    "agree": 1.0,
+    "n_cands": 30.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.0449059231427864,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q27",
+   "group": "machine learning",
+   "query_text": "tuning the number of clusters and the fuzzifier for fuzzy c-means with PSO, which data do people test this on?",
+   "blend": {
+    "p1": 0.05746762089655261,
+    "margin": 0.03742500156905004,
+    "entropy5": 1.5489046477880475,
+    "agree": 3.0,
+    "n_cands": 29.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.05746762089655261,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.05746762089655261,
+    "margin": 0.021461388114901885,
+    "entropy5": 1.5489046477880475,
+    "agree": 3.0,
+    "n_cands": 29.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.05746762089655261,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q28",
+   "group": "machine learning",
+   "query_text": "using an EA to tune echo state networks for predicting a chaotic time series generated by a delay differential equation",
+   "blend": {
+    "p1": 0.11841625741664558,
+    "margin": 0.10652207325005095,
+    "entropy5": 1.0419933696004657,
+    "agree": 3.0,
+    "n_cands": 27.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.11841625741664558,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.11841625741664558,
+    "margin": 0.09984460353816108,
+    "entropy5": 1.0419933696004657,
+    "agree": 3.0,
+    "n_cands": 27.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.11841625741664558,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q29",
+   "group": "continuous single-objective",
+   "query_text": "need a really rugged 2-d function with deep local minima everywhere and the global min sitting near the boundry, for stress testing my PSO",
+   "blend": {
+    "p1": 0.09957037141140368,
+    "margin": 0.09460351994923501,
+    "entropy5": 1.5716957925063921,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.09957037141140368,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.09957037141140368,
+    "margin": 0.007085053549439904,
+    "entropy5": 1.5716957925063921,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.09957037141140368,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q30",
+   "group": "control / RL",
+   "query_text": "small grid world with slippery tiles where the agent has to reach the goal without falling in holes. testing neuroevolution with tiny networks",
+   "blend": {
+    "p1": 0.013981144677135432,
+    "margin": 0.004889223859219612,
+    "entropy5": 1.5860793477159008,
+    "agree": 1.0,
+    "n_cands": 29.0,
+    "log_len": 3.1780538303479458,
+    "stacked_p1": 0.027457422304445474,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.027457422304445474,
+    "margin": 0.003052562092975133,
+    "entropy5": 1.5860793477159008,
+    "agree": 0.0,
+    "n_cands": 29.0,
+    "log_len": 3.1780538303479458,
+    "stacked_p1": 0.027457422304445474,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q31",
+   "group": "continuous single-objective",
+   "query_text": "Need multimodal functions with lots of local optima but basically no global structure (no overall funnel), so restarts actually matter. 10-50 dims",
+   "blend": {
+    "p1": 0.5014103152410521,
+    "margin": 0.32261676748483786,
+    "entropy5": 1.2262762132176235,
+    "agree": 2.0,
+    "n_cands": 26.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.5014103152410521,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.5014103152410521,
+    "margin": 0.32261676748483786,
+    "entropy5": 1.2262762132176235,
+    "agree": 2.0,
+    "n_cands": 26.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.5014103152410521,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q32",
+   "group": "multi-objective",
+   "query_text": "wind farm design: maximise energy but also minimise cable cost, plus layout constraints for the turbines. is there any benchmark for this or is everyone using thier own setup",
+   "blend": {
+    "p1": 0.09096530625114771,
+    "margin": 0.046717745603008544,
+    "entropy5": 1.5451087110566617,
+    "agree": 3.0,
+    "n_cands": 27.0,
+    "log_len": 3.4011973816621555,
+    "stacked_p1": 0.09096530625114771,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.09096530625114771,
+    "margin": 0.011639909096871306,
+    "entropy5": 1.5451087110566617,
+    "agree": 3.0,
+    "n_cands": 27.0,
+    "log_len": 3.4011973816621555,
+    "stacked_p1": 0.09096530625114771,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q33",
+   "group": "combinatorial",
+   "query_text": "choosing which places to visit to collect the most score within a fixed travel time budget, some versions with time windows. hundreds of nodes",
+   "blend": {
+    "p1": 0.01574666602997107,
+    "margin": 0.0069334765594123784,
+    "entropy5": 1.5880667195384381,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.027528938532469543,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.027528938532469543,
+    "margin": 0.00601974246948957,
+    "entropy5": 1.5880667195384381,
+    "agree": 0.0,
+    "n_cands": 27.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.027528938532469543,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q34",
+   "group": "combinatorial",
+   "query_text": "finding ground states of spin glasses / max-cut on graphs with a GA, need instance sets where the optimum is known",
+   "blend": {
+    "p1": 0.015356128183228094,
+    "margin": 0.0041816398905407375,
+    "entropy5": 1.4679345207324026,
+    "agree": 1.0,
+    "n_cands": 29.0,
+    "log_len": 3.091042453358316,
+    "stacked_p1": 0.06668185255236281,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.06668185255236281,
+    "margin": 0.0024034840441625877,
+    "entropy5": 1.4679345207324026,
+    "agree": 1.0,
+    "n_cands": 29.0,
+    "log_len": 3.091042453358316,
+    "stacked_p1": 0.06668185255236281,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q35",
+   "group": "machine learning",
+   "query_text": "tuning SVM C and gamma with DE on small classic tabular classification sets (150 to 1000 rows, few features). which ones are commonly used",
+   "blend": {
+    "p1": 0.08317537670084431,
+    "margin": 0.05637943033794385,
+    "entropy5": 1.4514877218278437,
+    "agree": 2.0,
+    "n_cands": 28.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.08317537670084431,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.08317537670084431,
+    "margin": 0.04405310517143656,
+    "entropy5": 1.4514877218278437,
+    "agree": 2.0,
+    "n_cands": 28.0,
+    "log_len": 3.2188758248682006,
+    "stacked_p1": 0.08317537670084431,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q36",
+   "group": "machine learning",
+   "query_text": "multi-objective NAS for phones, accuracy vs latency for a mobile style network. which search spaces / benchmarks get used",
+   "blend": {
+    "p1": 0.03709036515186971,
+    "margin": 0.0070196483871942175,
+    "entropy5": 1.5838428268359355,
+    "agree": 2.0,
+    "n_cands": 26.0,
+    "log_len": 2.995732273553991,
+    "stacked_p1": 0.06531844420890487,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.06531844420890487,
+    "margin": 0.02139772834138501,
+    "entropy5": 1.5838428268359355,
+    "agree": 0.0,
+    "n_cands": 26.0,
+    "log_len": 2.995732273553991,
+    "stacked_p1": 0.06531844420890487,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q37",
+   "group": "machine learning",
+   "query_text": "GP for predicting molecule properties like solubility, hydration free energy and lipophilicity from descriptors",
+   "blend": {
+    "p1": 0.025481437725907864,
+    "margin": 0.005230988317798987,
+    "entropy5": 1.5168065948771157,
+    "agree": 0.0,
+    "n_cands": 30.0,
+    "log_len": 2.70805020110221,
+    "stacked_p1": 0.05012790030086652,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.05012790030086652,
+    "margin": 0.024646462574958658,
+    "entropy5": 1.5168065948771157,
+    "agree": 0.0,
+    "n_cands": 30.0,
+    "log_len": 2.70805020110221,
+    "stacked_p1": 0.05012790030086652,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q38",
+   "group": "multi-objective",
+   "query_text": "Want to show my MOEA on a couple of real engineering problems with 3 objectives, like car side impact or gear train design, not just toy functions",
+   "blend": {
+    "p1": 0.042705874536147194,
+    "margin": 0.007915352961310781,
+    "entropy5": 1.6026370821037017,
+    "agree": 2.0,
+    "n_cands": 28.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.042705874536147194,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.042705874536147194,
+    "margin": 0.000627081417378654,
+    "entropy5": 1.6026370821037017,
+    "agree": 2.0,
+    "n_cands": 28.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.042705874536147194,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q39",
+   "group": "vague",
+   "query_text": "need benchmarks for my GA asap, paper deadline is friday. what do people use??",
+   "blend": {
+    "p1": 0.02081499862064331,
+    "margin": -0.0032487931193162095,
+    "entropy5": 1.5784458074380643,
+    "agree": 1.0,
+    "n_cands": 29.0,
+    "log_len": 2.70805020110221,
+    "stacked_p1": 0.03889313743132516,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.03889313743132516,
+    "margin": 0.009151015711900124,
+    "entropy5": 1.5784458074380643,
+    "agree": 0.0,
+    "n_cands": 29.0,
+    "log_len": 2.70805020110221,
+    "stacked_p1": 0.03889313743132516,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q40",
+   "group": "combinatorial",
+   "query_text": "electric delivery vans that have to stop at charging stations, customers have time windows. benchmarks for that??",
+   "blend": {
+    "p1": 0.050335428821143106,
+    "margin": 0.018987370719679125,
+    "entropy5": 1.5806626188385648,
+    "agree": 2.0,
+    "n_cands": 23.0,
+    "log_len": 2.8903717578961645,
+    "stacked_p1": 0.050335428821143106,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.050335428821143106,
+    "margin": 0.01555708781146873,
+    "entropy5": 1.5806626188385648,
+    "agree": 2.0,
+    "n_cands": 23.0,
+    "log_len": 2.8903717578961645,
+    "stacked_p1": 0.050335428821143106,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q41",
+   "group": "continuous single-objective",
+   "query_text": "which function sets have 'hybrid' functions, where the variables get split into groups and each group goes through a different basic function? 10 and 20 dimensions mostly",
+   "blend": {
+    "p1": 0.6940302623439996,
+    "margin": 0.5949230970654564,
+    "entropy5": 1.0619755953699075,
+    "agree": 2.0,
+    "n_cands": 21.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.6940302623439996,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.6940302623439996,
+    "margin": 0.5949230970654564,
+    "entropy5": 1.0619755953699075,
+    "agree": 2.0,
+    "n_cands": 21.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.6940302623439996,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q42",
+   "group": "continuous single-objective",
+   "query_text": "my ES uses a covariance update and i want functions with a sharp ridge, or where one direction is way steeper than the others. around 10-20 variables",
+   "blend": {
+    "p1": 0.3638149292867694,
+    "margin": 0.3348062910022346,
+    "entropy5": 1.1080477006082095,
+    "agree": 1.0,
+    "n_cands": 26.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.3638149292867694,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.3638149292867694,
+    "margin": 0.2888030808449497,
+    "entropy5": 1.1080477006082095,
+    "agree": 1.0,
+    "n_cands": 26.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.3638149292867694,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q43",
+   "group": "combinatorial",
+   "query_text": "multi constraint knapsack, 5 to 30 constraints and 100-500 items, i need the standard hard instances",
+   "blend": {
+    "p1": 0.09614323147426415,
+    "margin": 0.012471336580543058,
+    "entropy5": 1.5646241740118363,
+    "agree": 1.0,
+    "n_cands": 23.0,
+    "log_len": 2.833213344056216,
+    "stacked_p1": 0.10934060860167184,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.10934060860167184,
+    "margin": 0.013197377127407692,
+    "entropy5": 1.5646241740118363,
+    "agree": 0.0,
+    "n_cands": 23.0,
+    "log_len": 2.833213344056216,
+    "stacked_p1": 0.10934060860167184,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q44",
+   "group": "control / RL",
+   "query_text": "I want to scale evolution strategies to a full human-like body learning to walk in a GPU accelerated physics sim, millions of steps. which tasks are standard",
+   "blend": {
+    "p1": 0.0056207982015322195,
+    "margin": -0.00170709396784933,
+    "entropy5": 1.603245480464825,
+    "agree": 0.0,
+    "n_cands": 29.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.02761859686486766,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.02761859686486766,
+    "margin": 0.0009330862319151291,
+    "entropy5": 1.603245480464825,
+    "agree": 0.0,
+    "n_cands": 29.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.02761859686486766,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q45",
+   "group": "multi-objective",
+   "query_text": "3 objective problems where the front has gaps (disconected pieces), around 10 decision varibles. what do ppl use",
+   "blend": {
+    "p1": 0.22122945256960963,
+    "margin": 0.19338055474101903,
+    "entropy5": 1.2306476257280952,
+    "agree": 0.0,
+    "n_cands": 25.0,
+    "log_len": 2.9444389791664403,
+    "stacked_p1": 0.22122945256960963,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.22122945256960963,
+    "margin": 0.013907932331111789,
+    "entropy5": 1.2306476257280952,
+    "agree": 0.0,
+    "n_cands": 25.0,
+    "log_len": 2.9444389791664403,
+    "stacked_p1": 0.22122945256960963,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q46",
+   "group": "combinatorial",
+   "query_text": "project scheduling where tasks need workers with specific skills and resources are limited, minimise makespan. what instances do people use",
+   "blend": {
+    "p1": 0.08256546066443941,
+    "margin": 0.0032108397010207484,
+    "entropy5": 1.5009583527584311,
+    "agree": 2.0,
+    "n_cands": 24.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.08256546066443941,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.08256546066443941,
+    "margin": 0.0032108397010207484,
+    "entropy5": 1.5009583527584311,
+    "agree": 2.0,
+    "n_cands": 24.0,
+    "log_len": 3.044522437723423,
+    "stacked_p1": 0.08256546066443941,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q47",
+   "group": "continuous single-objective",
+   "query_text": "my operator works coordinate by coordinate and i suspect it breaks when the problem is rotated / non-separable. need functions that come in both separable and rotated versions, 20-40D",
+   "blend": {
+    "p1": 0.39559339495995516,
+    "margin": 0.27610546060641383,
+    "entropy5": 1.4313121149092491,
+    "agree": 1.0,
+    "n_cands": 22.0,
+    "log_len": 3.4011973816621555,
+    "stacked_p1": 0.39559339495995516,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.39559339495995516,
+    "margin": 0.14916081374983856,
+    "entropy5": 1.4313121149092491,
+    "agree": 1.0,
+    "n_cands": 22.0,
+    "log_len": 3.4011973816621555,
+    "stacked_p1": 0.39559339495995516,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q48",
+   "group": "continuous single-objective",
+   "query_text": "are there real-world single objective problems people use instead of math functions? stuff like parameter estimation for frequency modulated sound waves or radar code design, bound constrained",
+   "blend": {
+    "p1": 0.13718151664650874,
+    "margin": -0.07483139233294589,
+    "entropy5": 1.4519398990950343,
+    "agree": 2.0,
+    "n_cands": 25.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.21201290897945463,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.21201290897945463,
+    "margin": 0.07483139233294589,
+    "entropy5": 1.4519398990950343,
+    "agree": 0.0,
+    "n_cands": 25.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.21201290897945463,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": true
+  },
+  {
+   "query_id": "Q49",
+   "group": "control / RL",
+   "query_text": "control of a planar robot arm with lots of redundant joints, reaching targets with smooth joint angles, in a quality diversity setting",
+   "blend": {
+    "p1": 0.06072211997260171,
+    "margin": 0.02393592310073637,
+    "entropy5": 1.5519661829714118,
+    "agree": 3.0,
+    "n_cands": 29.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.06072211997260171,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.06072211997260171,
+    "margin": 0.02393592310073637,
+    "entropy5": 1.5519661829714118,
+    "agree": 3.0,
+    "n_cands": 29.0,
+    "log_len": 3.1354942159291497,
+    "stacked_p1": 0.06072211997260171,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q50",
+   "group": "machine learning",
+   "query_text": "evolving CNN architectures but i only have one GPU, so im using small 28x28 grayscale images of clothing items. what benchmarks match that",
+   "blend": {
+    "p1": 0.025356346232577875,
+    "margin": 0.006196809726098821,
+    "entropy5": 1.5976470555101379,
+    "agree": 2.0,
+    "n_cands": 27.0,
+    "log_len": 3.1780538303479458,
+    "stacked_p1": 0.028210221798739533,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.028210221798739533,
+    "margin": 0.000949830707027071,
+    "entropy5": 1.5976470555101379,
+    "agree": 0.0,
+    "n_cands": 27.0,
+    "log_len": 3.1780538303479458,
+    "stacked_p1": 0.028210221798739533,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q51",
+   "group": "continuous single-objective",
+   "query_text": "my problem is half binary variables and half real ones. is there a simple test function that mixes a bit counting part with a smooth continuous part?",
+   "blend": {
+    "p1": 0.012800614426241738,
+    "margin": 0.0036251626209945903,
+    "entropy5": 1.568649501028276,
+    "agree": 0.0,
+    "n_cands": 27.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.03968550222558833,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.03968550222558833,
+    "margin": 0.005593227798062594,
+    "entropy5": 1.568649501028276,
+    "agree": 0.0,
+    "n_cands": 27.0,
+    "log_len": 3.332204510175204,
+    "stacked_p1": 0.03968550222558833,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q52",
+   "group": "vague",
+   "query_text": "is TSPLIB still the thing people use or is there something newer",
+   "blend": {
+    "p1": 0.07688092102775618,
+    "margin": 0.06310730678039148,
+    "entropy5": 1.3500308743612492,
+    "agree": 1.0,
+    "n_cands": 27.0,
+    "log_len": 2.5649493574615367,
+    "stacked_p1": 0.07688092102775618,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.07688092102775618,
+    "margin": 0.05416522719079679,
+    "entropy5": 1.3500308743612492,
+    "agree": 1.0,
+    "n_cands": 27.0,
+    "log_len": 2.5649493574615367,
+    "stacked_p1": 0.07688092102775618,
+    "hit1": 1,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q53",
+   "group": "continuous single-objective",
+   "query_text": "I want to compare with numbers from older papers that used a 25 function test set at 30 and 50D where one of the functions has noise added. which one is that",
+   "blend": {
+    "p1": 0.12492539681996222,
+    "margin": 0.04835221080220625,
+    "entropy5": 1.5570524287579108,
+    "agree": 2.0,
+    "n_cands": 24.0,
+    "log_len": 3.4965075614664802,
+    "stacked_p1": 0.12492539681996222,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.12492539681996222,
+    "margin": 0.030949275883169272,
+    "entropy5": 1.5570524287579108,
+    "agree": 2.0,
+    "n_cands": 24.0,
+    "log_len": 3.4965075614664802,
+    "stacked_p1": 0.12492539681996222,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q54",
+   "group": "continuous single-objective",
+   "query_text": "Im doing bayesian optimisation style comparisons with a tiny budget (around 100-200 evals) and low dimension, 2 to 6. which test functions are standard for that",
+   "blend": {
+    "p1": 0.0798839087660232,
+    "margin": 0.04510016897148816,
+    "entropy5": 1.5085160271557825,
+    "agree": 0.0,
+    "n_cands": 28.0,
+    "log_len": 3.295836866004329,
+    "stacked_p1": 0.0798839087660232,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "stacked": {
+    "p1": 0.0798839087660232,
+    "margin": 0.04510016897148816,
+    "entropy5": 1.5085160271557825,
+    "agree": 0.0,
+    "n_cands": 28.0,
+    "log_len": 3.295836866004329,
+    "stacked_p1": 0.0798839087660232,
+    "hit1": 0,
+    "hit5": 1
+   },
+   "feature_conflict": false
+  },
+  {
+   "query_id": "Q55",
+   "group": "continuous single-objective",
+   "query_text": "For a teaching demo I want cheap 2D functions that look nice on contour plots so students can watch the population move around. few local minima, nothing crazy.",
+   "blend": {
+    "p1": 0.007694860420876288,
+    "margin": -8.176914408379761e-05,
+    "entropy5": 1.5878951446613851,
+    "agree": 2.0,
+    "n_cands": 26.0,
+    "log_len": 3.367295829986474,
+    "stacked_p1": 0.03982759988602035,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "stacked": {
+    "p1": 0.03982759988602035,
+    "margin": 0.00221382960546581,
+    "entropy5": 1.5878951446613851,
+    "agree": 0.0,
+    "n_cands": 26.0,
+    "log_len": 3.367295829986474,
+    "stacked_p1": 0.03982759988602035,
+    "hit1": 0,
+    "hit5": 0
+   },
+   "feature_conflict": false
+  }
+ ]
+}
