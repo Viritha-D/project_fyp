@@ -1,2 +1,2 @@
-"""v2.4 query normalisation (Step 1, experimental). Not used by the app or by v2.3."""
-from .core import VERSION, Normalised, glossary_sha256, normalise  # noqa: F401
+"""v2.4 query normalisation (experimental; Step 1b redesign). Not used by the app or by v2.3."""
+from .core import VERSION, Normalised, base_forms, glossary_sha256, normalise, rule_sha256  # noqa: F401
