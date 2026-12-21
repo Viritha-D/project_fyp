@@ -1,0 +1,233 @@
+{
+ "about": "UK/US spelling pairs (Step 1b). Append-only: when one form occurs, the other is appended and both are kept. All draft; Phase 2 (--verified-only) uses only verified pairs.",
+ "pairs": [
+  {
+   "uk": "minimise",
+   "us": "minimize",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "minimised",
+   "us": "minimized",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "minimising",
+   "us": "minimizing",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "minimisation",
+   "us": "minimization",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "maximise",
+   "us": "maximize",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "maximised",
+   "us": "maximized",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "maximising",
+   "us": "maximizing",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "maximisation",
+   "us": "maximization",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "optimise",
+   "us": "optimize",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "optimised",
+   "us": "optimized",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "optimising",
+   "us": "optimizing",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "optimisation",
+   "us": "optimization",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "optimiser",
+   "us": "optimizer",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "optimisers",
+   "us": "optimizers",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "normalise",
+   "us": "normalize",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "normalised",
+   "us": "normalized",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "normalisation",
+   "us": "normalization",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "generalise",
+   "us": "generalize",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "generalisation",
+   "us": "generalization",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "parameterise",
+   "us": "parameterize",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "parameterised",
+   "us": "parameterized",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "randomised",
+   "us": "randomized",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "colour",
+   "us": "color",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "colours",
+   "us": "colors",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "colouring",
+   "us": "coloring",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "behaviour",
+   "us": "behavior",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "neighbour",
+   "us": "neighbor",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "neighbours",
+   "us": "neighbors",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "neighbourhood",
+   "us": "neighborhood",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "modelling",
+   "us": "modeling",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "labelled",
+   "us": "labeled",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "travelling",
+   "us": "traveling",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "analyse",
+   "us": "analyze",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "grey",
+   "us": "gray",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "greyscale",
+   "us": "grayscale",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "centre",
+   "us": "center",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "fibre",
+   "us": "fiber",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  },
+  {
+   "uk": "programme",
+   "us": "program",
+   "status": "draft",
+   "note": "general knowledge (UK/US spelling pair)"
+  }
+ ]
+}

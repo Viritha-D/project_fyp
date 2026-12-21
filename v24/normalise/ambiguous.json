@@ -1,0 +1,62 @@
+{
+ "about": "Ambiguous abbreviations (Step 1b): never auto-expanded; offered as suggestions only. Always applied (a restriction). Classified from general knowledge.",
+ "entries": [
+  {
+   "abbr": "GP",
+   "readings": [
+    "genetic programming",
+    "Gaussian process"
+   ],
+   "status": "draft",
+   "why": "surrogate / Bayesian optimisation contexts use GP for Gaussian process"
+  },
+  {
+   "abbr": "ES",
+   "readings": [
+    "evolution strategy",
+    "early stopping",
+    "expert system"
+   ],
+   "status": "draft",
+   "why": "also a common word in other languages"
+  },
+  {
+   "abbr": "EDA",
+   "readings": [
+    "estimation of distribution algorithm",
+    "exploratory data analysis",
+    "electronic design automation"
+   ],
+   "status": "draft",
+   "why": "several common readings"
+  },
+  {
+   "abbr": "HV",
+   "readings": [
+    "hypervolume",
+    "high voltage"
+   ],
+   "status": "draft",
+   "why": "power-grid applications use HV for high voltage"
+  },
+  {
+   "abbr": "COCO",
+   "readings": [
+    "COCO/BBOB benchmarking platform",
+    "Common Objects in Context image dataset"
+   ],
+   "status": "draft",
+   "why": "machine-learning queries use COCO for the image dataset"
+  },
+  {
+   "abbr": "SAT",
+   "readings": [
+    "boolean satisfiability",
+    "satellite",
+    "exam"
+   ],
+   "status": "draft",
+   "why": "several common readings"
+  }
+ ]
+}

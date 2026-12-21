@@ -1,0 +1,50 @@
+{
+ "about": "Protected technical terms (Step 1b): never changed by the typo rule, whatever the vocabulary says. Always applied (a restriction, so it is safe without review). The last group is the words Step 1 wrongly changed on the dev queries.",
+ "groups": {
+  "evaluation-budget and run terms": [
+   "evals",
+   "eval",
+   "fevals",
+   "feval",
+   "fes",
+   "fe",
+   "nfe",
+   "nfes",
+   "budget",
+   "budgets",
+   "runs",
+   "run",
+   "trials",
+   "trial",
+   "iterations",
+   "iteration",
+   "generations",
+   "generation",
+   "evaluations",
+   "evaluation",
+   "seeds",
+   "seed",
+   "maxfes",
+   "maxevals"
+  ],
+  "dimension terms": [
+   "dim",
+   "dims",
+   "dimension",
+   "dimensions",
+   "dimensional",
+   "d"
+  ],
+  "Step 1 wrong-word list (dev check)": [
+   "evals",
+   "moves",
+   "couple",
+   "deadline",
+   "mental",
+   "adventure",
+   "platformer",
+   "supervisor",
+   "recovers"
+  ]
+ }
+}
