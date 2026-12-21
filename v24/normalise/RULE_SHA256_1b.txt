@@ -1,0 +1,8 @@
+# Step 1b frozen rule, module version v2.4-normalise-0.2; recorded before any Step 1b evaluation
+76105cda3ccb63fcde5cc14f7acc1f8f825b68b428f028dc854c952c14f8ac1e  v24/normalise/core.py
+0b46a63cd2c529dfcec713c2eda695a14e487a53da2a20b3cd2a740fd8f05973  v24/normalise/__init__.py
+dae084fa751b5a5305e141f6fe3d4bd63c09b6c9f99bb920d4254d2e837d3d21  v24/normalise/vocab.json
+a664ac2454c963bfffccbc11a989d5307e8bba852133467993861b2403a0aa79  v24/normalise/variants.json
+858c90b3fbdeb8aeb2220f6d4c7333a5ca1ffe19d7b439b8c429a7ab64fea96f  v24/normalise/protected_terms.json
+1868765048a9fd118b5bccbdcd54f1e83cda019cb9c2464445578ec1d843c063  v24/normalise/ambiguous.json
+7d77273cea71d265a0a64f16a0e9c194577dab250e142b98c4b8fd45b8085f9a  v24/normalise/glossary.json
