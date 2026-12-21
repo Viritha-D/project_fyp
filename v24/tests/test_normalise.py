@@ -1,11 +1,12 @@
-"""Unit tests for the v2.4 query-normalisation module, Step 1b redesign (experimental; not used by the app or v2.3).
+"""Unit tests for the v2.4 query-normalisation module, Step 1c: glossary-driven only, append-only, default OFF.
 Test sentences are written for the tests; none is a development or test query."""
 import json
 import time
 
 import pytest
 
-from normalise import VERSION, base_forms, normalise
+from normalise import VERSION, normalise
+from normalise.core import _resources
 
 SAMPLES = ['benchmarks for TSP with a GA', 'bumpy functions with many local optima, D=30, CEC 2017 F15',
            'multi-objectve probelms with two goals that fight', 'rastrign and schwefel functions',
@@ -13,86 +14,57 @@ SAMPLES = ['benchmarks for TSP with a GA', 'bumpy functions with many local opti
            'MOEA/D vs NSGA-II on DTLZ and WFG', 'which suite should I use for my new algorithm',
            'minimise the colour budget', 'GP symbolic regression that recovers physics']
 
-# Step 1: the 12 wrong replacements on clean development queries (9 distinct words), plus Q16's recovers/recovery.
-STEP1_WRONG = ['moves', 'moves', 'platformer', 'adventure', 'evals', 'evals', 'mental', 'supervisor', 'couple',
-               'couple', 'deadline', 'recovers']
-STEP1_INFLECTIONS = ['winners', 'streets', 'judged', 'strings', 'versions', 'turbines', 'millions', 'workers',
-                     'skills', 'breaks', 'students', 'curricula']
+# Words that earlier versions wrongly rewrote: Step 1's 12 wrong replacements on development queries (9 distinct
+# words) and Step 1b's wrong rewrites on paper-derived queries.
+MUST_STAY = ['developed', 'moves', 'platformer', 'adventure', 'evals', 'mental', 'supervisor', 'couple', 'deadline',
+             'recovers', 'ParamRLS', 'decreasing', 'explore']
 
 
-def applied_typos(r):
-    return [c for c in r.changes if c['rule'] == 'typo']
+@pytest.mark.parametrize('w', MUST_STAY)
+def test_regression_words_stay_unchanged(w):
+    q = f'I {w} things in this setting'
+    r = normalise(q)
+    assert r.augmented == q and r.changes == [] and r.suggestions == []
 
 
 @pytest.mark.parametrize('q', SAMPLES)
-def test_idempotent(q):
-    a = normalise(q).augmented
-    assert normalise(a).augmented == a
-
-
-@pytest.mark.parametrize('w', sorted(set(STEP1_WRONG)))
-def test_step1_wrong_words_never_changed(w):
-    r = normalise(f'my method handles the {w} quickly')
-    assert f' {w} ' in r.augmented and not applied_typos(r)
-
-
-@pytest.mark.parametrize('w', STEP1_INFLECTIONS)
-def test_plurals_and_tenses_never_fixed(w):
-    r = normalise(f'about the {w} here')
-    assert f' {w} ' in r.augmented and not applied_typos(r)
-
-
-def test_q16_case_recovers_and_ambiguous_gp():
-    r = normalise('doing GP symbolic regression and want data where the method recovers the formula')
-    assert 'recovers' in r.augmented and not applied_typos(r)
-    assert 'genetic programming' not in r.augmented and 'Gaussian process' not in r.augmented
-    assert any(s['token'] == 'GP' and s['rule'] == 'ambiguous_abbreviation' for s in r.suggestions)
-
-
-def test_suggestions_are_never_applied():
-    for q in ['an algorthm for routing', 'doing GP and ES on HV problems with an EDA', 'a nw algorthm for this']:
-        r = normalise(q)
-        assert r.augmented.startswith(q)                           # nothing in the user's text replaced
-        for s in r.suggestions:
-            for sug in (s['suggestion'] if isinstance(s['suggestion'], list) else [s['suggestion']]):
-                if sug:
-                    assert sug.lower() not in r.augmented.lower() or sug.lower() in q.lower()
-
-
-def test_domain_term_typos_applied():
-    assert normalise('rastrign function').augmented == 'rastrigin function'
-    assert normalise('multimodl landscapes').augmented.startswith('multimodal landscapes')
-    r = normalise('rastrign function')
-    assert r.changes == [{'token': 'rastrign', 'replacement': 'rastrigin', 'rule': 'typo', 'confidence': 1.0}]
-
-
-def test_non_domain_typo_is_only_a_suggestion():
-    r = normalise('a new algorthm')
-    assert r.augmented == 'a new algorthm' and r.suggestions and r.suggestions[0]['suggestion'] == 'algorithm'
-
-
-def test_variants_append_only_both_kept():
-    r = normalise('minimise the colour cost')               # 'minimise' is not in the knowledge base, 'minimize' is
-    assert r.augmented == 'minimise the colour cost minimize' and not applied_typos(r)
-    assert [c['rule'] for c in r.changes] == ['variant']
-
-
-def test_protected_terms_untouched():
-    q = 'rastrigin schwefel ackley griewank rosenbrock nsga moead BBOB CEC2017 F15 D=30 10D 2017 evals fevals nfes budget'
+def test_append_only_and_idempotent(q):
     r = normalise(q)
-    assert r.augmented.startswith(q) and not applied_typos(r)
+    assert r.augmented.startswith(q)                       # the user's text is never rewritten
+    assert normalise(r.augmented).augmented == r.augmented
 
 
-def test_us_spelling_gets_no_variant():
-    r = normalise('continuous optimization benchmarks')
-    assert r.augmented == 'continuous optimization benchmarks' and r.changes == []
+def test_no_typo_path_left():
+    r = normalise('rastrign and multimodl functions with seperable variables, an algorthm')
+    assert r.augmented == r.original and r.changes == [] and r.suggestions == []
 
 
-def test_clean_text_unchanged():
-    for q in ['which benchmark functions are standard for continuous optimization',
-              'multimodal functions with many variables', 'scheduling problems with constraints']:
-        r = normalise(q)
-        assert r.augmented == q and r.changes == []
+@pytest.mark.parametrize('q', SAMPLES)
+def test_every_change_comes_from_the_glossary(q):
+    allowed = _resources(False)['allowed']
+    for c in normalise(q).changes:
+        assert (c['rule'], c['token'], c['replacement']) in allowed
+        assert c['rule'] in ('abbreviation', 'phrase', 'variant')
+
+
+def test_expansions():
+    r = normalise('benchmarks for TSP with a GA')
+    assert r.augmented == 'benchmarks for TSP with a GA travelling salesman problem traveling salesman genetic algorithm'
+    assert 'vehicle routing' in normalise('delivery routes for trucks').augmented
+    assert normalise('bumpy landscapes').augmented.endswith('multimodal rugged')
+
+
+def test_ambiguous_abbreviations_are_suggestions_only():
+    r = normalise('doing GP and ES on HV problems with an EDA')
+    assert r.augmented == 'doing GP and ES on HV problems with an EDA' and r.changes == []
+    assert [s['token'] for s in r.suggestions] == ['GP', 'ES', 'HV', 'EDA']
+    assert all(s['rule'] == 'ambiguous_abbreviation' for s in r.suggestions)
+
+
+def test_variants_uk_to_us_append_only():
+    r = normalise('minimise the cost')
+    assert r.augmented == 'minimise the cost minimize' and [c['rule'] for c in r.changes] == ['variant']
+    assert normalise('minimize the cost').augmented == 'minimize the cost'      # US spelling: nothing appended
 
 
 def test_exact_case_abbreviations():
@@ -100,9 +72,15 @@ def test_exact_case_abbreviations():
     assert 'differential evolution' not in normalise('de la cruz').augmented
 
 
-def test_base_forms():
-    assert {'judge', 'winner', 'stop', 'curriculum', 'study'} <= base_forms('judged') | base_forms('winners') | \
-        base_forms('stopped') | base_forms('curricula') | base_forms('studies')
+def test_protected_tokens_untouched():
+    q = 'rastrigin CEC2017 F15 D=30 10D 2017 evals fevals nfes budget'
+    r = normalise(q)
+    assert r.augmented.startswith(q)
+
+
+def test_verified_only_uses_no_draft_entries():
+    r = normalise('benchmarks for TSP with a GA, minimise cost, bumpy', verified_only=True)
+    assert r.changes == [] and r.augmented == r.original           # every entry is still draft
 
 
 def test_deterministic_and_json():
