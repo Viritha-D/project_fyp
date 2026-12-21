@@ -1,0 +1,1165 @@
+{
+ "about": "v2.4 Step 1 normalisation glossary. Drafted 2026-12-21 from general domain knowledge and repository vocabulary, WITHOUT opening the development or test query files. Every entry starts as draft; only 'verified' entries are used in Phase 2 (run_step1_eval.py --verified-only). rule: abbreviation | phrase (append 'to') | protect (never typo-corrected). match: exact (case-sensitive token) | any (case-insensitive).",
+ "entries": [
+  {
+   "from": "TSP",
+   "to": "travelling salesman problem traveling salesman",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "CVRP",
+   "to": "capacitated vehicle routing problem",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "VRP",
+   "to": "vehicle routing problem",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "VRPTW",
+   "to": "vehicle routing problem with time windows",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MOEA",
+   "to": "multi-objective evolutionary algorithm",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MOEAs",
+   "to": "multi-objective evolutionary algorithms",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MOO",
+   "to": "multi-objective optimization",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MOP",
+   "to": "multi-objective optimization problem",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MaOP",
+   "to": "many-objective optimization problem",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "NAS",
+   "to": "neural architecture search",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "HPO",
+   "to": "hyperparameter optimization",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "GA",
+   "to": "genetic algorithm",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "DE",
+   "to": "differential evolution",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "PSO",
+   "to": "particle swarm optimization",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "ACO",
+   "to": "ant colony optimization",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "ES",
+   "to": "evolution strategy",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "CMA-ES",
+   "to": "covariance matrix adaptation evolution strategy",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "EDA",
+   "to": "estimation of distribution algorithm",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "GP",
+   "to": "genetic programming",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "CEC",
+   "to": "IEEE Congress on Evolutionary Computation benchmark suite",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "BBOB",
+   "to": "black-box optimization benchmarking COCO",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "COCO",
+   "to": "comparing continuous optimizers BBOB",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "QAP",
+   "to": "quadratic assignment problem",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "JSSP",
+   "to": "job shop scheduling problem",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "JSP",
+   "to": "job shop scheduling problem",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "FJSP",
+   "to": "flexible job shop scheduling problem",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "PFSP",
+   "to": "permutation flow shop scheduling problem",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MKP",
+   "to": "multidimensional knapsack problem",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "SAT",
+   "to": "boolean satisfiability",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MAX-SAT",
+   "to": "maximum satisfiability",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MaxSAT",
+   "to": "maximum satisfiability",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "RL",
+   "to": "reinforcement learning",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "LSGO",
+   "to": "large-scale global optimization",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "UAV",
+   "to": "unmanned aerial vehicle",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MOEA/D",
+   "to": "multi-objective evolutionary algorithm based on decomposition",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "NSGA-II",
+   "to": "non-dominated sorting genetic algorithm",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "HV",
+   "to": "hypervolume",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "IGD",
+   "to": "inverted generational distance",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "TTP",
+   "to": "travelling thief problem",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "BBO",
+   "to": "black-box optimization",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "DOP",
+   "to": "dynamic optimization problem",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "DOPs",
+   "to": "dynamic optimization problems",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MINLP",
+   "to": "mixed-integer nonlinear programming",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "MIP",
+   "to": "mixed-integer programming",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "EA",
+   "to": "evolutionary algorithm",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "EAs",
+   "to": "evolutionary algorithms",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "GECCO",
+   "to": "Genetic and Evolutionary Computation Conference",
+   "rule": "abbreviation",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "CNN",
+   "to": "convolutional neural network",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "ML",
+   "to": "machine learning",
+   "rule": "abbreviation",
+   "match": "exact",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "bumpy",
+   "to": "multimodal rugged",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "many peaks",
+   "to": "multimodal",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "lots of peaks",
+   "to": "multimodal",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "lots of local optima",
+   "to": "multimodal",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "many local optima",
+   "to": "multimodal",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "lots of local minima",
+   "to": "multimodal",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "many local minima",
+   "to": "multimodal",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "one peak",
+   "to": "unimodal",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "single peak",
+   "to": "unimodal",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "one valley",
+   "to": "unimodal",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "two goals",
+   "to": "multi-objective conflicting objectives",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "two objectives",
+   "to": "multi-objective",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "goals that fight",
+   "to": "multi-objective conflicting objectives",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "competing goals",
+   "to": "multi-objective conflicting objectives",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "conflicting goals",
+   "to": "multi-objective conflicting objectives",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "trade-off",
+   "to": "multi-objective",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "tradeoff",
+   "to": "multi-objective",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "trade off",
+   "to": "multi-objective",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "many goals",
+   "to": "many-objective",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "several goals",
+   "to": "multi-objective",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "answer changes each run",
+   "to": "noisy",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "results change each run",
+   "to": "noisy",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "different every run",
+   "to": "noisy",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "changes every time",
+   "to": "noisy",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "random noise",
+   "to": "noisy",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "noisy evaluations",
+   "to": "noisy",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "changes over time",
+   "to": "dynamic optimization",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "moving optimum",
+   "to": "dynamic optimization",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "environment changes",
+   "to": "dynamic optimization",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "slow to evaluate",
+   "to": "expensive optimization surrogate",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "takes hours to evaluate",
+   "to": "expensive optimization surrogate",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "costly to evaluate",
+   "to": "expensive optimization surrogate",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "delivery routes",
+   "to": "vehicle routing",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "delivery trucks",
+   "to": "vehicle routing",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "delivery vans",
+   "to": "vehicle routing",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "visit cities",
+   "to": "travelling salesman",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "visiting cities",
+   "to": "travelling salesman",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "shortest tour",
+   "to": "travelling salesman",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "jobs on machines",
+   "to": "job shop scheduling",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "machine scheduling",
+   "to": "job shop scheduling",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "exam timetable",
+   "to": "timetabling",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "class schedule",
+   "to": "timetabling",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "school timetable",
+   "to": "timetabling",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "yes/no decisions",
+   "to": "binary",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "on/off decisions",
+   "to": "binary",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "yes or no decisions",
+   "to": "binary",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "whole numbers",
+   "to": "integer",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "tune hyperparameters",
+   "to": "hyperparameter optimization",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "tuning hyperparameters",
+   "to": "hyperparameter optimization",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "network architecture",
+   "to": "neural architecture search",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "packing boxes",
+   "to": "bin packing",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "pack boxes",
+   "to": "bin packing",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "flat regions",
+   "to": "plateau",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "flat areas",
+   "to": "plateau",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "misleading",
+   "to": "deceptive",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "thousands of variables",
+   "to": "large-scale high-dimensional",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "huge number of variables",
+   "to": "large-scale high-dimensional",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "no gradient",
+   "to": "black-box derivative-free",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "no gradients",
+   "to": "black-box derivative-free",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "black box",
+   "to": "black-box",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "restrictions",
+   "to": "constraints",
+   "rule": "phrase",
+   "match": "any",
+   "status": "draft",
+   "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
+  },
+  {
+   "from": "rastrigin",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "schwefel",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "ackley",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "griewank",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "rosenbrock",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "sphere",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "weierstrass",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "katsuura",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "lunacek",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "nsga",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "moead",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "zdt",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "dtlz",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "wfg",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "bbob",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "coco",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "cec",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "tsplib",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "onemax",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "leadingones",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "maxsat",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "cvrplib",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "qaplib",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "jsplib",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "taillard",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "solomon",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "nasbench",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "hpobench",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "mujoco",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "openai",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "pygmo",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "jmetal",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "pymoo",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "platemo",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  },
+  {
+   "from": "cmaes",
+   "to": null,
+   "rule": "protect",
+   "match": "any",
+   "status": "draft",
+   "note": "benchmark or algorithm name; protected from typo correction"
+  }
+ ]
+}
