@@ -1,0 +1,546 @@
+{
+ "label": "EXPLORATORY (189 glossary/variant/ambiguous entries unverified)",
+ "module_version": "v2.4-normalise-0.2",
+ "rule_sha256": {
+  "core.py": "76105cda3ccb63fcde5cc14f7acc1f8f825b68b428f028dc854c952c14f8ac1e",
+  "__init__.py": "0b46a63cd2c529dfcec713c2eda695a14e487a53da2a20b3cd2a740fd8f05973",
+  "vocab.json": "dae084fa751b5a5305e141f6fe3d4bd63c09b6c9f99bb920d4254d2e837d3d21",
+  "variants.json": "a664ac2454c963bfffccbc11a989d5307e8bba852133467993861b2403a0aa79",
+  "protected_terms.json": "858c90b3fbdeb8aeb2220f6d4c7333a5ca1ffe19d7b439b8c429a7ab64fea96f",
+  "ambiguous.json": "1868765048a9fd118b5bccbdcd54f1e83cda019cb9c2464445578ec1d843c063",
+  "glossary.json": "7d77273cea71d265a0a64f16a0e9c194577dab250e142b98c4b8fd45b8085f9a"
+ },
+ "verified_only": false,
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 42
+ },
+ "n": 55,
+ "systems": {
+  "blend": {
+   "hit@1": {
+    "baseline": 0.38181818181818183,
+    "normalised": 0.45454545454545453,
+    "diff": 0.07272727272727272,
+    "lo": 0.01818181818181818,
+    "hi": 0.14545454545454545,
+    "n": 55
+   },
+   "hit@5": {
+    "baseline": 0.6,
+    "normalised": 0.6181818181818182,
+    "diff": 0.01818181818181818,
+    "lo": -0.03636363636363636,
+    "hi": 0.09090909090909091,
+    "n": 55
+   },
+   "mrr": {
+    "baseline": 0.4679220779220779,
+    "normalised": 0.5264069264069264,
+    "diff": 0.05848484848484849,
+    "lo": 0.012597402597402597,
+    "hi": 0.11454545454545455,
+    "n": 55
+   },
+   "gold_moves": [
+    {
+     "query_id": "Q05",
+     "gold_entered_top5": [
+      "F00196",
+      "F00499"
+     ],
+     "gold_left_top5": [],
+     "hit5": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "query_id": "Q11",
+     "gold_entered_top5": [
+      "F01489"
+     ],
+     "gold_left_top5": [],
+     "hit5": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "query_id": "Q36",
+     "gold_entered_top5": [
+      "F00205"
+     ],
+     "gold_left_top5": [],
+     "hit5": [
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "query_id": "Q38",
+     "gold_entered_top5": [],
+     "gold_left_top5": [
+      "F00136"
+     ],
+     "hit5": [
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "query_id": "Q45",
+     "gold_entered_top5": [
+      "F00033"
+     ],
+     "gold_left_top5": [],
+     "hit5": [
+      0.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  "stacked": {
+   "hit@1": {
+    "baseline": 0.2,
+    "normalised": 0.23636363636363636,
+    "diff": 0.03636363636363636,
+    "lo": -0.03636363636363636,
+    "hi": 0.10909090909090909,
+    "n": 55
+   },
+   "hit@5": {
+    "baseline": 0.4909090909090909,
+    "normalised": 0.5454545454545454,
+    "diff": 0.05454545454545454,
+    "lo": 0.0,
+    "hi": 0.12727272727272726,
+    "n": 55
+   },
+   "mrr": {
+    "baseline": 0.33627705627705623,
+    "normalised": 0.3717532467532468,
+    "diff": 0.035476190476190474,
+    "lo": -0.008513708513708513,
+    "hi": 0.08865800865800867,
+    "n": 55
+   },
+   "gold_moves": [
+    {
+     "query_id": "Q05",
+     "gold_entered_top5": [
+      "F00196",
+      "F00499"
+     ],
+     "gold_left_top5": [],
+     "hit5": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "query_id": "Q11",
+     "gold_entered_top5": [
+      "F01489"
+     ],
+     "gold_left_top5": [],
+     "hit5": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "query_id": "Q36",
+     "gold_entered_top5": [
+      "F01671"
+     ],
+     "gold_left_top5": [],
+     "hit5": [
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "query_id": "Q40",
+     "gold_entered_top5": [
+      "F00653"
+     ],
+     "gold_left_top5": [],
+     "hit5": [
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  }
+ },
+ "applied_changes": [
+  {
+   "query_id": "Q04",
+   "token": "MOEA",
+   "replacement": "multi-objective evolutionary algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q05",
+   "token": "TSP",
+   "replacement": "travelling salesman problem traveling salesman",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q10",
+   "token": "two objectives",
+   "replacement": "multi-objective",
+   "rule": "phrase",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q11",
+   "token": "MOEAs",
+   "replacement": "multi-objective evolutionary algorithms",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q12",
+   "token": "two objectives",
+   "replacement": "multi-objective",
+   "rule": "phrase",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q14",
+   "token": "dimesions",
+   "replacement": "dimensions",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q18",
+   "token": "GA",
+   "replacement": "genetic algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q18",
+   "token": "colours",
+   "replacement": "colors",
+   "rule": "variant",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q20",
+   "token": "MOEA",
+   "replacement": "multi-objective evolutionary algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q20",
+   "token": "MOEA/D",
+   "replacement": "multi-objective evolutionary algorithm based on decomposition",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q20",
+   "token": "NSGA-II",
+   "replacement": "non-dominated sorting genetic algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q24",
+   "token": "DE",
+   "replacement": "differential evolution",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q27",
+   "token": "PSO",
+   "replacement": "particle swarm optimization",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q28",
+   "token": "EA",
+   "replacement": "evolutionary algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q29",
+   "token": "boundry",
+   "replacement": "boundary",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q29",
+   "token": "PSO",
+   "replacement": "particle swarm optimization",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q32",
+   "token": "minimise",
+   "replacement": "minimize",
+   "rule": "variant",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q34",
+   "token": "GA",
+   "replacement": "genetic algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q35",
+   "token": "DE",
+   "replacement": "differential evolution",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q36",
+   "token": "NAS",
+   "replacement": "neural architecture search",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q38",
+   "token": "MOEA",
+   "replacement": "multi-objective evolutionary algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q39",
+   "token": "GA",
+   "replacement": "genetic algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q40",
+   "token": "delivery vans",
+   "replacement": "vehicle routing",
+   "rule": "phrase",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q45",
+   "token": "disconected",
+   "replacement": "disconnected",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q45",
+   "token": "varibles",
+   "replacement": "variables",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q46",
+   "token": "minimise",
+   "replacement": "minimize",
+   "rule": "variant",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q50",
+   "token": "CNN",
+   "replacement": "convolutional neural network",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  }
+ ],
+ "suggestions": [
+  {
+   "query_id": "Q16",
+   "token": "GP",
+   "suggestion": [
+    "genetic programming",
+    "Gaussian process"
+   ],
+   "rule": "ambiguous_abbreviation",
+   "reason": "surrogate / Bayesian optimisation contexts use GP for Gaussian process"
+  },
+  {
+   "query_id": "Q21",
+   "token": "clashes",
+   "suggestion": null,
+   "rule": "typo",
+   "reason": "tie between 2 candidates",
+   "candidates": [
+    "classes",
+    "crashes"
+   ]
+  },
+  {
+   "query_id": "Q25",
+   "token": "include",
+   "suggestion": null,
+   "rule": "typo",
+   "reason": "tie between 2 candidates",
+   "candidates": [
+    "included",
+    "includes"
+   ]
+  },
+  {
+   "query_id": "Q29",
+   "token": "sitting",
+   "suggestion": null,
+   "rule": "typo",
+   "reason": "tie between 3 candidates",
+   "candidates": [
+    "fitting",
+    "hitting",
+    "setting"
+   ]
+  },
+  {
+   "query_id": "Q30",
+   "token": "tiles",
+   "suggestion": null,
+   "rule": "typo",
+   "reason": "tie between 5 candidates",
+   "candidates": [
+    "files",
+    "miles",
+    "ties",
+    "times",
+    "titles"
+   ]
+  },
+  {
+   "query_id": "Q32",
+   "token": "thier",
+   "suggestion": null,
+   "rule": "typo",
+   "reason": "tie between 2 candidates",
+   "candidates": [
+    "their",
+    "thief"
+   ]
+  },
+  {
+   "query_id": "Q37",
+   "token": "GP",
+   "suggestion": [
+    "genetic programming",
+    "Gaussian process"
+   ],
+   "rule": "ambiguous_abbreviation",
+   "reason": "surrogate / Bayesian optimisation contexts use GP for Gaussian process"
+  },
+  {
+   "query_id": "Q42",
+   "token": "ES",
+   "suggestion": [
+    "evolution strategy",
+    "early stopping",
+    "expert system"
+   ],
+   "rule": "ambiguous_abbreviation",
+   "reason": "also a common word in other languages"
+  },
+  {
+   "query_id": "Q52",
+   "token": "newer",
+   "suggestion": null,
+   "rule": "typo",
+   "reason": "tie between 2 candidates",
+   "candidates": [
+    "fewer",
+    "never"
+   ]
+  },
+  {
+   "query_id": "Q53",
+   "token": "older",
+   "suggestion": null,
+   "rule": "typo",
+   "reason": "tie between 2 candidates",
+   "candidates": [
+    "lder",
+    "order"
+   ]
+  },
+  {
+   "query_id": "Q55",
+   "token": "plots",
+   "suggestion": null,
+   "rule": "typo",
+   "reason": "tie between 2 candidates",
+   "candidates": [
+    "lots",
+    "plos"
+   ]
+  },
+  {
+   "query_id": "Q55",
+   "token": "watch",
+   "suggestion": null,
+   "rule": "typo",
+   "reason": "tie between 4 candidates",
+   "candidates": [
+    "batch",
+    "hatch",
+    "match",
+    "patch"
+   ]
+  }
+ ],
+ "metric1_style_false_corrections": {
+  "n_queries": 55,
+  "n_tokens": 1230,
+  "applied_replacements": 4,
+  "applied_rate": 0.0032520325203252032,
+  "protected_term_changes": [],
+  "appended_expansions_and_variants": 23,
+  "suggestions": 12,
+  "applied_list": [
+   {
+    "key": "Q14",
+    "token": "dimesions",
+    "replacement": "dimensions",
+    "rule": "typo",
+    "confidence": 1.0
+   },
+   {
+    "key": "Q29",
+    "token": "boundry",
+    "replacement": "boundary",
+    "rule": "typo",
+    "confidence": 1.0
+   },
+   {
+    "key": "Q45",
+    "token": "disconected",
+    "replacement": "disconnected",
+    "rule": "typo",
+    "confidence": 1.0
+   },
+   {
+    "key": "Q45",
+    "token": "varibles",
+    "replacement": "variables",
+    "rule": "typo",
+    "confidence": 1.0
+   }
+  ]
+ }
+}
