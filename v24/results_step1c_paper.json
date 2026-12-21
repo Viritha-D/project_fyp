@@ -1,0 +1,3987 @@
+{
+ "label": "EXPLORATORY (189 glossary/variant/ambiguous entries unverified)",
+ "module_version": "v2.4-normalise-0.3",
+ "rule_sha256": {
+  "core.py": "e9b6d806c666bbed8adac18576478cc18c5de71951417da7c9cd90afd98266a0",
+  "__init__.py": "887a490168a8b3baaa0fe328864881c578c417f7f68667affa33e7807e9dadf5",
+  "glossary.json": "7d77273cea71d265a0a64f16a0e9c194577dab250e142b98c4b8fd45b8085f9a",
+  "variants.json": "a664ac2454c963bfffccbc11a989d5307e8bba852133467993861b2403a0aa79",
+  "ambiguous.json": "1868765048a9fd118b5bccbdcd54f1e83cda019cb9c2464445578ec1d843c063"
+ },
+ "verified_only": false,
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 42
+ },
+ "seed42": {
+  "reproduction": {
+   "n": 558,
+   "stacked_top5_equal_recorded": 558,
+   "blend_top5_equal_recorded": 558
+  },
+  "n": 558,
+  "applied_changes": {
+   "count": 249,
+   "queries_changed": 186,
+   "by_rule": {
+    "variant": 20,
+    "abbreviation": 225,
+    "phrase": 4
+   },
+   "grouped": [
+    {
+     "rule": "abbreviation",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "count": 39
+    },
+    {
+     "rule": "abbreviation",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "count": 36
+    },
+    {
+     "rule": "abbreviation",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "count": 36
+    },
+    {
+     "rule": "abbreviation",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "count": 29
+    },
+    {
+     "rule": "abbreviation",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "count": 29
+    },
+    {
+     "rule": "abbreviation",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "count": 21
+    },
+    {
+     "rule": "abbreviation",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "count": 17
+    },
+    {
+     "rule": "abbreviation",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "count": 12
+    },
+    {
+     "rule": "variant",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "count": 10
+    },
+    {
+     "rule": "abbreviation",
+     "token": "DE",
+     "replacement": "differential evolution",
+     "count": 3
+    },
+    {
+     "rule": "phrase",
+     "token": "flat regions",
+     "replacement": "plateau",
+     "count": 3
+    },
+    {
+     "rule": "variant",
+     "token": "normalised",
+     "replacement": "normalized",
+     "count": 3
+    },
+    {
+     "rule": "variant",
+     "token": "neighbourhood",
+     "replacement": "neighborhood",
+     "count": 2
+    },
+    {
+     "rule": "variant",
+     "token": "randomised",
+     "replacement": "randomized",
+     "count": 2
+    },
+    {
+     "rule": "variant",
+     "token": "grey",
+     "replacement": "gray",
+     "count": 1
+    },
+    {
+     "rule": "abbreviation",
+     "token": "NAS",
+     "replacement": "neural architecture search",
+     "count": 1
+    },
+    {
+     "rule": "abbreviation",
+     "token": "HPO",
+     "replacement": "hyperparameter optimization",
+     "count": 1
+    },
+    {
+     "rule": "abbreviation",
+     "token": "ACO",
+     "replacement": "ant colony optimization",
+     "count": 1
+    },
+    {
+     "rule": "phrase",
+     "token": "no gradient",
+     "replacement": "black-box derivative-free",
+     "count": 1
+    },
+    {
+     "rule": "variant",
+     "token": "maximising",
+     "replacement": "maximizing",
+     "count": 1
+    },
+    {
+     "rule": "variant",
+     "token": "neighbour",
+     "replacement": "neighbor",
+     "count": 1
+    }
+   ],
+   "all": [
+    {
+     "key": "CEC|2020|anadaptivememeticpsystemtosolvethe01knapsackproblem",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|iteratedproblemreformulationforevolutionarylargescalemultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anewstepsizeadaptationruleforcmaesbasedonthepopulationmidpointfitness",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|noveltysearchinparticleswarmoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|improvingtheoptimizationperformancebyanadaptabledesignadynamicselectionofoperatorsviacriteriabasedmatrixforevolutionaryalgorithms",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|anichingbasedreproductionandpreselectionbasedmultiobjectivedifferentialevolutionformultimodalmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|fixedbudgetperformanceofthe11eaonlinearfunctions",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|analysisofthe11eaonsubclassesoflinearfunctionsunderuniformandlinearconstraints",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|convergenceoffactoredevolutionaryalgorithms",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2021|selfadjustingoffspringpopulationsizesoutperformfixedparametersontheclifffunction",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|anotherdifficultyofinvertedtriangularparetofrontsfordecompositionbasedmultiobjectivealgorithms",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|anotherdifficultyofinvertedtriangularparetofrontsfordecompositionbasedmultiobjectivealgorithms",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|constrainthandlingwithinmoeadthroughanadditionalscalarizingfunction",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|constrainthandlingwithinmoeadthroughanadditionalscalarizingfunction",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|effectivereinforcementlearningthroughevolutionarysurrogateassistedprescription",
+     "token": "DE",
+     "replacement": "differential evolution",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|integratedvssequentialapproachesforselectingandtuningcmaesvariants",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|directingevolutiontheautomateddesignofevolutionarypathwaysusingdirectedgraphs",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|environmentalselectionusingafuzzyclassifierformultiobjectiveevolutionaryalgorithms",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|atwophaseframeworkwithabziersimplexbasedinterpolationmethodforcomputationallyexpensivemultiobjectiveoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|betterapproximationguaranteesforthensgaiibyusingthecurrentcrowdingdistance",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|molediggingtunnelsthroughmultimodalmultiobjectivelandscapes",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|effectiveeegfeatureselectionforinterpretablemddmajordepressivedisorderclassification",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|semisupervisedlearningwithcoevolutionarygenerativeadversarialnetworks",
+     "token": "grey",
+     "replacement": "gray",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|simpledistributedbitclimberformanyobjectiveoptimizationofbinaryepistaticproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|simpledistributedbitclimberformanyobjectiveoptimizationofbinaryepistaticproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|alargelanguagemodelassistedevolutionaryalgorithmforexpensiveconstrainedmultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|alargelanguagemodelassistedevolutionaryalgorithmforexpensiveconstrainedmultiobjectiveoptimization",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|searchspaceselectionusingconstrainedmixedintegeroptimizationmethod",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|effectofmirroredorthogonalsamplingforcmaesonmultimodalproblems",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|evobatchaminibatchcomputeconstrainedevolutionaryalgorithmreducesthegeneralizationgapindeeplearning",
+     "token": "flat regions",
+     "replacement": "plateau",
+     "rule": "phrase",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|s3lraxnesstepsizeandshapeseparatedlearningrateadaptationforexponentialnaturalevolutionstrategy",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|whenswitchingalgorithmshelpsatheoreticalstudyofonlinealgorithmselection",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|whenswitchingalgorithmshelpsatheoreticalstudyofonlinealgorithmselection",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PPSN|2016|onlinemodelselectionforrestrictedcovariancematrixadaptation",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|handlingconstrainedmultiobjectiveoptimizationwithobjectivespacemappingtodecisionspacebasedonextremelearningmachine",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|handlingconstrainedmultiobjectiveoptimizationwithobjectivespacemappingtodecisionspacebasedonextremelearningmachine",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|multimanyobjectiveoptimizationviaanewpreferenceindicator",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|multimanyobjectiveoptimizationviaanewpreferenceindicator",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|multimanyobjectiveoptimizationviaanewpreferenceindicator",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|multipopulationevolutionaryalgorithmformultimodalmultiobjectiveoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|multipopulationevolutionaryalgorithmformultimodalmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|pathplanningbasedonmultiobjectivetopologicalmap",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|aversionofnlshaderspalgorithmwithmidpointforcec2022singleobjectiveboundconstrainedproblems",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|effectsofparetosetontheperformanceofproblemreformulationbasedlargescalemultiobjectiveoptimizationalgorithms",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|thecombinationofmoeadandwofforsolvinghighdimensionalexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|thecombinationofmoeadandwofforsolvinghighdimensionalexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|thecombinationofmoeadandwofforsolvinghighdimensionalexpensivemultiobjectiveoptimizationproblems",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|ametalearningbasedsurrogateassistedevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|ametalearningbasedsurrogateassistedevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|ametalearningbasedsurrogateassistedevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|ontheblackboxcomplexityofexamplefunctionstherealjumpfunction",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|ontheblackboxcomplexityofexamplefunctionstherealjumpfunction",
+     "token": "flat regions",
+     "replacement": "plateau",
+     "rule": "phrase",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|ontheblackboxcomplexityofexamplefunctionstherealjumpfunction",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|hypervolumesubsetselectionfortriangularandinvertedtriangularparetofrontsofthreeobjectiveproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|hypervolumesubsetselectionfortriangularandinvertedtriangularparetofrontsofthreeobjectiveproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2019|evolvingdiversetspinstancesbymeansofnovelandcreativemutationoperators",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|dosophisticatedevolutionaryalgorithmsperformbetterthansimpleones",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|dosophisticatedevolutionaryalgorithmsperformbetterthansimpleones",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|effectsofdominanceresistantsolutionsontheperformanceofevolutionarymultiobjectiveandmanyobjectivealgorithms",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|effectsofdominanceresistantsolutionsontheperformanceofevolutionarymultiobjectiveandmanyobjectivealgorithms",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|effectsofdominanceresistantsolutionsontheperformanceofevolutionarymultiobjectiveandmanyobjectivealgorithms",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|impactofnsgaiiobjectivesoneegfeatureselectionrelatedtomotorimagery",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|multilayerheterogeneousensemblewithclassifierandfeatureselection",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|onthechoiceoftheparametercontrolmechanisminthe1geneticalgorithm",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|onthechoiceoftheparametercontrolmechanisminthe1geneticalgorithm",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|specificsingleandmultiobjectiveevolutionaryalgorithmsforthechanceconstrainedknapsackproblem",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|surrogateassistedmultiobjectivecombinatorialoptimizationbasedondecompositionandwalshbasis",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|surrogateassistedmultiobjectivecombinatorialoptimizationbasedondecompositionandwalshbasis",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|bayesianpreferencelearningforinteractivemultiobjectiveoptimisation",
+     "token": "normalised",
+     "replacement": "normalized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|geneticalgorithmnichingbyquasiinfinitememory",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|personalizingperformanceregressionmodelstoblackboxoptimizationproblems",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|componentwiseanalysisofautomaticallydesignedmultiobjectivealgorithmsonconstrainedproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|componentwiseanalysisofautomaticallydesignedmultiobjectivealgorithmsonconstrainedproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|componentwiseanalysisofautomaticallydesignedmultiobjectivealgorithmsonconstrainedproblems",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|guidedlocalsearchwithanadaptiveneighbourhoodsizeheuristicforlargescalevehicleroutingproblems",
+     "token": "neighbourhood",
+     "replacement": "neighborhood",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|hardproblemsareeasierforsuccessbasedparametercontrol",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|regionofinterestbasednondominatedsortinggeneticalgorithmiianinviteandconquerapproach",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|improvingtheperformanceofeabasedmultipopulationmodelsforfeatureselectionproblemsbyreducingtheindividualsizeintheinitialpopulation",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|cmaeswithindividualadaptivereevaluationforblackboxvalueatriskoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|cotleacopulabasedtransferlearningevolutionaryalgorithmformultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|cotleacopulabasedtransferlearningevolutionaryalgorithmformultiobjectiveoptimizationproblems",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|cotleacopulabasedtransferlearningevolutionaryalgorithmformultiobjectiveoptimizationproblems",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|modeladaptivereferencepointsgenerationbasedongaussianprocessformanyobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|multiobjectivelshapedtestfunctions",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|multiobjectivelshapedtestfunctions",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|multiobjectivelshapedtestfunctions",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|usingvariableinteractiongraphstoimproveparticleswarmoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|abicriteriaselectionframeworkforincorporatingpreferenceinformationintoevolutionarymultiobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|abicriteriaselectionframeworkforincorporatingpreferenceinformationintoevolutionarymultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|automaticallydesigningnovelevolutionaryarchitectures",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|energyawaremetaheuristics",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|evaluationofelementwiseeffectivenessestimationforaugmentedlagrangiancmaes",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PReMI|2011|436_paper.pdf|untitled",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|balancingtheinfluenceofevolutionaryoperatorsforglobaloptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|rieszsenergybasedreferencesetsformultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|ageneticalgorithmwithtreestructuredmutationforhyperparameteroptimisationofgraphneuralnetworks",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anapproximateddominationrelationshipbasedonbinaryclassifiersforevolutionarymultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anapproximateddominationrelationshipbasedonbinaryclassifiersforevolutionarymultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anewarithmeticoptimizationalgorithmforsolvingrealworldmultiobjectivecec2021constrainedoptimizationproblemsdiversityanalysisandvalidations",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|geneticalgorithmassistedhidmspsoanewhybridalgorithmforglobaloptimisation",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|hidmspsowithbioinspiredfissionfusionbehaviourandaquorumdecisionmechanism",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|multitasklearningformultiobjectiveevolutionaryneuralarchitecturesearch",
+     "token": "NAS",
+     "replacement": "neural architecture search",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|multitasklearningformultiobjectiveevolutionaryneuralarchitecturesearch",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|acovariancematrixadaptationevolutionstrategybasedmantarayforagingoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|chameleonswarmalgorithmenhancedbydifferentialevolution",
+     "token": "HPO",
+     "replacement": "hyperparameter optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|randomlearningparticleswarmoptimizationwithquasinewtonexploitationmechanism",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|amodifiedmoeadbasedonguidedsearchdirectionsforlargescalemultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|amodifiedmoeadbasedonguidedsearchdirectionsforlargescalemultiobjectiveoptimization",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|amodifiedmoeadbasedonguidedsearchdirectionsforlargescalemultiobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|understandingsimpleasynchronousevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|resamplingvsrecombinationastatisticalruntimeestimation",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2019|onthelimitationsoftheunivariatemarginaldistributionalgorithmtodeceptionandwherebivariateedasmighthelp",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2021|doadditionaloptimaspeedupevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|atightlowerboundontheexpectedruntimeofstandardsteadystategeneticalgorithms",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|atightlowerboundontheexpectedruntimeofstandardsteadystategeneticalgorithms",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|computationoftheimprovementdirectionsoftheparetofrontanditsapplicationtomoeas",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|computationoftheimprovementdirectionsoftheparetofrontanditsapplicationtomoeas",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|computationoftheimprovementdirectionsoftheparetofrontanditsapplicationtomoeas",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|designingparallelisminsurrogateassistedmultiobjectiveoptimizationbasedondecomposition",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|designingparallelisminsurrogateassistedmultiobjectiveoptimizationbasedondecomposition",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|doescommaselectionhelptocopewithlocaloptima",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|fixedtargetruntimeanalysis",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|gapfindingandvalidationinevolutionarymultiandmanyobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|segmentedinitializationandoffspringmodificationinevolutionaryalgorithmsforbiobjectivefeatureselection",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|segmentedinitializationandoffspringmodificationinevolutionaryalgorithmsforbiobjectivefeatureselection",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|segmentedinitializationandoffspringmodificationinevolutionaryalgorithmsforbiobjectivefeatureselection",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|selfadjustingevolutionaryalgorithmsformultimodaloptimization",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|whymanytravellingsalesmanprobleminstancesareeasierthanyouthink",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|optimalstaticmutationstrengthdistributionsforthe1evolutionaryalgorithmononemax",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aclassificationassistedlevelbasedlearningevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aclassificationassistedlevelbasedlearningevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|anenhancedadaptivegeometryevolutionaryalgorithmusingstochasticdiversitymechanism",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|anenhancedadaptivegeometryevolutionaryalgorithmusingstochasticdiversitymechanism",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|evolutionarydiversityoptimisationforthetravelingthiefproblem",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|sociallearningparticleswarmoptimizationwithtwosurrogatecollaborationforofflinedatadrivenmultiobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|theimportanceoflandscapefeaturesforperformancepredictionofmodularcmaesvariants",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|particleswarmoptimizationwithringtopologyformultimodalmultiobjectiveproblems",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|acceleratedbayesianpreferencelearningforefficientevolutionarymultiobjectiveoptimisation",
+     "token": "normalised",
+     "replacement": "normalized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|amultiobjectiveevolutionaryalgorithmbasedonhierarchicalgroupingforlargescalemultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|amultiobjectiveevolutionaryalgorithmbasedonhierarchicalgroupingforlargescalemultiobjectiveoptimization",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|hypernetworkbasedmultiobjectiveoptimizationwithnsgaii",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|towardsanevolutionaryapproachforexplotingcoreknowledgeinartificialintelligence",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|acontinuationmethodbasedoncmaes",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|agenericframeworkforoptimisationunderuncertaintywithrecoursetheoryandexamples",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|benchmarkingevolutionaryandmachinelearningalgorithmsthesirenchallengeofemergencymedicalservices",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|dominanceboundarybasedreferencepointgenerationforindicatorbasedmultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|stablenormalizationforpreferencebasedsubsetselectionwithanunboundedexternalarchive",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PPSN|2024|parallelproblemsolvingfromnatureppsnxviii",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PPSN|2024|parallelproblemsolvingfromnatureppsnxviii",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PReMI|2015|performanceofproposedpsoonbenchmarkfunctions",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|moeadwithrandompartialupdatestrategy",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|moeadwithrandompartialupdatestrategy",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|pathplanningofuavsunderdynamicenvironmentbasedonahierarchicalrecursivemultiagentgeneticalgorithm",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|avoronoineighborhoodbaseddifferentialevolutionalgorithmformultimodalmultiobjectiveoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|psowithcoupledmaplatticeandworkerantslaw",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|transferlearningbasedevolutionaryalgorithmforbileveloptimizationproblems",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|anoptimalparentcrossoverbaseddifferentialevolution",
+     "token": "DE",
+     "replacement": "differential evolution",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|methodstodetectandaddressstallinparticleswarmoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|mmesimprovedmayflyalgorithmbasedonelectrostaticoptimizationalgorithm",
+     "token": "flat regions",
+     "replacement": "plateau",
+     "rule": "phrase",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|thealgorithmselectionproblemforsolvingsudokuwithmetaheuristics",
+     "token": "neighbourhood",
+     "replacement": "neighborhood",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|deepreinforcementlearningbasedadaptiveenvironmentalselectionforevolutionarymultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2019|atightruntimeanalysisforthe1gaonleadingones",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2019|sharpboundsontheruntimeofthe11eaviadriftanalysisandanalyticcombinatorialtools",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2023|curingillconditionalityviarepresentationagnosticdistancedrivenperturbations",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|fastmutationincrossoverbasedalgorithms",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|fastmutationincrossoverbasedalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|landscapeawarefixedbudgetperformanceregressionandalgorithmselectionformodularcmaesvariants",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|neuroevolutionofselfinterpretableagents",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|sensitivityanalysisinconstrainedevolutionaryoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|surrogateassistedevolutionaryalgorithmformediumscalemultiobjectiveoptimisationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|surrogateassistedevolutionaryalgorithmformediumscalemultiobjectiveoptimisationproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|towardsdynamicalgorithmselectionfornumericalblackboxoptimizationinvestigatingbbobasausecase",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|asystematiccomparisonstudyonhyperparameteroptimisationofgraphneuralnetworksformolecularpropertyprediction",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|metricforevaluatingnormalizationmethodsinmultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|metricforevaluatingnormalizationmethodsinmultiobjectiveoptimization",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|metricforevaluatingnormalizationmethodsinmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|noveltyparticleswarmoptimisationfortrussoptimisationproblems",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|partialacoasagamutationoperatorappliedtotspinstances",
+     "token": "ACO",
+     "replacement": "ant colony optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|psafaprobabilisticsurrogateassistedframeworkforsingleobjectiveoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|psafaprobabilisticsurrogateassistedframeworkforsingleobjectiveoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|theimpactofhyperparametertuningforlandscapeawareperformanceregressionandalgorithmselection",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aboundedarchivebasedforbiobjectiveproblemsbasedondistanceanddominancetoavoidcyclicbehavior",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aboundedarchivebasedforbiobjectiveproblemsbasedondistanceanddominancetoavoidcyclicbehavior",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aboundedarchivebasedforbiobjectiveproblemsbasedondistanceanddominancetoavoidcyclicbehavior",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|animprovedparetofrontmodelingalgorithmforlargescalemanyobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|cmaeswithmarginlowerboundingmarginalprobabilityformixedintegerblackboxoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|dibbdistributingblackboxoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|effectivemutationrateadaptationthroughgroupeliteselection",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|multimodalmultiobjectivemodelbasedgeneticprogrammingtofindmultiplediversehighqualitymodels",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|nichingbasedevolutionarydiversityoptimizationforthetravelingsalespersonproblem",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|selectorselectingarepresentativebenchmarksuiteforreproduciblestatisticalcomparison",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|diversityoptimizationforthedetectionandconcealmentofspatiallydefinedcommunicationnetworks",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|howtomakemultiobjectiveevolutionaryalgorithmsinvarianttomonotonicallyincreasingtransformationofobjectivefunctions",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|howtomakemultiobjectiveevolutionaryalgorithmsinvarianttomonotonicallyincreasingtransformationofobjectivefunctions",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|manyobjectiveevolutionaryoptimizationusingdensitypeaksscoringselectionstrategy",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|manyobjectiveevolutionaryoptimizationusingdensitypeaksscoringselectionstrategy",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|noveltydetectionandfeedbackbasedonlinefeaturesubsetselectionfordatastreamsviaparallelhybridparticleswarmoptimizationalgorithm",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|anadaptiveoffspringgenerationwrapperforconstrainedmultimodalmultiobjectiveevolutionaryalgorithms",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|benchmarkingstoppingcriteriaforevolutionarymultiobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|evolvingmacroactionsformontecarlotreesearchinrealtimedomains",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|parentselectionmechanismsinelitistcrossoverbasedalgorithms",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PPSN|2022|adaptivefunctionvaluewarpingforsurrogatemodelassistedevolutionaryoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PReMI|2023|multiobjectivenonoverlappingfrontgenerationapivotbaseddeterministicnondominatedsortingapproach",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|asurrogateassistedoffspringgenerationmethodforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anexplorationonlyexploitationonlyhybridforlargescaleglobaloptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|animprovedmoeadframeworkwithmultoperatorstrategiesformultiobjectiveoptimizationproblemswithalargescaleofvariables",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|animprovedmoeadframeworkwithmultoperatorstrategiesformultiobjectiveoptimizationproblemswithalargescaleofvariables",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|weightvectorarrangementusingvirtualobjectivevectorsindecompositionbasedmoea",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|weightvectorarrangementusingvirtualobjectivevectorsindecompositionbasedmoea",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|acomparisonofevolutionaryalgorithmsfortrainingvariationalquantumclassifiers",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|amulticonstrainthandlingtechniquebasednichingevolutionaryalgorithmforconstrainedmultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|generalizationabilityoffeaturebasedperformancepredictionmodelsastatisticalanalysisacrossbenchmarks",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|amoreefficientrankonecovariancematrixupdateforevolutionstrategies",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|efficientoptimisationofnoisyfitnessfunctionswithpopulationbasedevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|anapplicationofstochasticdifferentialequationstoevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|anapplicationofstochasticdifferentialequationstoevolutionaryalgorithms",
+     "token": "normalised",
+     "replacement": "normalized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|anapplicationofstochasticdifferentialequationstoevolutionaryalgorithms",
+     "token": "randomised",
+     "replacement": "randomized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2023|generalbooleanfunctionbenchmarksuite",
+     "token": "no gradient",
+     "replacement": "black-box derivative-free",
+     "rule": "phrase",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2023|selfadaptationcanimprovethenoisetoleranceofevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|analysisoftheperformanceofalgorithmconfiguratorsforsearchheuristicswithglobalmutationoperators",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|covariancematrixadaptationfortherapidilluminationofbehaviorspace",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|evolvingdiversesetsoftoursforthetravellingsalespersonproblem",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|evolvingdiversesetsoftoursforthetravellingsalespersonproblem",
+     "token": "maximising",
+     "replacement": "maximizing",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|programsynthesisaslatentcontinuousoptimizationevolutionarysearchinneuralembeddings",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|hypervolumeinbiobjectiveoptimizationcannotconvergefasterthan1p",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|whennonelitismmeetstimelinkageproblems",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|lucieanevaluationandselectionmethodforstochasticproblems",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|theinfluenceofnoiseonmultiparentcrossoverforanislandmodelga",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|cooperativecoevolutionarymanyobjectiveembeddedmultilabelfeatureselectionwithdecompositionbasedpso",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|cooperativecoevolutionarymanyobjectiveembeddedmultilabelfeatureselectionwithdecompositionbasedpso",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|learningtoactthroughevolutionofneuraldiversityinrandomneuralnetworks",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|learningtoactthroughevolutionofneuraldiversityinrandomneuralnetworks",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|acombinationofcmaeswithprobabilitydistributionsofintegervariablesformixedintegerblackboxoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|acompetitiveswarmalgorithmbasedontricompetitivecriterionforconstrainedmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|sensitivityanalysisofsurrogateassistedbileveloptimisation",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|acomparisonofdimensionalityreductiontechniquesforvisualisingsearchbehaviour",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|covariancematrixadaptationevolutionstrategywithoutamatrix",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|greedyrandomisedadaptivesolutionbuilderusingpriorityrules",
+     "token": "neighbour",
+     "replacement": "neighbor",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|greedyrandomisedadaptivesolutionbuilderusingpriorityrules",
+     "token": "randomised",
+     "replacement": "randomized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|improvingdeepoptimisationforthemultidimensionalknapsackproblemusingelasticweightconsolidation",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|neighborhoodadaptivedifferentialevolution",
+     "token": "DE",
+     "replacement": "differential evolution",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|simulatedannealingbasedevolutionaryalgorithmforconstrainedmultimodalmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|deepreinforcementlearningbasedenvironmentalandmatingselectionforevolutionarymultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|multiobjectiveevolutionofpatchtokensfortabulartransformers",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|ontheuseofbiobjectiveevolutionaryalgorithmsforthestochasticmultipleknapsackproblemunderdynamicconstraints",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|ontheuseofbiobjectiveevolutionaryalgorithmsforthestochasticmultipleknapsackproblemunderdynamicconstraints",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|ontheuseofbiobjectiveevolutionaryalgorithmsforthestochasticmultipleknapsackproblemunderdynamicconstraints",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|weightvectorspecificationinmoeadtofindbalancedandpromisingsolutionsformulticriteriadecisionmaking",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|weightvectorspecificationinmoeadtofindbalancedandpromisingsolutionsformulticriteriadecisionmaking",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    }
+   ]
+  },
+  "suggestions": {
+   "count": 51,
+   "grouped": {
+    "HV": 31,
+    "ES": 6,
+    "GP": 12,
+    "COCO": 2
+   }
+  },
+  "systems": {
+   "blend": {
+    "baseline": {
+     "hit@1": 0.11648745519713262,
+     "hit@5": 0.18996415770609318,
+     "mrr": 0.15870171246515333
+    },
+    "normalised": {
+     "hit@1": 0.11469534050179211,
+     "hit@5": 0.1881720430107527,
+     "mrr": 0.15626173408431474
+    },
+    "harm": {
+     "hit@1": {
+      "diff": -0.0017921146953405018,
+      "lo": -0.012544802867383513,
+      "hi": 0.008960573476702509,
+      "n": 558
+     },
+     "hit@5": {
+      "diff": -0.0017921146953405018,
+      "lo": -0.010752688172043012,
+      "hi": 0.007168458781362007,
+      "n": 558
+     },
+     "mrr": {
+      "diff": -0.002439978380838596,
+      "lo": -0.010497382943619503,
+      "hi": 0.005106815725095294,
+      "n": 558
+     }
+    }
+   },
+   "stacked": {
+    "baseline": {
+     "hit@1": 0.17204301075268819,
+     "hit@5": 0.3763440860215054,
+     "mrr": 0.2546979006656426
+    },
+    "normalised": {
+     "hit@1": 0.17383512544802868,
+     "hit@5": 0.3781362007168459,
+     "mrr": 0.25545386015816124
+    },
+    "harm": {
+     "hit@1": {
+      "diff": 0.0017921146953405018,
+      "lo": -0.007168458781362007,
+      "hi": 0.010752688172043012,
+      "n": 558
+     },
+     "hit@5": {
+      "diff": 0.0017921146953405018,
+      "lo": -0.010752688172043012,
+      "hi": 0.016129032258064516,
+      "n": 558
+     },
+     "mrr": {
+      "diff": 0.0007559594925186324,
+      "lo": -0.005849974398361495,
+      "hi": 0.0074984354554247035,
+      "n": 558
+     }
+    }
+   }
+  }
+ },
+ "seed43": {
+  "reproduction": {
+   "n": 548,
+   "stacked_top5_equal_recorded": 548,
+   "blend_top5_equal_recorded": 548
+  },
+  "n": 548,
+  "applied_changes": {
+   "count": 254,
+   "queries_changed": 190,
+   "by_rule": {
+    "abbreviation": 229,
+    "variant": 20,
+    "phrase": 5
+   },
+   "grouped": [
+    {
+     "rule": "abbreviation",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "count": 40
+    },
+    {
+     "rule": "abbreviation",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "count": 36
+    },
+    {
+     "rule": "abbreviation",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "count": 35
+    },
+    {
+     "rule": "abbreviation",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "count": 30
+    },
+    {
+     "rule": "abbreviation",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "count": 29
+    },
+    {
+     "rule": "abbreviation",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "count": 22
+    },
+    {
+     "rule": "abbreviation",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "count": 18
+    },
+    {
+     "rule": "abbreviation",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "count": 12
+    },
+    {
+     "rule": "variant",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "count": 10
+    },
+    {
+     "rule": "phrase",
+     "token": "flat regions",
+     "replacement": "plateau",
+     "count": 4
+    },
+    {
+     "rule": "abbreviation",
+     "token": "DE",
+     "replacement": "differential evolution",
+     "count": 3
+    },
+    {
+     "rule": "variant",
+     "token": "normalised",
+     "replacement": "normalized",
+     "count": 3
+    },
+    {
+     "rule": "variant",
+     "token": "randomised",
+     "replacement": "randomized",
+     "count": 2
+    },
+    {
+     "rule": "variant",
+     "token": "neighbourhood",
+     "replacement": "neighborhood",
+     "count": 2
+    },
+    {
+     "rule": "variant",
+     "token": "neighbour",
+     "replacement": "neighbor",
+     "count": 1
+    },
+    {
+     "rule": "abbreviation",
+     "token": "CNN",
+     "replacement": "convolutional neural network",
+     "count": 1
+    },
+    {
+     "rule": "abbreviation",
+     "token": "NAS",
+     "replacement": "neural architecture search",
+     "count": 1
+    },
+    {
+     "rule": "variant",
+     "token": "maximising",
+     "replacement": "maximizing",
+     "count": 1
+    },
+    {
+     "rule": "abbreviation",
+     "token": "ACO",
+     "replacement": "ant colony optimization",
+     "count": 1
+    },
+    {
+     "rule": "abbreviation",
+     "token": "HPO",
+     "replacement": "hyperparameter optimization",
+     "count": 1
+    },
+    {
+     "rule": "phrase",
+     "token": "no gradient",
+     "replacement": "black-box derivative-free",
+     "count": 1
+    },
+    {
+     "rule": "variant",
+     "token": "grey",
+     "replacement": "gray",
+     "count": 1
+    }
+   ],
+   "all": [
+    {
+     "key": "CEC|2020|moeadwithrandompartialupdatestrategy",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|moeadwithrandompartialupdatestrategy",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|rieszsenergybasedreferencesetsformultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|animprovedmoeadframeworkwithmultoperatorstrategiesformultiobjectiveoptimizationproblemswithalargescaleofvariables",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|animprovedmoeadframeworkwithmultoperatorstrategiesformultiobjectiveoptimizationproblemswithalargescaleofvariables",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|improvingtheoptimizationperformancebyanadaptabledesignadynamicselectionofoperatorsviacriteriabasedmatrixforevolutionaryalgorithms",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|anichingbasedreproductionandpreselectionbasedmultiobjectivedifferentialevolutionformultimodalmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|hypervolumesubsetselectionfortriangularandinvertedtriangularparetofrontsofthreeobjectiveproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|hypervolumesubsetselectionfortriangularandinvertedtriangularparetofrontsofthreeobjectiveproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2019|evolvingdiversetspinstancesbymeansofnovelandcreativemutationoperators",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|analysisoftheperformanceofalgorithmconfiguratorsforsearchheuristicswithglobalmutationoperators",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|constrainthandlingwithinmoeadthroughanadditionalscalarizingfunction",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|constrainthandlingwithinmoeadthroughanadditionalscalarizingfunction",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|designingparallelisminsurrogateassistedmultiobjectiveoptimizationbasedondecomposition",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|designingparallelisminsurrogateassistedmultiobjectiveoptimizationbasedondecomposition",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|doescommaselectionhelptocopewithlocaloptima",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|sensitivityanalysisinconstrainedevolutionaryoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|asystematiccomparisonstudyonhyperparameteroptimisationofgraphneuralnetworksformolecularpropertyprediction",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|optimalstaticmutationstrengthdistributionsforthe1evolutionaryalgorithmononemax",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|selectorselectingarepresentativebenchmarksuiteforreproduciblestatisticalcomparison",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|sociallearningparticleswarmoptimizationwithtwosurrogatecollaborationforofflinedatadrivenmultiobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|hypernetworkbasedmultiobjectiveoptimizationwithnsgaii",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|sensitivityanalysisofsurrogateassistedbileveloptimisation",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|acontinuationmethodbasedoncmaes",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|crsgaclusterbasedregionselectiongeneticalgorithmsolvingmultiobjectivetravellingthiefproblem",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|greedyrandomisedadaptivesolutionbuilderusingpriorityrules",
+     "token": "neighbour",
+     "replacement": "neighbor",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|greedyrandomisedadaptivesolutionbuilderusingpriorityrules",
+     "token": "randomised",
+     "replacement": "randomized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|multiobjectivelshapedtestfunctions",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|multiobjectivelshapedtestfunctions",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|multiobjectivelshapedtestfunctions",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|neighborhoodadaptivedifferentialevolution",
+     "token": "DE",
+     "replacement": "differential evolution",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|simulatedannealingbasedevolutionaryalgorithmforconstrainedmultimodalmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|agenericframeworkforoptimisationunderuncertaintywithrecoursetheoryandexamples",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|anytimeanalysisonbinvaladaptiveparametershelp",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|deepreinforcementlearningbasedenvironmentalandmatingselectionforevolutionarymultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|ontheuseofbiobjectiveevolutionaryalgorithmsforthestochasticmultipleknapsackproblemunderdynamicconstraints",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|ontheuseofbiobjectiveevolutionaryalgorithmsforthestochasticmultipleknapsackproblemunderdynamicconstraints",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|ontheuseofbiobjectiveevolutionaryalgorithmsforthestochasticmultipleknapsackproblemunderdynamicconstraints",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|whenswitchingalgorithmshelpsatheoreticalstudyofonlinealgorithmselection",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|whenswitchingalgorithmshelpsatheoreticalstudyofonlinealgorithmselection",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PPSN|2016|onlinemodelselectionforrestrictedcovariancematrixadaptation",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PReMI|2023|attentionassistedpatchwisecnnforthesegmentationoffluidsfromtheretinalopticalcoherencetomographyimages",
+     "token": "CNN",
+     "replacement": "convolutional neural network",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PReMI|2023|fastconvergencetonearoptimalsolutionforjobshopschedulingusingcatswarmoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|anadaptivememeticpsystemtosolvethe01knapsackproblem",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anewarithmeticoptimizationalgorithmforsolvingrealworldmultiobjectivecec2021constrainedoptimizationproblemsdiversityanalysisandvalidations",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anewstepsizeadaptationruleforcmaesbasedonthepopulationmidpointfitness",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|multitasklearningformultiobjectiveevolutionaryneuralarchitecturesearch",
+     "token": "NAS",
+     "replacement": "neural architecture search",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|multitasklearningformultiobjectiveevolutionaryneuralarchitecturesearch",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|noveltysearchinparticleswarmoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|anoptimalparentcrossoverbaseddifferentialevolution",
+     "token": "DE",
+     "replacement": "differential evolution",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|amoreefficientrankonecovariancematrixupdateforevolutionstrategies",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|fixedbudgetperformanceofthe11eaonlinearfunctions",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|understandingsimpleasynchronousevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|anotherdifficultyofinvertedtriangularparetofrontsfordecompositionbasedmultiobjectivealgorithms",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|anotherdifficultyofinvertedtriangularparetofrontsfordecompositionbasedmultiobjectivealgorithms",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|fastmutationincrossoverbasedalgorithms",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|fastmutationincrossoverbasedalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|impactofnsgaiiobjectivesoneegfeatureselectionrelatedtomotorimagery",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|integratedvssequentialapproachesforselectingandtuningcmaesvariants",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|onthechoiceoftheparametercontrolmechanisminthe1geneticalgorithm",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|onthechoiceoftheparametercontrolmechanisminthe1geneticalgorithm",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|specificsingleandmultiobjectiveevolutionaryalgorithmsforthechanceconstrainedknapsackproblem",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|towardsdynamicalgorithmselectionfornumericalblackboxoptimizationinvestigatingbbobasausecase",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|directingevolutiontheautomateddesignofevolutionarypathwaysusingdirectedgraphs",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|hypervolumeinbiobjectiveoptimizationcannotconvergefasterthan1p",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|noveltyparticleswarmoptimisationfortrussoptimisationproblems",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aboundedarchivebasedforbiobjectiveproblemsbasedondistanceanddominancetoavoidcyclicbehavior",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aboundedarchivebasedforbiobjectiveproblemsbasedondistanceanddominancetoavoidcyclicbehavior",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aboundedarchivebasedforbiobjectiveproblemsbasedondistanceanddominancetoavoidcyclicbehavior",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|theinfluenceofnoiseonmultiparentcrossoverforanislandmodelga",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|acceleratedbayesianpreferencelearningforefficientevolutionarymultiobjectiveoptimisation",
+     "token": "normalised",
+     "replacement": "normalized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|amultiobjectiveevolutionaryalgorithmbasedonhierarchicalgroupingforlargescalemultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|amultiobjectiveevolutionaryalgorithmbasedonhierarchicalgroupingforlargescalemultiobjectiveoptimization",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|improvingtheperformanceofeabasedmultipopulationmodelsforfeatureselectionproblemsbyreducingtheindividualsizeintheinitialpopulation",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|acomparisonofdimensionalityreductiontechniquesforvisualisingsearchbehaviour",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|alargelanguagemodelassistedevolutionaryalgorithmforexpensiveconstrainedmultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|alargelanguagemodelassistedevolutionaryalgorithmforexpensiveconstrainedmultiobjectiveoptimization",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|cotleacopulabasedtransferlearningevolutionaryalgorithmformultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|cotleacopulabasedtransferlearningevolutionaryalgorithmformultiobjectiveoptimizationproblems",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|cotleacopulabasedtransferlearningevolutionaryalgorithmformultiobjectiveoptimizationproblems",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|benchmarkingstoppingcriteriaforevolutionarymultiobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|evolvingmacroactionsformontecarlotreesearchinrealtimedomains",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|parentselectionmechanismsinelitistcrossoverbasedalgorithms",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|s3lraxnesstepsizeandshapeseparatedlearningrateadaptationforexponentialnaturalevolutionstrategy",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PReMI|2015|performanceofproposedpsoonbenchmarkfunctions",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|handlingconstrainedmultiobjectiveoptimizationwithobjectivespacemappingtodecisionspacebasedonextremelearningmachine",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|handlingconstrainedmultiobjectiveoptimizationwithobjectivespacemappingtodecisionspacebasedonextremelearningmachine",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|multipopulationevolutionaryalgorithmformultimodalmultiobjectiveoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|multipopulationevolutionaryalgorithmformultimodalmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|acovariancematrixadaptationevolutionstrategybasedmantarayforagingoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|aversionofnlshaderspalgorithmwithmidpointforcec2022singleobjectiveboundconstrainedproblems",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|methodstodetectandaddressstallinparticleswarmoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|thealgorithmselectionproblemforsolvingsudokuwithmetaheuristics",
+     "token": "neighbourhood",
+     "replacement": "neighborhood",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|thecombinationofmoeadandwofforsolvinghighdimensionalexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|thecombinationofmoeadandwofforsolvinghighdimensionalexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|thecombinationofmoeadandwofforsolvinghighdimensionalexpensivemultiobjectiveoptimizationproblems",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|generalizationabilityoffeaturebasedperformancepredictionmodelsastatisticalanalysisacrossbenchmarks",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2019|sharpboundsontheruntimeofthe11eaviadriftanalysisandanalyticcombinatorialtools",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2023|curingillconditionalityviarepresentationagnosticdistancedrivenperturbations",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2023|selfadaptationcanimprovethenoisetoleranceofevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|atightlowerboundontheexpectedruntimeofstandardsteadystategeneticalgorithms",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|atightlowerboundontheexpectedruntimeofstandardsteadystategeneticalgorithms",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|covariancematrixadaptationfortherapidilluminationofbehaviorspace",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|effectsofdominanceresistantsolutionsontheperformanceofevolutionarymultiobjectiveandmanyobjectivealgorithms",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|effectsofdominanceresistantsolutionsontheperformanceofevolutionarymultiobjectiveandmanyobjectivealgorithms",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|effectsofdominanceresistantsolutionsontheperformanceofevolutionarymultiobjectiveandmanyobjectivealgorithms",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|gapfindingandvalidationinevolutionarymultiandmanyobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|programsynthesisaslatentcontinuousoptimizationevolutionarysearchinneuralembeddings",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|selfadjustingevolutionaryalgorithmsformultimodaloptimization",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|sparserewardexplorationvianoveltysearchandemitters",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|whennonelitismmeetstimelinkageproblems",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|anenhancedadaptivegeometryevolutionaryalgorithmusingstochasticdiversitymechanism",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|anenhancedadaptivegeometryevolutionaryalgorithmusingstochasticdiversitymechanism",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|evolutionarydiversityoptimisationforthetravelingthiefproblem",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|hardproblemsareeasierforsuccessbasedparametercontrol",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|lucieanevaluationandselectionmethodforstochasticproblems",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|theimportanceoflandscapefeaturesforperformancepredictionofmodularcmaesvariants",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|acompetitiveswarmalgorithmbasedontricompetitivecriterionforconstrainedmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|howtomakemultiobjectiveevolutionaryalgorithmsinvarianttomonotonicallyincreasingtransformationofobjectivefunctions",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|howtomakemultiobjectiveevolutionaryalgorithmsinvarianttomonotonicallyincreasingtransformationofobjectivefunctions",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|cmaeswithindividualadaptivereevaluationforblackboxvalueatriskoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|covariancematrixadaptationevolutionstrategywithoutamatrix",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|abicriteriaselectionframeworkforincorporatingpreferenceinformationintoevolutionarymultiobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|abicriteriaselectionframeworkforincorporatingpreferenceinformationintoevolutionarymultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|anadaptiveoffspringgenerationwrapperforconstrainedmultimodalmultiobjectiveevolutionaryalgorithms",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|energyawaremetaheuristics",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|evaluationofelementwiseeffectivenessestimationforaugmentedlagrangiancmaes",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|multiobjectiveevolutionofpatchtokensfortabulartransformers",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|weightvectorspecificationinmoeadtofindbalancedandpromisingsolutionsformulticriteriadecisionmaking",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|weightvectorspecificationinmoeadtofindbalancedandpromisingsolutionsformulticriteriadecisionmaking",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PPSN|2022|adaptivefunctionvaluewarpingforsurrogatemodelassistedevolutionaryoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|asurrogateassistedoffspringgenerationmethodforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|balancingtheinfluenceofevolutionaryoperatorsforglobaloptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|multimanyobjectiveoptimizationviaanewpreferenceindicator",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|multimanyobjectiveoptimizationviaanewpreferenceindicator",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|multimanyobjectiveoptimizationviaanewpreferenceindicator",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|searchspacesamplingbysimulatedannealingforidentifyingrobustsolutionsincoursetimetabling",
+     "token": "flat regions",
+     "replacement": "plateau",
+     "rule": "phrase",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|ageneticalgorithmwithtreestructuredmutationforhyperparameteroptimisationofgraphneuralnetworks",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anexplorationonlyexploitationonlyhybridforlargescaleglobaloptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|pathplanningbasedonmultiobjectivetopologicalmap",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|mmesimprovedmayflyalgorithmbasedonelectrostaticoptimizationalgorithm",
+     "token": "flat regions",
+     "replacement": "plateau",
+     "rule": "phrase",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|randomlearningparticleswarmoptimizationwithquasinewtonexploitationmechanism",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|acomparisonofevolutionaryalgorithmsfortrainingvariationalquantumclassifiers",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|deepreinforcementlearningbasedadaptiveenvironmentalselectionforevolutionarymultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|ontheblackboxcomplexityofexamplefunctionstherealjumpfunction",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|ontheblackboxcomplexityofexamplefunctionstherealjumpfunction",
+     "token": "flat regions",
+     "replacement": "plateau",
+     "rule": "phrase",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|ontheblackboxcomplexityofexamplefunctionstherealjumpfunction",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|analysisofthe11eaonsubclassesoflinearfunctionsunderuniformandlinearconstraints",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|resamplingvsrecombinationastatisticalruntimeestimation",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2019|atightruntimeanalysisforthe1gaonleadingones",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2021|doadditionaloptimaspeedupevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|computationoftheimprovementdirectionsoftheparetofrontanditsapplicationtomoeas",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|computationoftheimprovementdirectionsoftheparetofrontanditsapplicationtomoeas",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|computationoftheimprovementdirectionsoftheparetofrontanditsapplicationtomoeas",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|effectivereinforcementlearningthroughevolutionarysurrogateassistedprescription",
+     "token": "DE",
+     "replacement": "differential evolution",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|evolvingdiversesetsoftoursforthetravellingsalespersonproblem",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|evolvingdiversesetsoftoursforthetravellingsalespersonproblem",
+     "token": "maximising",
+     "replacement": "maximizing",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|multilayerheterogeneousensemblewithclassifierandfeatureselection",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|neuroevolutionofselfinterpretableagents",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|surrogateassistedmultiobjectivecombinatorialoptimizationbasedondecompositionandwalshbasis",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|surrogateassistedmultiobjectivecombinatorialoptimizationbasedondecompositionandwalshbasis",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|geneticalgorithmnichingbyquasiinfinitememory",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|partialacoasagamutationoperatorappliedtotspinstances",
+     "token": "ACO",
+     "replacement": "ant colony optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|psafaprobabilisticsurrogateassistedframeworkforsingleobjectiveoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|psafaprobabilisticsurrogateassistedframeworkforsingleobjectiveoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aclassificationassistedlevelbasedlearningevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|aclassificationassistedlevelbasedlearningevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|cmaeswithmarginlowerboundingmarginalprobabilityformixedintegerblackboxoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|dibbdistributingblackboxoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|effectivemutationrateadaptationthroughgroupeliteselection",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|molediggingtunnelsthroughmultimodalmultiobjectivelandscapes",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|nichingbasedevolutionarydiversityoptimizationforthetravelingsalespersonproblem",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|regionofinterestbasednondominatedsortinggeneticalgorithmiianinviteandconquerapproach",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|diversityoptimizationforthedetectionandconcealmentofspatiallydefinedcommunicationnetworks",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|particleswarmoptimizationwithringtopologyformultimodalmultiobjectiveproblems",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|acombinationofcmaeswithprobabilitydistributionsofintegervariablesformixedintegerblackboxoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|noveltydetectionandfeedbackbasedonlinefeaturesubsetselectionfordatastreamsviaparallelhybridparticleswarmoptimizationalgorithm",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|simpledistributedbitclimberformanyobjectiveoptimizationofbinaryepistaticproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|simpledistributedbitclimberformanyobjectiveoptimizationofbinaryepistaticproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|towardsanevolutionaryapproachforexplotingcoreknowledgeinartificialintelligence",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|searchspaceselectionusingconstrainedmixedintegeroptimizationmethod",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|automaticallydesigningnovelevolutionaryarchitectures",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|dominanceboundarybasedreferencepointgenerationforindicatorbasedmultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|effectofmirroredorthogonalsamplingforcmaesonmultimodalproblems",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PPSN|2024|parallelproblemsolvingfromnatureppsnxviii",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PPSN|2024|parallelproblemsolvingfromnatureppsnxviii",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PReMI|2023|multiobjectivenonoverlappingfrontgenerationapivotbaseddeterministicnondominatedsortingapproach",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|iteratedproblemreformulationforevolutionarylargescalemultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2020|pathplanningofuavsunderdynamicenvironmentbasedonahierarchicalrecursivemultiagentgeneticalgorithm",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anapproximateddominationrelationshipbasedonbinaryclassifiersforevolutionarymultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|anapproximateddominationrelationshipbasedonbinaryclassifiersforevolutionarymultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|avoronoineighborhoodbaseddifferentialevolutionalgorithmformultimodalmultiobjectiveoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|geneticalgorithmassistedhidmspsoanewhybridalgorithmforglobaloptimisation",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|hidmspsowithbioinspiredfissionfusionbehaviourandaquorumdecisionmechanism",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|psowithcoupledmaplatticeandworkerantslaw",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|transferlearningbasedevolutionaryalgorithmforbileveloptimizationproblems",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|weightvectorarrangementusingvirtualobjectivevectorsindecompositionbasedmoea",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2021|weightvectorarrangementusingvirtualobjectivevectorsindecompositionbasedmoea",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2022|chameleonswarmalgorithmenhancedbydifferentialevolution",
+     "token": "HPO",
+     "replacement": "hyperparameter optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|amodifiedmoeadbasedonguidedsearchdirectionsforlargescalemultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|amodifiedmoeadbasedonguidedsearchdirectionsforlargescalemultiobjectiveoptimization",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|amodifiedmoeadbasedonguidedsearchdirectionsforlargescalemultiobjectiveoptimization",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|amulticonstrainthandlingtechniquebasednichingevolutionaryalgorithmforconstrainedmultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2023|effectsofparetosetontheperformanceofproblemreformulationbasedlargescalemultiobjectiveoptimizationalgorithms",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|ametalearningbasedsurrogateassistedevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|ametalearningbasedsurrogateassistedevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "CEC|2024|ametalearningbasedsurrogateassistedevolutionaryalgorithmforexpensivemultiobjectiveoptimizationproblems",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2015|efficientoptimisationofnoisyfitnessfunctionswithpopulationbasedevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|anapplicationofstochasticdifferentialequationstoevolutionaryalgorithms",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|anapplicationofstochasticdifferentialequationstoevolutionaryalgorithms",
+     "token": "normalised",
+     "replacement": "normalized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|anapplicationofstochasticdifferentialequationstoevolutionaryalgorithms",
+     "token": "randomised",
+     "replacement": "randomized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2017|convergenceoffactoredevolutionaryalgorithms",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "FOGA|2023|generalbooleanfunctionbenchmarksuite",
+     "token": "no gradient",
+     "replacement": "black-box derivative-free",
+     "rule": "phrase",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|dosophisticatedevolutionaryalgorithmsperformbetterthansimpleones",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|dosophisticatedevolutionaryalgorithmsperformbetterthansimpleones",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|fixedtargetruntimeanalysis",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|landscapeawarefixedbudgetperformanceregressionandalgorithmselectionformodularcmaesvariants",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|segmentedinitializationandoffspringmodificationinevolutionaryalgorithmsforbiobjectivefeatureselection",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|segmentedinitializationandoffspringmodificationinevolutionaryalgorithmsforbiobjectivefeatureselection",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|segmentedinitializationandoffspringmodificationinevolutionaryalgorithmsforbiobjectivefeatureselection",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|surrogateassistedevolutionaryalgorithmformediumscalemultiobjectiveoptimisationproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|surrogateassistedevolutionaryalgorithmformediumscalemultiobjectiveoptimisationproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2020|whymanytravellingsalesmanprobleminstancesareeasierthanyouthink",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|bayesianpreferencelearningforinteractivemultiobjectiveoptimisation",
+     "token": "normalised",
+     "replacement": "normalized",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|environmentalselectionusingafuzzyclassifierformultiobjectiveevolutionaryalgorithms",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|metricforevaluatingnormalizationmethodsinmultiobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|metricforevaluatingnormalizationmethodsinmultiobjectiveoptimization",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|metricforevaluatingnormalizationmethodsinmultiobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|personalizingperformanceregressionmodelstoblackboxoptimizationproblems",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2021|theimpactofhyperparametertuningforlandscapeawareperformanceregressionandalgorithmselection",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|animprovedparetofrontmodelingalgorithmforlargescalemanyobjectiveoptimization",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|atwophaseframeworkwithabziersimplexbasedinterpolationmethodforcomputationallyexpensivemultiobjectiveoptimization",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|betterapproximationguaranteesforthensgaiibyusingthecurrentcrowdingdistance",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|componentwiseanalysisofautomaticallydesignedmultiobjectivealgorithmsonconstrainedproblems",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|componentwiseanalysisofautomaticallydesignedmultiobjectivealgorithmsonconstrainedproblems",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|componentwiseanalysisofautomaticallydesignedmultiobjectivealgorithmsonconstrainedproblems",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|costvsaccuracyofsamplinginmultiobjectivecombinatorialexploratorylandscapeanalysis",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|costvsaccuracyofsamplinginmultiobjectivecombinatorialexploratorylandscapeanalysis",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|guidedlocalsearchwithanadaptiveneighbourhoodsizeheuristicforlargescalevehicleroutingproblems",
+     "token": "neighbourhood",
+     "replacement": "neighborhood",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2022|multimodalmultiobjectivemodelbasedgeneticprogrammingtofindmultiplediversehighqualitymodels",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|cooperativecoevolutionarymanyobjectiveembeddedmultilabelfeatureselectionwithdecompositionbasedpso",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|cooperativecoevolutionarymanyobjectiveembeddedmultilabelfeatureselectionwithdecompositionbasedpso",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|effectiveeegfeatureselectionforinterpretablemddmajordepressivedisorderclassification",
+     "token": "NSGA-II",
+     "replacement": "non-dominated sorting genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|learningtoactthroughevolutionofneuraldiversityinrandomneuralnetworks",
+     "token": "GA",
+     "replacement": "genetic algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|learningtoactthroughevolutionofneuraldiversityinrandomneuralnetworks",
+     "token": "CMA-ES",
+     "replacement": "covariance matrix adaptation evolution strategy",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2023|semisupervisedlearningwithcoevolutionarygenerativeadversarialnetworks",
+     "token": "grey",
+     "replacement": "gray",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|manyobjectiveevolutionaryoptimizationusingdensitypeaksscoringselectionstrategy",
+     "token": "MOEA",
+     "replacement": "multi-objective evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2024|manyobjectiveevolutionaryoptimizationusingdensitypeaksscoringselectionstrategy",
+     "token": "MOEA/D",
+     "replacement": "multi-objective evolutionary algorithm based on decomposition",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|improvingdeepoptimisationforthemultidimensionalknapsackproblemusingelasticweightconsolidation",
+     "token": "optimisation",
+     "replacement": "optimization",
+     "rule": "variant",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|modeladaptivereferencepointsgenerationbasedongaussianprocessformanyobjectiveoptimization",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2025|usingvariableinteractiongraphstoimproveparticleswarmoptimization",
+     "token": "PSO",
+     "replacement": "particle swarm optimization",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|evobatchaminibatchcomputeconstrainedevolutionaryalgorithmreducesthegeneralizationgapindeeplearning",
+     "token": "flat regions",
+     "replacement": "plateau",
+     "rule": "phrase",
+     "confidence": 1.0
+    },
+    {
+     "key": "GECCO|2026|stablenormalizationforpreferencebasedsubsetselectionwithanunboundedexternalarchive",
+     "token": "IGD",
+     "replacement": "inverted generational distance",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    },
+    {
+     "key": "PReMI|2011|436_paper.pdf|untitled",
+     "token": "EA",
+     "replacement": "evolutionary algorithm",
+     "rule": "abbreviation",
+     "confidence": 1.0
+    }
+   ]
+  },
+  "suggestions": {
+   "count": 49,
+   "grouped": {
+    "HV": 30,
+    "GP": 12,
+    "ES": 5,
+    "COCO": 2
+   }
+  },
+  "systems": {
+   "blend": {
+    "baseline": {
+     "hit@1": 0.11131386861313869,
+     "hit@5": 0.2116788321167883,
+     "mrr": 0.15987646275055034
+    },
+    "normalised": {
+     "hit@1": 0.11131386861313869,
+     "hit@5": 0.21350364963503649,
+     "mrr": 0.16147317807901748
+    },
+    "harm": {
+     "hit@1": {
+      "diff": 0.0,
+      "lo": -0.010948905109489052,
+      "hi": 0.010948905109489052,
+      "n": 548
+     },
+     "hit@5": {
+      "diff": 0.0018248175182481751,
+      "lo": -0.0072992700729927005,
+      "hi": 0.010948905109489052,
+      "n": 548
+     },
+     "mrr": {
+      "diff": 0.0015967153284671533,
+      "lo": -0.005986415247364152,
+      "hi": 0.009184914841849148,
+      "n": 548
+     }
+    }
+   },
+   "stacked": {
+    "baseline": {
+     "hit@1": 0.16605839416058393,
+     "hit@5": 0.3521897810218978,
+     "mrr": 0.2435754837214691
+    },
+    "normalised": {
+     "hit@1": 0.16970802919708028,
+     "hit@5": 0.3594890510948905,
+     "mrr": 0.24577323021666087
+    },
+    "harm": {
+     "hit@1": {
+      "diff": 0.0036496350364963502,
+      "lo": -0.005474452554744526,
+      "hi": 0.012773722627737226,
+      "n": 548
+     },
+     "hit@5": {
+      "diff": 0.0072992700729927005,
+      "lo": -0.0072992700729927005,
+      "hi": 0.021897810218978103,
+      "n": 548
+     },
+     "mrr": {
+      "diff": 0.0021977464951917504,
+      "lo": -0.004278183292781833,
+      "hi": 0.008544780442590662,
+      "n": 548
+     }
+    }
+   }
+  }
+ }
+}
