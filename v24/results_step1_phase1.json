@@ -1,0 +1,5357 @@
+{
+ "label": "EXPLORATORY, NOT QUOTABLE (Phase 1: all glossary entries, including draft)",
+ "phase": 1,
+ "module_version": "v2.4-normalise-0.1",
+ "glossary_sha256": "7d77273cea71d265a0a64f16a0e9c194577dab250e142b98c4b8fd45b8085f9a",
+ "glossary_entries_used": 110,
+ "n": 55,
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 42
+ },
+ "baseline_reproduction": {
+  "blend_top5_equal_saved": 55,
+  "stacked_top5_equal_saved": 55
+ },
+ "test1": {
+  "blend": {
+   "hit@1": {
+    "baseline": 0.38181818181818183,
+    "normalised": 0.41818181818181815,
+    "diff": 0.03636363636363636,
+    "lo": -0.05454545454545454,
+    "hi": 0.12727272727272726,
+    "n": 55
+   },
+   "hit@5": {
+    "baseline": 0.6,
+    "normalised": 0.6,
+    "diff": 0.0,
+    "lo": -0.07272727272727272,
+    "hi": 0.07272727272727272,
+    "n": 55
+   },
+   "mrr": {
+    "baseline": 0.4679220779220779,
+    "normalised": 0.4951731601731602,
+    "diff": 0.027251082251082255,
+    "lo": -0.045909090909090906,
+    "hi": 0.0975108225108225,
+    "n": 55
+   },
+   "gold_moves": [
+    {
+     "query_id": "Q05",
+     "gold_entered_top5": [
+      "F00196",
+      "F00499"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 0.0,
+     "hit5_normalised": 1.0
+    },
+    {
+     "query_id": "Q11",
+     "gold_entered_top5": [
+      "F01489"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 1.0,
+     "hit5_normalised": 1.0
+    },
+    {
+     "query_id": "Q16",
+     "gold_entered_top5": [],
+     "gold_left_top5": [
+      "F01863"
+     ],
+     "hit5_baseline": 1.0,
+     "hit5_normalised": 0.0
+    },
+    {
+     "query_id": "Q36",
+     "gold_entered_top5": [
+      "F00205"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 1.0,
+     "hit5_normalised": 1.0
+    },
+    {
+     "query_id": "Q37",
+     "gold_entered_top5": [],
+     "gold_left_top5": [
+      "F00120"
+     ],
+     "hit5_baseline": 1.0,
+     "hit5_normalised": 0.0
+    },
+    {
+     "query_id": "Q45",
+     "gold_entered_top5": [
+      "F00033"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 0.0,
+     "hit5_normalised": 1.0
+    },
+    {
+     "query_id": "Q47",
+     "gold_entered_top5": [
+      "F00434"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 1.0,
+     "hit5_normalised": 1.0
+    }
+   ]
+  },
+  "stacked": {
+   "hit@1": {
+    "baseline": 0.2,
+    "normalised": 0.23636363636363636,
+    "diff": 0.03636363636363636,
+    "lo": -0.03636363636363636,
+    "hi": 0.10909090909090909,
+    "n": 55
+   },
+   "hit@5": {
+    "baseline": 0.4909090909090909,
+    "normalised": 0.5454545454545454,
+    "diff": 0.05454545454545454,
+    "lo": -0.01818181818181818,
+    "hi": 0.12727272727272726,
+    "n": 55
+   },
+   "mrr": {
+    "baseline": 0.33627705627705623,
+    "normalised": 0.36777056277056275,
+    "diff": 0.0314935064935065,
+    "lo": -0.016219336219336217,
+    "hi": 0.08685425685425685,
+    "n": 55
+   },
+   "gold_moves": [
+    {
+     "query_id": "Q05",
+     "gold_entered_top5": [
+      "F00196",
+      "F00499"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 0.0,
+     "hit5_normalised": 1.0
+    },
+    {
+     "query_id": "Q11",
+     "gold_entered_top5": [
+      "F01489"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 0.0,
+     "hit5_normalised": 1.0
+    },
+    {
+     "query_id": "Q36",
+     "gold_entered_top5": [
+      "F01671"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 0.0,
+     "hit5_normalised": 1.0
+    },
+    {
+     "query_id": "Q37",
+     "gold_entered_top5": [],
+     "gold_left_top5": [
+      "F00120"
+     ],
+     "hit5_baseline": 1.0,
+     "hit5_normalised": 0.0
+    },
+    {
+     "query_id": "Q39",
+     "gold_entered_top5": [
+      "F00445"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 0.0,
+     "hit5_normalised": 1.0
+    },
+    {
+     "query_id": "Q40",
+     "gold_entered_top5": [
+      "F00653"
+     ],
+     "gold_left_top5": [],
+     "hit5_baseline": 1.0,
+     "hit5_normalised": 1.0
+    }
+   ]
+  }
+ },
+ "test2": {
+  "seed42": {
+   "n_typos": 112,
+   "typos_restored_exactly": 88,
+   "systems": {
+    "blend": {
+     "hit5_clean": 0.6,
+     "hit5_typo": 0.5454545454545454,
+     "hit5_typo_normalised": 0.5818181818181818,
+     "drop": {
+      "diff": 0.05454545454545454,
+      "lo": -0.01818181818181818,
+      "hi": 0.12727272727272726,
+      "n": 55
+     },
+     "recovered": {
+      "diff": 0.03636363636363636,
+      "lo": -0.05454545454545454,
+      "hi": 0.14545454545454545,
+      "n": 55
+     },
+     "recovery_ratio": {
+      "ratio": 0.6666666666666666,
+      "lo": -2.0,
+      "hi": 3.0,
+      "resamples_with_positive_drop": 8797
+     }
+    },
+    "stacked": {
+     "hit5_clean": 0.4909090909090909,
+     "hit5_typo": 0.4727272727272727,
+     "hit5_typo_normalised": 0.5272727272727272,
+     "drop": {
+      "diff": 0.01818181818181818,
+      "lo": -0.07272727272727272,
+      "hi": 0.10909090909090909,
+      "n": 55
+     },
+     "recovered": {
+      "diff": 0.05454545454545454,
+      "lo": -0.05454545454545454,
+      "hi": 0.18181818181818182,
+      "n": 55
+     },
+     "recovery_ratio": {
+      "ratio": 3.0,
+      "lo": 0.0,
+      "hi": 5.0,
+      "resamples_with_positive_drop": 5695
+     }
+    }
+   },
+   "queries": [
+    {
+     "query_id": "Q01",
+     "typo_text": "what are the 'stadard' test poblems for multi objectbve stuff",
+     "typos": [
+      {
+       "word": "standard",
+       "typo": "stadard",
+       "op": "del"
+      },
+      {
+       "word": "problems",
+       "typo": "poblems",
+       "op": "del"
+      },
+      {
+       "word": "objective",
+       "typo": "objectbve",
+       "op": "sub"
+      }
+     ],
+     "normalised": "what are the 'standard' test problems for multi objective stuff",
+     "changes": [
+      {
+       "token": "stadard",
+       "replacement": "standard",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "poblems",
+       "replacement": "problems",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "objectbve",
+       "replacement": "objective",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q02",
+     "typo_text": "want to compare aainst this years single objective competition winners on the same functions, 10D and 20D, bound constrained. which is the newest set?",
+     "typos": [
+      {
+       "word": "against",
+       "typo": "aainst",
+       "op": "del"
+      }
+     ],
+     "normalised": "want to compare against this years single objective competition winner on the same functions, 10D and 20D, bound constrained. which is the newest set?",
+     "changes": [
+      {
+       "token": "aainst",
+       "replacement": "against",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "winners",
+       "replacement": "winner",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q03",
+     "typo_text": "i have a ftiness function from a simualtor that takes ~2 min per eval. what sxould i even test on first",
+     "typos": [
+      {
+       "word": "fitness",
+       "typo": "ftiness",
+       "op": "swap"
+      },
+      {
+       "word": "simulator",
+       "typo": "simualtor",
+       "op": "swap"
+      },
+      {
+       "word": "should",
+       "typo": "sxould",
+       "op": "sub"
+      }
+     ],
+     "normalised": "i have a fitness function from a simulator that takes ~2 min per eval. what should i even test on first",
+     "changes": [
+      {
+       "token": "ftiness",
+       "replacement": "fitness",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "simualtor",
+       "replacement": "simulator",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "sxould",
+       "replacement": "should",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q04",
+     "typo_text": "my MOEA is for dynamic problems, the preto front moves every 10 generations or so. need standard dcynamic multi-objective test problems",
+     "typos": [
+      {
+       "word": "pareto",
+       "typo": "preto",
+       "op": "del"
+      },
+      {
+       "word": "dynamic",
+       "typo": "dcynamic",
+       "op": "ins"
+      }
+     ],
+     "normalised": "my MOEA is for dynamic problems, the preto front modes every 10 generations or so. need standard dynamic multi-objective test problems evolutionary algorithm",
+     "changes": [
+      {
+       "token": "preto",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "moves",
+       "replacement": "modes",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "dcynamic",
+       "replacement": "dynamic",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "MOEA",
+       "replacement": "multi-objective evolutionary algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q05",
+     "typo_text": "my TSP heuristic shouild scale to reallo large instances, 10k+ cities, some clustered. which instance libraries have that with best known tours",
+     "typos": [
+      {
+       "word": "should",
+       "typo": "shouild",
+       "op": "ins"
+      },
+      {
+       "word": "really",
+       "typo": "reallo",
+       "op": "sub"
+      }
+     ],
+     "normalised": "my TSP heuristic should scale to really large instances, 10k+ cities, some clustered. which instance libraries have that with best known tours travelling salesman problem traveling salesman",
+     "changes": [
+      {
+       "token": "shouild",
+       "replacement": "should",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "reallo",
+       "replacement": "really",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "TSP",
+       "replacement": "travelling salesman problem traveling salesman",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q06",
+     "typo_text": "evolving boolesan programs / classifier systems on tasks where address bits selec one data bit, or where the output depends on whether the wumber of ones is odd or even",
+     "typos": [
+      {
+       "word": "boolean",
+       "typo": "boolesan",
+       "op": "ins"
+      },
+      {
+       "word": "select",
+       "typo": "selec",
+       "op": "del"
+      },
+      {
+       "word": "number",
+       "typo": "wumber",
+       "op": "sub"
+      }
+     ],
+     "normalised": "evolving boolean programs / classifier systems on tasks where address bits elec one data bit, or where the output depends on whether the number of ones is odd or even",
+     "changes": [
+      {
+       "token": "boolesan",
+       "replacement": "boolean",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "selec",
+       "replacement": "elec",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "depends",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "wumber",
+       "replacement": "number",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q07",
+     "typo_text": "road salting / waste collection type routing where the demand is on the streets not on nodes, and the demands are uhncertain",
+     "typos": [
+      {
+       "word": "uncertain",
+       "typo": "uhncertain",
+       "op": "ins"
+      }
+     ],
+     "normalised": "road salting / waste collection type routing where the demand is on the street not on nodes, and the demands are uncertain",
+     "changes": [
+      {
+       "token": "salting",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "streets",
+       "replacement": "street",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "uhncertain",
+       "replacement": "uncertain",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q08",
+     "typo_text": "procedural content generation, evolving levels for 2D platformer games and dungeonus for adventure games, judged by playability",
+     "typos": [
+      {
+       "word": "dungeons",
+       "typo": "dungeonus",
+       "op": "ins"
+      }
+     ],
+     "normalised": "procedural content generation, evolving levels for 2D platform games and dungeons for venture games, judge by playability",
+     "changes": [
+      {
+       "token": "platformer",
+       "replacement": "platform",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "dungeonus",
+       "replacement": "dungeons",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "adventure",
+       "replacement": "venture",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "judged",
+       "replacement": "judge",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "playability",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q09",
+     "typo_text": "looking for functions with big flat plavteaus where fitness only changes in steps, so small moves dont change anything at all. 10 to 30 vtariables is fine",
+     "typos": [
+      {
+       "word": "plateaus",
+       "typo": "plavteaus",
+       "op": "ins"
+      },
+      {
+       "word": "variables",
+       "typo": "vtariables",
+       "op": "ins"
+      }
+     ],
+     "normalised": "looking for functions with big flat plateaus where fitness only changes in steps, so small modes dont change anything at all. 10 to 30 variables is fine",
+     "changes": [
+      {
+       "token": "plavteaus",
+       "replacement": "plateaus",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "moves",
+       "replacement": "modes",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "vtariables",
+       "replacement": "variables",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q10",
+     "typo_text": "structural optimistion with two objectives, min weight and min dispalcement for truss structures. which test cases are commo",
+     "typos": [
+      {
+       "word": "optimisation",
+       "typo": "optimistion",
+       "op": "del"
+      },
+      {
+       "word": "displacement",
+       "typo": "dispalcement",
+       "op": "swap"
+      },
+      {
+       "word": "common",
+       "typo": "commo",
+       "op": "del"
+      }
+     ],
+     "normalised": "structural optimisation with two objectives, min weight and min displacement for truss structures. which test cases are commo multi-objective",
+     "changes": [
+      {
+       "token": "optimistion",
+       "replacement": "optimisation",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "dispalcement",
+       "replacement": "displacement",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "commo",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "two objectives",
+       "replacement": "multi-objective",
+       "rule": "phrase",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q11",
+     "typo_text": "my constmaint hgandling for MOEAs needs problems where infeasible barriers sit right in front of the true front. two objectives, maybe 15 vars",
+     "typos": [
+      {
+       "word": "constraint",
+       "typo": "constmaint",
+       "op": "sub"
+      },
+      {
+       "word": "handling",
+       "typo": "hgandling",
+       "op": "ins"
+      }
+     ],
+     "normalised": "my constraint handling for MOEAs needs problems where infeasible barriers sit right in front of the true front. two objectives, maybe 15 vars multi-objective evolutionary algorithms",
+     "changes": [
+      {
+       "token": "constmaint",
+       "replacement": "constraint",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "hgandling",
+       "replacement": "handling",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "MOEAs",
+       "replacement": "multi-objective evolutionary algorithms",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q12",
+     "typo_text": "scheduling with two objectvies, mkaespan and total energy (or tardiness) on a flow line. need bi-obhjective instances",
+     "typos": [
+      {
+       "word": "objectives",
+       "typo": "objectvies",
+       "op": "swap"
+      },
+      {
+       "word": "makespan",
+       "typo": "mkaespan",
+       "op": "swap"
+      },
+      {
+       "word": "objective",
+       "typo": "obhjective",
+       "op": "ins"
+      }
+     ],
+     "normalised": "scheduling with two objectives, makespan and total energy (or tardiness) on a flow line. need bi-objective instances multi-objective",
+     "changes": [
+      {
+       "token": "objectvies",
+       "replacement": "objectives",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "mkaespan",
+       "replacement": "makespan",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "obhjective",
+       "replacement": "objective",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "two objectives",
+       "replacement": "multi-objective",
+       "rule": "phrase",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q13",
+     "typo_text": "is there a tunable multi objective problem on bit strings where i can contorl how correalted the objectives are and how rgged each one is?",
+     "typos": [
+      {
+       "word": "control",
+       "typo": "contorl",
+       "op": "swap"
+      },
+      {
+       "word": "correlated",
+       "typo": "correalted",
+       "op": "swap"
+      },
+      {
+       "word": "rugged",
+       "typo": "rgged",
+       "op": "del"
+      }
+     ],
+     "normalised": "is there a tunable multi objective problem on bit string where i can control how correlated the objectives are and how rugged each one is?",
+     "changes": [
+      {
+       "token": "strings",
+       "replacement": "string",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "contorl",
+       "replacement": "control",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "correalted",
+       "replacement": "correlated",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "rgged",
+       "replacement": "rugged",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q14",
+     "typo_text": "Im bevchmarking a SHADE variant on a competition style testbed, 30 functions, 10/30/50/100 dimesions and a budge of 10000*D evals. what set matcehs that setup?",
+     "typos": [
+      {
+       "word": "benchmarking",
+       "typo": "bevchmarking",
+       "op": "sub"
+      },
+      {
+       "word": "budget",
+       "typo": "budge",
+       "op": "del"
+      },
+      {
+       "word": "matches",
+       "typo": "matcehs",
+       "op": "swap"
+      }
+     ],
+     "normalised": "Im benchmarking a SHADE variant on a competition style testbed, 30 functions, 10/30/50/100 dimensions and a budge of 10000*D fvals. what set matches that setup?",
+     "changes": [
+      {
+       "token": "bevchmarking",
+       "replacement": "benchmarking",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "dimesions",
+       "replacement": "dimensions",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "budge",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "evals",
+       "replacement": "fvals",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "matcehs",
+       "replacement": "matches",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q15",
+     "typo_text": "many-objective, 8 to 15 obj, with a few hundred decision variables. my algorithm uses variable grouipng. what test problems scale like that",
+     "typos": [
+      {
+       "word": "grouping",
+       "typo": "grouipng",
+       "op": "swap"
+      }
+     ],
+     "normalised": "many-objective, 8 to 15 obj, with a few hundred decision variables. my algorithm uses variable grouping. what test problems scale like that",
+     "changes": [
+      {
+       "token": "hundred",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "grouipng",
+       "replacement": "grouping",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q16",
+     "typo_text": "doing GP symbolic regression and want grouny-truth physics style equationz so i can check if it recovers the exact formula",
+     "typos": [
+      {
+       "word": "ground",
+       "typo": "grouny",
+       "op": "sub"
+      },
+      {
+       "word": "equations",
+       "typo": "equationz",
+       "op": "sub"
+      }
+     ],
+     "normalised": "doing GP symbolic regression and want ground-truth physics style equationz so i can check if it recovery the exact formula genetic programming",
+     "changes": [
+      {
+       "token": "grouny",
+       "replacement": "ground",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "equationz",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "recovers",
+       "replacement": "recovery",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "GP",
+       "replacement": "genetic programming",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q17",
+     "typo_text": "Im evolving models to predict house prices and concrete compnessive strength, small regression datasets. what do others reprt on",
+     "typos": [
+      {
+       "word": "compressive",
+       "typo": "compnessive",
+       "op": "sub"
+      },
+      {
+       "word": "report",
+       "typo": "reprt",
+       "op": "del"
+      }
+     ],
+     "normalised": "Im evolving models to predict house prices and concrete compressive strength, small regression datasets. what do others report on",
+     "changes": [
+      {
+       "token": "compnessive",
+       "replacement": "compressive",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "reprt",
+       "replacement": "report",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q18",
+     "typo_text": "trying to colour graphs with as few colours as pssible using a hybrid GA. need standard graph instances, some random some structured",
+     "typos": [
+      {
+       "word": "possible",
+       "typo": "pssible",
+       "op": "del"
+      }
+     ],
+     "normalised": "trying to colour graphs with as few colours as possible using a hybrid GA. need standard graph instances, some random some structured genetic algorithm",
+     "changes": [
+      {
+       "token": "colours",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "pssible",
+       "replacement": "possible",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "GA",
+       "replacement": "genetic algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q19",
+     "typo_text": "need inrstances for orderqng the rows/cols of a latrix to maximise the sum above the diagonal. sizes 50 to 250",
+     "typos": [
+      {
+       "word": "instances",
+       "typo": "inrstances",
+       "op": "ins"
+      },
+      {
+       "word": "ordering",
+       "typo": "orderqng",
+       "op": "sub"
+      },
+      {
+       "word": "matrix",
+       "typo": "latrix",
+       "op": "sub"
+      }
+     ],
+     "normalised": "need instances for ordering the rows/cols of a matrix to maximise the sum above the diagonal. sizes 50 to 250",
+     "changes": [
+      {
+       "token": "inrstances",
+       "replacement": "instances",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "orderqng",
+       "replacement": "ordering",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "latrix",
+       "replacement": "matrix",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q20",
+     "typo_text": "taching NSGA-II vs MOEA/D in a lab session, need really simplq bi-objective problems with 1 or 2 variables so we can plot both spaces",
+     "typos": [
+      {
+       "word": "teaching",
+       "typo": "taching",
+       "op": "del"
+      },
+      {
+       "word": "simple",
+       "typo": "simplq",
+       "op": "sub"
+      }
+     ],
+     "normalised": "teaching NSGA-II vs MOEA/D in a lab session, need really simplq bi-objective problems with 1 or 2 variables so we can plot both spaces multi-objective evolutionary algorithm based on decomposition non-dominated sorting genetic",
+     "changes": [
+      {
+       "token": "taching",
+       "replacement": "teaching",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "simplq",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "MOEA",
+       "replacement": "multi-objective evolutionary algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      },
+      {
+       "token": "MOEA/D",
+       "replacement": "multi-objective evolutionary algorithm based on decomposition",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      },
+      {
+       "token": "NSGA-II",
+       "replacement": "non-dominated sorting genetic algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q21",
+     "typo_text": "uni course timetabling: rooms, periods, curricula, soft constraints for student clashes. what instance sets are used in ppers?",
+     "typos": [
+      {
+       "word": "papers",
+       "typo": "ppers",
+       "op": "del"
+      }
+     ],
+     "normalised": "uni course timetabling: rooms, periods, curriculum, soft constraints for student clashes. what instance sets are used in papers?",
+     "changes": [
+      {
+       "token": "periods",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "curricula",
+       "replacement": "curriculum",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "clashes",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "ppers",
+       "replacement": "papers",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q22",
+     "typo_text": "feature selection on EEG sginals for classifying seizures / mental states, lots of chanels and only a few subjetcs",
+     "typos": [
+      {
+       "word": "signals",
+       "typo": "sginals",
+       "op": "swap"
+      },
+      {
+       "word": "channels",
+       "typo": "chanels",
+       "op": "del"
+      },
+      {
+       "word": "subjects",
+       "typo": "subjetcs",
+       "op": "swap"
+      }
+     ],
+     "normalised": "feature selection on EEG signals for classifying seizures / rental states, lots of channels and only a few subjects",
+     "changes": [
+      {
+       "token": "sginals",
+       "replacement": "signals",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "seizures",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "mental",
+       "replacement": "rental",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "chanels",
+       "replacement": "channels",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "subjetcs",
+       "replacement": "subjects",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q23",
+     "typo_text": "my phoblem is kind of like schedaling but not exacly sure which type tbh",
+     "typos": [
+      {
+       "word": "problem",
+       "typo": "phoblem",
+       "op": "sub"
+      },
+      {
+       "word": "scheduling",
+       "typo": "schedaling",
+       "op": "sub"
+      },
+      {
+       "word": "exactly",
+       "typo": "exacly",
+       "op": "del"
+      }
+     ],
+     "normalised": "my problem is kind of like scheduling but not exacly sure which type tbh",
+     "changes": [
+      {
+       "token": "phoblem",
+       "replacement": "problem",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "schedaling",
+       "replacement": "scheduling",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "exacly",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q24",
+     "typo_text": "Is there a test set where the goal is to hit the optimvm to like 10 correct digits on a few really hard functions? want to see how far my DE can push accuracy",
+     "typos": [
+      {
+       "word": "optimum",
+       "typo": "optimvm",
+       "op": "sub"
+      }
+     ],
+     "normalised": "Is there a test set where the goal is to hit the optimum to like 10 correct digits on a few really hard functions? want to see how far my DE can push accuracy differential evolution",
+     "changes": [
+      {
+       "token": "optimvm",
+       "replacement": "optimum",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "DE",
+       "replacement": "differential evolution",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q25",
+     "typo_text": "made a new grey wolf style optimizer and my supervisor wants the usual classic test lunctions, the smooth bowl one plus a couple of multimodal ones, all at 30 dims. which ones should i include",
+     "typos": [
+      {
+       "word": "functions",
+       "typo": "lunctions",
+       "op": "sub"
+      }
+     ],
+     "normalised": "made a new grey wolf style optimizer and my supervised wants the usual classic test lunctions, the smooth bowl one plus a coupled of multimodal ones, all at 30 dims. which ones should i include",
+     "changes": [
+      {
+       "token": "supervisor",
+       "replacement": "supervised",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "usual",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "lunctions",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "couple",
+       "replacement": "coupled",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "include",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q26",
+     "typo_text": "sparse reward control: an underpowerped car stuck in a valley that has to rock back and forth to get up the hill. both continuous and discrete versions",
+     "typos": [
+      {
+       "word": "underpowered",
+       "typo": "underpowerped",
+       "op": "ins"
+      }
+     ],
+     "normalised": "sparse reward control: an underpowerped car stuck in a valley that has to rock back and forth to get up the hill. both continuous and discrete version",
+     "changes": [
+      {
+       "token": "underpowerped",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "forth",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "versions",
+       "replacement": "version",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q27",
+     "typo_text": "tuning the number of clusters and the fuzzifier for fuzzy c-means with PSO, which data do peopl test this on?",
+     "typos": [
+      {
+       "word": "people",
+       "typo": "peopl",
+       "op": "del"
+      }
+     ],
+     "normalised": "tuning the number of clusters and the fuzzifier for fuzzy c-means with PSO, which data do people test this on? particle swarm optimization",
+     "changes": [
+      {
+       "token": "fuzzifier",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "peopl",
+       "replacement": "people",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "PSO",
+       "replacement": "particle swarm optimization",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q28",
+     "typo_text": "using an EA to tune echo state networks for predicitng a chaotic time eries generaled by a delay differential equation",
+     "typos": [
+      {
+       "word": "predicting",
+       "typo": "predicitng",
+       "op": "swap"
+      },
+      {
+       "word": "series",
+       "typo": "eries",
+       "op": "del"
+      },
+      {
+       "word": "generated",
+       "typo": "generaled",
+       "op": "sub"
+      }
+     ],
+     "normalised": "using an EA to tune echo state networks for predicting a chaotic time series generated by a delay differential equation evolutionary algorithm",
+     "changes": [
+      {
+       "token": "predicitng",
+       "replacement": "predicting",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "eries",
+       "replacement": "series",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "generaled",
+       "replacement": "generated",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "EA",
+       "replacement": "evolutionary algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q29",
+     "typo_text": "need a really rugged 2-d function with deep local minima everywhere and the global min sittivg near the noundry, for stress testing my PSO",
+     "typos": [
+      {
+       "word": "sitting",
+       "typo": "sittivg",
+       "op": "sub"
+      },
+      {
+       "word": "boundry",
+       "typo": "noundry",
+       "op": "sub"
+      }
+     ],
+     "normalised": "need a really rugged 2-d function with deep local minima everywhere and the global min sittivg near the noundry, for stress testing my PSO particle swarm optimization",
+     "changes": [
+      {
+       "token": "sittivg",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "noundry",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "PSO",
+       "replacement": "particle swarm optimization",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q30",
+     "typo_text": "small grid world with slipery tiles where the agent has to reach the goal wtihout flaling in holes. testing neuroevolution with tiny networks",
+     "typos": [
+      {
+       "word": "slippery",
+       "typo": "slipery",
+       "op": "del"
+      },
+      {
+       "word": "without",
+       "typo": "wtihout",
+       "op": "swap"
+      },
+      {
+       "word": "falling",
+       "typo": "flaling",
+       "op": "swap"
+      }
+     ],
+     "normalised": "small grid world with slipery tiles where the agent has to reach the goal without flaling in holes. testing neuroevolution with tiny networks",
+     "changes": [
+      {
+       "token": "slipery",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "tiles",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "wtihout",
+       "replacement": "without",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "flaling",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "holes",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q31",
+     "typo_text": "Need multimodal functions with lots of local optima but basicalsy no global structure (no overall vunnel), so restarts actually matter. 10-50 dims",
+     "typos": [
+      {
+       "word": "basically",
+       "typo": "basicalsy",
+       "op": "sub"
+      },
+      {
+       "word": "funnel",
+       "typo": "vunnel",
+       "op": "sub"
+      }
+     ],
+     "normalised": "Need multimodal functions with lots of local optima but basically no global structure (no overall funnel), so restarts actually matter. 10-50 dims",
+     "changes": [
+      {
+       "token": "basicalsy",
+       "replacement": "basically",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "vunnel",
+       "replacement": "funnel",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q32",
+     "typo_text": "wind farm dsign: maxmiise energy but also minimise cable cost, plus layout constraints for the trubines. is there any benchmark for this or is everyone using thier own setup",
+     "typos": [
+      {
+       "word": "design",
+       "typo": "dsign",
+       "op": "del"
+      },
+      {
+       "word": "maximise",
+       "typo": "maxmiise",
+       "op": "swap"
+      },
+      {
+       "word": "turbines",
+       "typo": "trubines",
+       "op": "swap"
+      }
+     ],
+     "normalised": "wind farm dsign: maximise energy but also minimize cable cost, plus layout constraints for the turbine. is there any benchmark for this or is everyone using thier own setup",
+     "changes": [
+      {
+       "token": "dsign",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "maxmiise",
+       "replacement": "maximise",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "minimise",
+       "replacement": "minimize",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "trubines",
+       "replacement": "turbine",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "thier",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q33",
+     "typo_text": "hcoosing which places to visit to collect the most score within a fixed travel time budget, some versions with time windows. hundreds of nodes",
+     "typos": [
+      {
+       "word": "choosing",
+       "typo": "hcoosing",
+       "op": "swap"
+      },
+      {
+       "word": "collect",
+       "typo": "collect",
+       "op": "swap"
+      }
+     ],
+     "normalised": "hcoosing which places to visit to collect the most score within a fixed travel time budget, some version with time windows. hundreds of nodes",
+     "changes": [
+      {
+       "token": "hcoosing",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "places",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "collect",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "versions",
+       "replacement": "version",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "hundreds",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q34",
+     "typo_text": "finding ground sattes of spin glsses / max-cut on graphs with a GA, need instance sets where the optimum is known",
+     "typos": [
+      {
+       "word": "states",
+       "typo": "sattes",
+       "op": "swap"
+      },
+      {
+       "word": "glasses",
+       "typo": "glsses",
+       "op": "del"
+      }
+     ],
+     "normalised": "finding ground states of spin glasses / max-cut on graphs with a GA, need instance sets where the optimum is known genetic algorithm",
+     "changes": [
+      {
+       "token": "sattes",
+       "replacement": "states",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "glsses",
+       "replacement": "glasses",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "GA",
+       "replacement": "genetic algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q35",
+     "typo_text": "tuninl SVM C and gamma with DE on small classic tabular classification sets (150 to 1000 rows, few features). which ones are commonly used",
+     "typos": [
+      {
+       "word": "tuning",
+       "typo": "tuninl",
+       "op": "sub"
+      }
+     ],
+     "normalised": "tuning SVM C and gamma with DE on small classic tabular classification sets (150 to 1000 rows, few features). which ones are commonly used differential evolution",
+     "changes": [
+      {
+       "token": "tuninl",
+       "replacement": "tuning",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "DE",
+       "replacement": "differential evolution",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q36",
+     "typo_text": "multi-obejctive NAS for phones, accuracy vs latency for a mobile style network. which search spaces / benchmarks get used",
+     "typos": [
+      {
+       "word": "objective",
+       "typo": "obejctive",
+       "op": "swap"
+      }
+     ],
+     "normalised": "multi-objective NAS for phones, accuracy vs latency for a mobile style network. which search spaces / benchmarks get used neural architecture",
+     "changes": [
+      {
+       "token": "obejctive",
+       "replacement": "objective",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "phones",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "NAS",
+       "replacement": "neural architecture search",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q37",
+     "typo_text": "GP for predicting mlecule properties like solubility, hydration free energy and lipophilicity from descriptors",
+     "typos": [
+      {
+       "word": "molecule",
+       "typo": "mlecule",
+       "op": "del"
+      }
+     ],
+     "normalised": "GP for predicting molecule properties like solubility, hydration free energy and lipophilicity from descriptors genetic programming",
+     "changes": [
+      {
+       "token": "mlecule",
+       "replacement": "molecule",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "solubility",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "hydration",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "GP",
+       "replacement": "genetic programming",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q38",
+     "typo_text": "Want to show my MOEA on a ocuple of real engineerig problems with 3 objectives, like car side impact or gear train desicn, not just toy functions",
+     "typos": [
+      {
+       "word": "couple",
+       "typo": "ocuple",
+       "op": "swap"
+      },
+      {
+       "word": "engineering",
+       "typo": "engineerig",
+       "op": "del"
+      },
+      {
+       "word": "design",
+       "typo": "desicn",
+       "op": "sub"
+      }
+     ],
+     "normalised": "Want to show my MOEA on a ocuple of real engineering problems with 3 objectives, like car side impact or gear train design, not just toy functions multi-objective evolutionary algorithm",
+     "changes": [
+      {
+       "token": "ocuple",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "engineerig",
+       "replacement": "engineering",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "desicn",
+       "replacement": "design",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "MOEA",
+       "replacement": "multi-objective evolutionary algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q39",
+     "typo_text": "need benchmarks for my GA asap, paper deadlne is frday. what do people use??",
+     "typos": [
+      {
+       "word": "deadline",
+       "typo": "deadlne",
+       "op": "del"
+      },
+      {
+       "word": "friday",
+       "typo": "frday",
+       "op": "del"
+      }
+     ],
+     "normalised": "need benchmarks for my GA asap, paper deadlne is frday. what do people use?? genetic algorithm",
+     "changes": [
+      {
+       "token": "deadlne",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "frday",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "GA",
+       "replacement": "genetic algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q40",
+     "typo_text": "electric deliverky vans that have to stop at charging stations, customers have time oindows. benchmarks for that??",
+     "typos": [
+      {
+       "word": "delivery",
+       "typo": "deliverky",
+       "op": "ins"
+      },
+      {
+       "word": "windows",
+       "typo": "oindows",
+       "op": "sub"
+      }
+     ],
+     "normalised": "electric delivery vans that have to stop at charging stations, customers have time windows. benchmarks for that?? vehicle routing",
+     "changes": [
+      {
+       "token": "deliverky",
+       "replacement": "delivery",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "oindows",
+       "replacement": "windows",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "delivery vans",
+       "replacement": "vehicle routing",
+       "rule": "phrase",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q41",
+     "typo_text": "which function sets have 'hybrd' functions, where the variables get split into groups and each group goes through a different basic function? 10 and 20 dilmensions mlstly",
+     "typos": [
+      {
+       "word": "hybrid",
+       "typo": "hybrd",
+       "op": "del"
+      },
+      {
+       "word": "dimensions",
+       "typo": "dilmensions",
+       "op": "ins"
+      },
+      {
+       "word": "mostly",
+       "typo": "mlstly",
+       "op": "sub"
+      }
+     ],
+     "normalised": "which function sets have 'hybrid' functions, where the variables get split into groups and each group goes through a different basic function? 10 and 20 dimensions mostly",
+     "changes": [
+      {
+       "token": "hybrd",
+       "replacement": "hybrid",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "dilmensions",
+       "replacement": "dimensions",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "mlstly",
+       "replacement": "mostly",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q42",
+     "typo_text": "my ES uses a covariance update and i want functionsz with a sharp ridge, or where one directioj is way steeper than the others. around 10-20 variables",
+     "typos": [
+      {
+       "word": "functions",
+       "typo": "functionsz",
+       "op": "ins"
+      },
+      {
+       "word": "direction",
+       "typo": "directioj",
+       "op": "sub"
+      }
+     ],
+     "normalised": "my ES uses a covariance update and i want functions with a sharp ridge, or where one direction is way steeper than the others. around 10-20 variables evolution strategy",
+     "changes": [
+      {
+       "token": "functionsz",
+       "replacement": "functions",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "directioj",
+       "replacement": "direction",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "steeper",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "ES",
+       "replacement": "evolution strategy",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q43",
+     "typo_text": "multi cynstraint knapack, 5 to 30 constraints and 100-500 items, i need the stawndard hard instances",
+     "typos": [
+      {
+       "word": "constraint",
+       "typo": "cynstraint",
+       "op": "sub"
+      },
+      {
+       "word": "knapsack",
+       "typo": "knapack",
+       "op": "del"
+      },
+      {
+       "word": "standard",
+       "typo": "stawndard",
+       "op": "ins"
+      }
+     ],
+     "normalised": "multi constraint knapsack, 5 to 30 constraints and 100-500 items, i need the standard hard instances",
+     "changes": [
+      {
+       "token": "cynstraint",
+       "replacement": "constraint",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "knapack",
+       "replacement": "knapsack",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "stawndard",
+       "replacement": "standard",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q44",
+     "typo_text": "I want to scale evolution strategipes to a full human-like body learning to walk in a GPU accelerated physics sim, cmillions of steps. which tasks are standard",
+     "typos": [
+      {
+       "word": "strategies",
+       "typo": "strategipes",
+       "op": "ins"
+      },
+      {
+       "word": "millions",
+       "typo": "cmillions",
+       "op": "ins"
+      }
+     ],
+     "normalised": "I want to scale evolution strategies to a full human-like body learning to walk in a GPU accelerated physics sim, million of steps. which tasks are standard",
+     "changes": [
+      {
+       "token": "strategipes",
+       "replacement": "strategies",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "cmillions",
+       "replacement": "million",
+       "rule": "typo",
+       "confidence": 0.8
+      }
+     ]
+    },
+    {
+     "query_id": "Q45",
+     "typo_text": "3 objeczive problems where the front has gaps (disconecte pxieces), around 10 decision varibles. what do ppl use",
+     "typos": [
+      {
+       "word": "objective",
+       "typo": "objeczive",
+       "op": "sub"
+      },
+      {
+       "word": "disconected",
+       "typo": "disconecte",
+       "op": "del"
+      },
+      {
+       "word": "pieces",
+       "typo": "pxieces",
+       "op": "ins"
+      }
+     ],
+     "normalised": "3 objective problems where the front has gaps (disconnected pxieces), around 10 decision variables. what do ppl use",
+     "changes": [
+      {
+       "token": "objeczive",
+       "replacement": "objective",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "disconecte",
+       "replacement": "disconnected",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "pxieces",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "varibles",
+       "replacement": "variables",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q46",
+     "typo_text": "project scheduling where tasks need workers with specific skills and resources are cimited, minimise akespan. what instances do people use",
+     "typos": [
+      {
+       "word": "limited",
+       "typo": "cimited",
+       "op": "sub"
+      },
+      {
+       "word": "makespan",
+       "typo": "akespan",
+       "op": "del"
+      }
+     ],
+     "normalised": "project scheduling where tasks need worker with specific skill and resources are limited, minimize makespan. what instances do people use",
+     "changes": [
+      {
+       "token": "workers",
+       "replacement": "worker",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "skills",
+       "replacement": "skill",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "cimited",
+       "replacement": "limited",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "minimise",
+       "replacement": "minimize",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "akespan",
+       "replacement": "makespan",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q47",
+     "typo_text": "my operator works coordinate by coordinate and i suspect it breaks when the problem is rotated / non-separable. need functins that come in both eparable and rotated versions, 20-40D",
+     "typos": [
+      {
+       "word": "functions",
+       "typo": "functins",
+       "op": "del"
+      },
+      {
+       "word": "separable",
+       "typo": "eparable",
+       "op": "del"
+      }
+     ],
+     "normalised": "my operator works coordinate by coordinate and i suspect it break when the problem is rotated / non-separable. need functions that come in both separable and rotated version, 20-40D",
+     "changes": [
+      {
+       "token": "suspect",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "breaks",
+       "replacement": "break",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "functins",
+       "replacement": "functions",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "eparable",
+       "replacement": "separable",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "versions",
+       "replacement": "version",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q48",
+     "typo_text": "are there real-world svingle objective problems people use instead of math fnctions? stuff like parameter estimation for frequency modulated sound waves or radar code design, bound constrained",
+     "typos": [
+      {
+       "word": "single",
+       "typo": "svingle",
+       "op": "ins"
+      },
+      {
+       "word": "functions",
+       "typo": "fnctions",
+       "op": "del"
+      }
+     ],
+     "normalised": "are there real-world single objective problems people use instead of math functions? stuff like parameter estimation for frequency modulated sound waves or radar code design, bound constrained",
+     "changes": [
+      {
+       "token": "svingle",
+       "replacement": "single",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "fnctions",
+       "replacement": "functions",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "modulated",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q49",
+     "typo_text": "control of a planar robot arm with lots of redundant joints, reaching targets with sooth joint angles, in a qualit diversity setting",
+     "typos": [
+      {
+       "word": "smooth",
+       "typo": "sooth",
+       "op": "del"
+      },
+      {
+       "word": "quality",
+       "typo": "qualit",
+       "op": "del"
+      }
+     ],
+     "normalised": "control of a planar robot arm with lots of redundant joints, reaching targets with sooth joint angles, in a quality diversity setting",
+     "changes": [
+      {
+       "token": "joints",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "sooth",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "qualit",
+       "replacement": "quality",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q50",
+     "typo_text": "evolving CNN architectures but i only have one GPU, so im using small 28x28 grayscale iyages of clothing items. what benchmarks match that",
+     "typos": [
+      {
+       "word": "images",
+       "typo": "iyages",
+       "op": "sub"
+      }
+     ],
+     "normalised": "evolving CNN architectures but i only have one GPU, so im using small 28x28 grey-scale images of clothing items. what benchmarks match that convolutional neural network",
+     "changes": [
+      {
+       "token": "grayscale",
+       "replacement": "grey-scale",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "iyages",
+       "replacement": "images",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "CNN",
+       "replacement": "convolutional neural network",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q51",
+     "typo_text": "my problem is half binary variables and half real ones. is there a simple test function that mixes a bit counting part with a smoth cntinuous part?",
+     "typos": [
+      {
+       "word": "smooth",
+       "typo": "smoth",
+       "op": "del"
+      },
+      {
+       "word": "continuous",
+       "typo": "cntinuous",
+       "op": "del"
+      }
+     ],
+     "normalised": "my problem is half binary variables and half real ones. is there a simple test function that mixes a bit counting part with a smooth continuous part?",
+     "changes": [
+      {
+       "token": "mixes",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "smoth",
+       "replacement": "smooth",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "cntinuous",
+       "replacement": "continuous",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q52",
+     "typo_text": "is TPLIB still the thing pepole use or is there something newer",
+     "typos": [
+      {
+       "word": "TSPLIB",
+       "typo": "TPLIB",
+       "op": "del"
+      },
+      {
+       "word": "people",
+       "typo": "pepole",
+       "op": "swap"
+      }
+     ],
+     "normalised": "is TPLIB still the thing people use or is there something newer",
+     "changes": [
+      {
+       "token": "pepole",
+       "replacement": "people",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "newer",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q53",
+     "typo_text": "I want to compare with numbegs from older papers that used a 25 function test set at 30 and 50D where one of the functoins has noise added. which one is that",
+     "typos": [
+      {
+       "word": "numbers",
+       "typo": "numbegs",
+       "op": "sub"
+      },
+      {
+       "word": "functions",
+       "typo": "functoins",
+       "op": "swap"
+      }
+     ],
+     "normalised": "I want to compare with numbers from older papers that used a 25 function test set at 30 and 50D where one of the functions has noise added. which one is that",
+     "changes": [
+      {
+       "token": "numbegs",
+       "replacement": "numbers",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "older",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "functoins",
+       "replacement": "functions",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q54",
+     "typo_text": "Im doing bayesian optimuisation style comparisons with a tiny budget (around 100-200 evals) and low dimension, 2 to 6. which test functoins are standard for that",
+     "typos": [
+      {
+       "word": "optimisation",
+       "typo": "optimuisation",
+       "op": "ins"
+      },
+      {
+       "word": "functions",
+       "typo": "functoins",
+       "op": "swap"
+      }
+     ],
+     "normalised": "Im doing bayesian optimisation style comparisons with a tiny budget (around 100-200 fvals) and low dimension, 2 to 6. which test functions are standard for that",
+     "changes": [
+      {
+       "token": "optimuisation",
+       "replacement": "optimisation",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "evals",
+       "replacement": "fvals",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "functoins",
+       "replacement": "functions",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q55",
+     "typo_text": "For a teaching demo I want cheap 2D fusnctions that look nice on contour plots so students can watch the population move around. few local minima, nothing crazy.",
+     "typos": [
+      {
+       "word": "functions",
+       "typo": "fusnctions",
+       "op": "ins"
+      }
+     ],
+     "normalised": "For a teaching demo I want cheap 2D functions that look nice on contour plots so student can watch the population move around. few local minima, nothing crazy.",
+     "changes": [
+      {
+       "token": "fusnctions",
+       "replacement": "functions",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "plots",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "students",
+       "replacement": "student",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "watch",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "crazy",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  "seed43": {
+   "n_typos": 109,
+   "typos_restored_exactly": 82,
+   "systems": {
+    "blend": {
+     "hit5_clean": 0.6,
+     "hit5_typo": 0.5454545454545454,
+     "hit5_typo_normalised": 0.5818181818181818,
+     "drop": {
+      "diff": 0.05454545454545454,
+      "lo": -0.03636363636363636,
+      "hi": 0.14545454545454545,
+      "n": 55
+     },
+     "recovered": {
+      "diff": 0.03636363636363636,
+      "lo": -0.03636363636363636,
+      "hi": 0.10909090909090909,
+      "n": 55
+     },
+     "recovery_ratio": {
+      "ratio": 0.6666666666666666,
+      "lo": -1.0,
+      "hi": 3.0,
+      "resamples_with_positive_drop": 8341
+     }
+    },
+    "stacked": {
+     "hit5_clean": 0.4909090909090909,
+     "hit5_typo": 0.4727272727272727,
+     "hit5_typo_normalised": 0.509090909090909,
+     "drop": {
+      "diff": 0.01818181818181818,
+      "lo": -0.07272727272727272,
+      "hi": 0.10909090909090909,
+      "n": 55
+     },
+     "recovered": {
+      "diff": 0.03636363636363636,
+      "lo": -0.09090909090909091,
+      "hi": 0.16363636363636364,
+      "n": 55
+     },
+     "recovery_ratio": {
+      "ratio": 2.0,
+      "lo": -1.0,
+      "hi": 5.0,
+      "resamples_with_positive_drop": 5710
+     }
+    }
+   },
+   "queries": [
+    {
+     "query_id": "Q01",
+     "typo_text": "what are the 'standard' test problem for multi objective stuff",
+     "typos": [
+      {
+       "word": "problems",
+       "typo": "problem",
+       "op": "del"
+      }
+     ],
+     "normalised": "what are the 'standard' test problem for multi objective stuff",
+     "changes": []
+    },
+    {
+     "query_id": "Q02",
+     "typo_text": "want to compare agaisnt this years single objective competition winners on the same functions, 10D and 20D, bound constraioed. which is the newest set?",
+     "typos": [
+      {
+       "word": "against",
+       "typo": "agaisnt",
+       "op": "swap"
+      },
+      {
+       "word": "constrained",
+       "typo": "constraioed",
+       "op": "sub"
+      }
+     ],
+     "normalised": "want to compare against this years single objective competition winner on the same functions, 10D and 20D, bound constrained. which is the newest set?",
+     "changes": [
+      {
+       "token": "agaisnt",
+       "replacement": "against",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "winners",
+       "replacement": "winner",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "constraioed",
+       "replacement": "constrained",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q03",
+     "typo_text": "i have a fitness fnuction from a sdmulator that takes ~2 min per eval. what sohuld i even test on first",
+     "typos": [
+      {
+       "word": "function",
+       "typo": "fnuction",
+       "op": "swap"
+      },
+      {
+       "word": "simulator",
+       "typo": "sdmulator",
+       "op": "sub"
+      },
+      {
+       "word": "should",
+       "typo": "sohuld",
+       "op": "swap"
+      }
+     ],
+     "normalised": "i have a fitness function from a simulator that takes ~2 min per eval. what should i even test on first",
+     "changes": [
+      {
+       "token": "fnuction",
+       "replacement": "function",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "sdmulator",
+       "replacement": "simulator",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "sohuld",
+       "replacement": "should",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q04",
+     "typo_text": "my MOEA is for dynamic problems, the praeto front moves every 10 generations or so. need standard dynamic multi-objective test problems",
+     "typos": [
+      {
+       "word": "pareto",
+       "typo": "praeto",
+       "op": "swap"
+      }
+     ],
+     "normalised": "my MOEA is for dynamic problems, the pareto front modes every 10 generations or so. need standard dynamic multi-objective test problems evolutionary algorithm",
+     "changes": [
+      {
+       "token": "praeto",
+       "replacement": "pareto",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "moves",
+       "replacement": "modes",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "MOEA",
+       "replacement": "multi-objective evolutionary algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q05",
+     "typo_text": "my TSP heuristic should scale to really large instances, 10k+ cites, some clustered. which instance tibraries have that with best known tours",
+     "typos": [
+      {
+       "word": "cities",
+       "typo": "cites",
+       "op": "del"
+      },
+      {
+       "word": "libraries",
+       "typo": "tibraries",
+       "op": "sub"
+      }
+     ],
+     "normalised": "my TSP heuristic should scale to really large instances, 10k+ cites, some clustered. which instance libraries have that with best known tours travelling salesman problem traveling salesman",
+     "changes": [
+      {
+       "token": "cites",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "tibraries",
+       "replacement": "libraries",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "TSP",
+       "replacement": "travelling salesman problem traveling salesman",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q06",
+     "typo_text": "evolving boolean prjgrams / classifier systems on tasks where address bits select one data bit, or where the output depends on whether the number of ones is odd or even",
+     "typos": [
+      {
+       "word": "programs",
+       "typo": "prjgrams",
+       "op": "sub"
+      }
+     ],
+     "normalised": "evolving boolean programs / classifier systems on tasks where address bits select one data bit, or where the output depends on whether the number of ones is odd or even",
+     "changes": [
+      {
+       "token": "prjgrams",
+       "replacement": "programs",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "select",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "depends",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q07",
+     "typo_text": "road saltint / waste collection type routing where the demand is on the utreets not on nodes, and the demands are uncertain",
+     "typos": [
+      {
+       "word": "salting",
+       "typo": "saltint",
+       "op": "sub"
+      },
+      {
+       "word": "streets",
+       "typo": "utreets",
+       "op": "sub"
+      }
+     ],
+     "normalised": "road saltint / waste collection type routing where the demand is on the utreets not on nodes, and the demands are uncertain",
+     "changes": [
+      {
+       "token": "saltint",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "utreets",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q08",
+     "typo_text": "procedural content generation, evolving levels for 2D pltaformer games and dungeons for adventure games, judged by payability",
+     "typos": [
+      {
+       "word": "platformer",
+       "typo": "pltaformer",
+       "op": "swap"
+      },
+      {
+       "word": "playability",
+       "typo": "payability",
+       "op": "del"
+      }
+     ],
+     "normalised": "procedural content generation, evolving levels for 2D pltaformer games and dungeons for venture games, judge by capability",
+     "changes": [
+      {
+       "token": "pltaformer",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "adventure",
+       "replacement": "venture",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "judged",
+       "replacement": "judge",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "payability",
+       "replacement": "capability",
+       "rule": "typo",
+       "confidence": 0.8
+      }
+     ]
+    },
+    {
+     "query_id": "Q09",
+     "typo_text": "lookixng for functions with big flat plateaus where fitness only changs in steps, so small moves dont change anything at all. 10 to 30 variables is fine",
+     "typos": [
+      {
+       "word": "looking",
+       "typo": "lookixng",
+       "op": "ins"
+      },
+      {
+       "word": "changes",
+       "typo": "changs",
+       "op": "del"
+      }
+     ],
+     "normalised": "looking for functions with big flat plateaus where fitness only changs in steps, so small modes dont change anything at all. 10 to 30 variables is fine",
+     "changes": [
+      {
+       "token": "lookixng",
+       "replacement": "looking",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "changs",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "moves",
+       "replacement": "modes",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q10",
+     "typo_text": "structuyral optimisation with two objectives, min weight and min displacemennt for truss structures. which test cases are comoon",
+     "typos": [
+      {
+       "word": "structural",
+       "typo": "structuyral",
+       "op": "ins"
+      },
+      {
+       "word": "displacement",
+       "typo": "displacemennt",
+       "op": "ins"
+      },
+      {
+       "word": "common",
+       "typo": "comoon",
+       "op": "sub"
+      }
+     ],
+     "normalised": "structural optimisation with two objectives, min weight and min displacement for truss structures. which test cases are common multi-objective",
+     "changes": [
+      {
+       "token": "structuyral",
+       "replacement": "structural",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "displacemennt",
+       "replacement": "displacement",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "comoon",
+       "replacement": "common",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "two objectives",
+       "replacement": "multi-objective",
+       "rule": "phrase",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q11",
+     "typo_text": "my cotstraint hwandling for MOEAs needs prolbems where infeasible barriers sit right in front of the true front. two objectives, maybe 15 vars",
+     "typos": [
+      {
+       "word": "constraint",
+       "typo": "cotstraint",
+       "op": "sub"
+      },
+      {
+       "word": "handling",
+       "typo": "hwandling",
+       "op": "ins"
+      },
+      {
+       "word": "problems",
+       "typo": "prolbems",
+       "op": "swap"
+      }
+     ],
+     "normalised": "my constraint handling for MOEAs needs problems where infeasible barriers sit right in front of the true front. two objectives, maybe 15 vars multi-objective evolutionary algorithms",
+     "changes": [
+      {
+       "token": "cotstraint",
+       "replacement": "constraint",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "hwandling",
+       "replacement": "handling",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "prolbems",
+       "replacement": "problems",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "MOEAs",
+       "replacement": "multi-objective evolutionary algorithms",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q12",
+     "typo_text": "sfheduling with two objecdives, makespan and total energy (or tardiness) on a flow line. need bi-objective instnaces",
+     "typos": [
+      {
+       "word": "scheduling",
+       "typo": "sfheduling",
+       "op": "sub"
+      },
+      {
+       "word": "objectives",
+       "typo": "objecdives",
+       "op": "sub"
+      },
+      {
+       "word": "instances",
+       "typo": "instnaces",
+       "op": "swap"
+      }
+     ],
+     "normalised": "scheduling with two objectives, makespan and total energy (or tardiness) on a flow line. need bi-objective instances multi-objective",
+     "changes": [
+      {
+       "token": "sfheduling",
+       "replacement": "scheduling",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "objecdives",
+       "replacement": "objectives",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "instnaces",
+       "replacement": "instances",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "two objectives",
+       "replacement": "multi-objective",
+       "rule": "phrase",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q13",
+     "typo_text": "is there a tunable multi objective rpoblem on bit strings where i can control how correlated the oxjectives are and how rugge each one is?",
+     "typos": [
+      {
+       "word": "problem",
+       "typo": "rpoblem",
+       "op": "swap"
+      },
+      {
+       "word": "objectives",
+       "typo": "oxjectives",
+       "op": "sub"
+      },
+      {
+       "word": "rugged",
+       "typo": "rugge",
+       "op": "del"
+      }
+     ],
+     "normalised": "is there a tunable multi objective problem on bit string where i can control how correlated the objectives are and how rugged each one is?",
+     "changes": [
+      {
+       "token": "rpoblem",
+       "replacement": "problem",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "strings",
+       "replacement": "string",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "oxjectives",
+       "replacement": "objectives",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "rugge",
+       "replacement": "rugged",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q14",
+     "typo_text": "Im benchmarking a SHADE variant on a competition style tetsbed, 30 functions, 10/30/50/100 dimesoins and a budget of 10000*D evals. what set matches that setup?",
+     "typos": [
+      {
+       "word": "testbed",
+       "typo": "tetsbed",
+       "op": "swap"
+      },
+      {
+       "word": "dimesions",
+       "typo": "dimesoins",
+       "op": "swap"
+      }
+     ],
+     "normalised": "Im benchmarking a SHADE variant on a competition style testbed, 30 functions, 10/30/50/100 dimensions and a budget of 10000*D fvals. what set matches that setup?",
+     "changes": [
+      {
+       "token": "tetsbed",
+       "replacement": "testbed",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "dimesoins",
+       "replacement": "dimensions",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "evals",
+       "replacement": "fvals",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q15",
+     "typo_text": "many-objectiv, 8 to 15 obj, with a few hundred decision variables. my algorithm uses varable grouping. what test problems scale like that",
+     "typos": [
+      {
+       "word": "objective",
+       "typo": "objectiv",
+       "op": "del"
+      },
+      {
+       "word": "variable",
+       "typo": "varable",
+       "op": "del"
+      }
+     ],
+     "normalised": "many-objective, 8 to 15 obj, with a few hundred decision variables. my algorithm uses variable grouping. what test problems scale like that",
+     "changes": [
+      {
+       "token": "objectiv",
+       "replacement": "objective",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "hundred",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "varable",
+       "replacement": "variable",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q16",
+     "typo_text": "doing GP symlbolic regession and want ground-truth physics style equations so i can check if it recovesr the exact formula",
+     "typos": [
+      {
+       "word": "symbolic",
+       "typo": "symlbolic",
+       "op": "ins"
+      },
+      {
+       "word": "regression",
+       "typo": "regession",
+       "op": "del"
+      },
+      {
+       "word": "recovers",
+       "typo": "recovesr",
+       "op": "swap"
+      }
+     ],
+     "normalised": "doing GP symbolic regression and want ground-truth physics style equations so i can check if it recovery the exact formula genetic programming",
+     "changes": [
+      {
+       "token": "symlbolic",
+       "replacement": "symbolic",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "regession",
+       "replacement": "regression",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "recovesr",
+       "replacement": "recovery",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "GP",
+       "replacement": "genetic programming",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q17",
+     "typo_text": "Im evolivng models to predict house arices and concrete compressive strength, small regression datasets. what do others report on",
+     "typos": [
+      {
+       "word": "evolving",
+       "typo": "evolivng",
+       "op": "swap"
+      },
+      {
+       "word": "prices",
+       "typo": "arices",
+       "op": "sub"
+      }
+     ],
+     "normalised": "Im evolving models to predict house prices and concrete compressive strength, small regression datasets. what do others report on",
+     "changes": [
+      {
+       "token": "evolivng",
+       "replacement": "evolving",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "arices",
+       "replacement": "prices",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q18",
+     "typo_text": "trying to colour graphs with as few colours as possible using a hybrid GA. need standard graph instances, some randlm some structured",
+     "typos": [
+      {
+       "word": "random",
+       "typo": "randlm",
+       "op": "sub"
+      }
+     ],
+     "normalised": "trying to colour graphs with as few colours as possible using a hybrid GA. need standard graph instances, some random some structured genetic algorithm",
+     "changes": [
+      {
+       "token": "colours",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "randlm",
+       "replacement": "random",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "GA",
+       "replacement": "genetic algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q19",
+     "typo_text": "need instances for orderign the rows/cols of a matrix to maximise the sum above the daigonal. sizes 50 to 250",
+     "typos": [
+      {
+       "word": "ordering",
+       "typo": "orderign",
+       "op": "swap"
+      },
+      {
+       "word": "diagonal",
+       "typo": "daigonal",
+       "op": "swap"
+      }
+     ],
+     "normalised": "need instances for ordering the rows/cols of a matrix to maximise the sum above the diagonal. sizes 50 to 250",
+     "changes": [
+      {
+       "token": "orderign",
+       "replacement": "ordering",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "daigonal",
+       "replacement": "diagonal",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q20",
+     "typo_text": "teaehing NSGA-II vs MOEA/D in a lab session, need really simple bi-objective problems with 1 or 2 variables so we can plot both spaces",
+     "typos": [
+      {
+       "word": "teaching",
+       "typo": "teaehing",
+       "op": "sub"
+      }
+     ],
+     "normalised": "teaching NSGA-II vs MOEA/D in a lab session, need really simple bi-objective problems with 1 or 2 variables so we can plot both spaces multi-objective evolutionary algorithm based on decomposition non-dominated sorting genetic",
+     "changes": [
+      {
+       "token": "teaehing",
+       "replacement": "teaching",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "MOEA",
+       "replacement": "multi-objective evolutionary algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      },
+      {
+       "token": "MOEA/D",
+       "replacement": "multi-objective evolutionary algorithm based on decomposition",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      },
+      {
+       "token": "NSGA-II",
+       "replacement": "non-dominated sorting genetic algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q21",
+     "typo_text": "uni course timetabling: rooms, periods, cruricula, soft constraints for student cnashes. what instakce sets are used in papers?",
+     "typos": [
+      {
+       "word": "curricula",
+       "typo": "cruricula",
+       "op": "swap"
+      },
+      {
+       "word": "clashes",
+       "typo": "cnashes",
+       "op": "sub"
+      },
+      {
+       "word": "instance",
+       "typo": "instakce",
+       "op": "sub"
+      }
+     ],
+     "normalised": "uni course timetabling: rooms, periods, cruricula, soft constraints for student crashes. what instance sets are used in papers?",
+     "changes": [
+      {
+       "token": "periods",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "cruricula",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "cnashes",
+       "replacement": "crashes",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "instakce",
+       "replacement": "instance",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q22",
+     "typo_text": "feature selection on EEG signas for classifying seizures / mental states, lots of channels and only a few subects",
+     "typos": [
+      {
+       "word": "signals",
+       "typo": "signas",
+       "op": "del"
+      },
+      {
+       "word": "subjects",
+       "typo": "subects",
+       "op": "del"
+      }
+     ],
+     "normalised": "feature selection on EEG signas for classifying seizures / rental states, lots of channels and only a few subjects",
+     "changes": [
+      {
+       "token": "signas",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "seizures",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "mental",
+       "replacement": "rental",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "subects",
+       "replacement": "subjects",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q23",
+     "typo_text": "my prqblem is kind of like scheduling but not exactly sure which type tbh",
+     "typos": [
+      {
+       "word": "problem",
+       "typo": "prqblem",
+       "op": "sub"
+      }
+     ],
+     "normalised": "my problem is kind of like scheduling but not exactly sure which type tbh",
+     "changes": [
+      {
+       "token": "prqblem",
+       "replacement": "problem",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "exactly",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q24",
+     "typo_text": "Is there a test set where the goal is to hit the opktimum to like 10 correct igits on a few realy hard functions? want to see how far my DE can push accuracy",
+     "typos": [
+      {
+       "word": "optimum",
+       "typo": "opktimum",
+       "op": "ins"
+      },
+      {
+       "word": "digits",
+       "typo": "igits",
+       "op": "del"
+      },
+      {
+       "word": "really",
+       "typo": "realy",
+       "op": "del"
+      }
+     ],
+     "normalised": "Is there a test set where the goal is to hit the optimum to like 10 correct digits on a few realy hard functions? want to see how far my DE can push accuracy differential evolution",
+     "changes": [
+      {
+       "token": "opktimum",
+       "replacement": "optimum",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "igits",
+       "replacement": "digits",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "realy",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "DE",
+       "replacement": "differential evolution",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q25",
+     "typo_text": "made a new grey wolf style optimizer and my supervisor wants the usual clsasic test functions, the smotoh bowl one plus a couple of multimodal ones, all at 30 dims. which ones shouldx i include",
+     "typos": [
+      {
+       "word": "classic",
+       "typo": "clsasic",
+       "op": "swap"
+      },
+      {
+       "word": "smooth",
+       "typo": "smotoh",
+       "op": "swap"
+      },
+      {
+       "word": "should",
+       "typo": "shouldx",
+       "op": "ins"
+      }
+     ],
+     "normalised": "made a new grey wolf style optimizer and my supervised wants the usual classic test functions, the smooth bowl one plus a coupled of multimodal ones, all at 30 dims. which ones should i include",
+     "changes": [
+      {
+       "token": "supervisor",
+       "replacement": "supervised",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "usual",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "clsasic",
+       "replacement": "classic",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "smotoh",
+       "replacement": "smooth",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "couple",
+       "replacement": "coupled",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "shouldx",
+       "replacement": "should",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "include",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q26",
+     "typo_text": "sparse reward control: an underpowered car stuck in a valely that has to rock back and forth to get up the hill. both continuous and disurete ersions",
+     "typos": [
+      {
+       "word": "valley",
+       "typo": "valely",
+       "op": "swap"
+      },
+      {
+       "word": "discrete",
+       "typo": "disurete",
+       "op": "sub"
+      },
+      {
+       "word": "versions",
+       "typo": "ersions",
+       "op": "del"
+      }
+     ],
+     "normalised": "sparse reward control: an underpowered car stuck in a valley that has to rock back and forth to get up the hill. both continuous and discrete ersions",
+     "changes": [
+      {
+       "token": "underpowered",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "valely",
+       "replacement": "valley",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "forth",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "disurete",
+       "replacement": "discrete",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "ersions",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q27",
+     "typo_text": "tning the number of lusters and the fuzzifier for fuzzy c-means with PSO, which data do ppeople test this on?",
+     "typos": [
+      {
+       "word": "tuning",
+       "typo": "tning",
+       "op": "del"
+      },
+      {
+       "word": "clusters",
+       "typo": "lusters",
+       "op": "del"
+      },
+      {
+       "word": "people",
+       "typo": "ppeople",
+       "op": "ins"
+      }
+     ],
+     "normalised": "tning the number of clusters and the fuzzifier for fuzzy c-means with PSO, which data do people test this on? particle swarm optimization",
+     "changes": [
+      {
+       "token": "tning",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "lusters",
+       "replacement": "clusters",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "fuzzifier",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "ppeople",
+       "replacement": "people",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "PSO",
+       "replacement": "particle swarm optimization",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q28",
+     "typo_text": "using an EA to tune echo state networks for predicting a chpotic time seires generated by a delay differential equation",
+     "typos": [
+      {
+       "word": "chaotic",
+       "typo": "chpotic",
+       "op": "sub"
+      },
+      {
+       "word": "series",
+       "typo": "seires",
+       "op": "swap"
+      }
+     ],
+     "normalised": "using an EA to tune echo state networks for predicting a chaotic time series generated by a delay differential equation evolutionary algorithm",
+     "changes": [
+      {
+       "token": "chpotic",
+       "replacement": "chaotic",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "seires",
+       "replacement": "series",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "EA",
+       "replacement": "evolutionary algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q29",
+     "typo_text": "need a really rukgged 2-d fzunction with deep local minima everywhere and the global min sitting near the boundry, for stress testing my PSO",
+     "typos": [
+      {
+       "word": "rugged",
+       "typo": "rukgged",
+       "op": "ins"
+      },
+      {
+       "word": "function",
+       "typo": "fzunction",
+       "op": "ins"
+      }
+     ],
+     "normalised": "need a really rugged 2-d function with deep local minima everywhere and the global min sitting near the boundary, for stress testing my PSO particle swarm optimization",
+     "changes": [
+      {
+       "token": "rukgged",
+       "replacement": "rugged",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "fzunction",
+       "replacement": "function",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "sitting",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "boundry",
+       "replacement": "boundary",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "PSO",
+       "replacement": "particle swarm optimization",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q30",
+     "typo_text": "small grid world with slippery tiles where the agent has to reach the goal without falling in holes. testzing neuroevolution with tiny netorks",
+     "typos": [
+      {
+       "word": "testing",
+       "typo": "testzing",
+       "op": "ins"
+      },
+      {
+       "word": "networks",
+       "typo": "netorks",
+       "op": "del"
+      }
+     ],
+     "normalised": "small grid world with slippery tiles where the agent has to reach the goal without falling in holes. testing neuroevolution with tiny networks",
+     "changes": [
+      {
+       "token": "slippery",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "tiles",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "falling",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "holes",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "testzing",
+       "replacement": "testing",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "netorks",
+       "replacement": "networks",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q31",
+     "typo_text": "Need multimodal functions with lots of local opthima but basically no global structurue (no overall funnel), so restarts actually matter. 10-50 dims",
+     "typos": [
+      {
+       "word": "optima",
+       "typo": "opthima",
+       "op": "ins"
+      },
+      {
+       "word": "structure",
+       "typo": "structurue",
+       "op": "ins"
+      }
+     ],
+     "normalised": "Need multimodal functions with lots of local optima but basically no global structure (no overall funnel), so restarts actually matter. 10-50 dims",
+     "changes": [
+      {
+       "token": "opthima",
+       "replacement": "optima",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "structurue",
+       "replacement": "structure",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q32",
+     "typo_text": "wind farm design: maximise eznergy but also minimise cable cost, plus layout constraints for the turbines. is there any benchmark for this or is everyone using thier own setup",
+     "typos": [
+      {
+       "word": "energy",
+       "typo": "eznergy",
+       "op": "ins"
+      }
+     ],
+     "normalised": "wind farm design: maximise energy but also minimize cable cost, plus layout constraints for the turbine. is there any benchmark for this or is everyone using thier own setup",
+     "changes": [
+      {
+       "token": "eznergy",
+       "replacement": "energy",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "minimise",
+       "replacement": "minimize",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "turbines",
+       "replacement": "turbine",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "thier",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q33",
+     "typo_text": "choosing which places to visit to collect the most score wthin a fixed travel time budget, some versions with time windows. hundreds of nodes",
+     "typos": [
+      {
+       "word": "within",
+       "typo": "wthin",
+       "op": "del"
+      }
+     ],
+     "normalised": "choosing which places to visit to collect the most score wthin a fixed travel time budget, some version with time windows. hundreds of nodes",
+     "changes": [
+      {
+       "token": "choosing",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "places",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "collect",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "wthin",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "versions",
+       "replacement": "version",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "hundreds",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q34",
+     "typo_text": "finding ground states of spin glasses / max-cut on grphs with a GA, need insatnce sets where the opimum is known",
+     "typos": [
+      {
+       "word": "graphs",
+       "typo": "grphs",
+       "op": "del"
+      },
+      {
+       "word": "instance",
+       "typo": "insatnce",
+       "op": "swap"
+      },
+      {
+       "word": "optimum",
+       "typo": "opimum",
+       "op": "del"
+      }
+     ],
+     "normalised": "finding ground states of spin glasses / max-cut on graphs with a GA, need instance sets where the optimum is known genetic algorithm",
+     "changes": [
+      {
+       "token": "grphs",
+       "replacement": "graphs",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "insatnce",
+       "replacement": "instance",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "opimum",
+       "replacement": "optimum",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "GA",
+       "replacement": "genetic algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q35",
+     "typo_text": "tuning SVM C and gamma with DE on small classic tabular classification sets (150 to 1000 rows, few features). which ones are codmmonly used",
+     "typos": [
+      {
+       "word": "commonly",
+       "typo": "codmmonly",
+       "op": "ins"
+      }
+     ],
+     "normalised": "tuning SVM C and gamma with DE on small classic tabular classification sets (150 to 1000 rows, few features). which ones are commonly used differential evolution",
+     "changes": [
+      {
+       "token": "codmmonly",
+       "replacement": "commonly",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "DE",
+       "replacement": "differential evolution",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q36",
+     "typo_text": "multi-objective NAS for phones, accuracy vs latency for a mtbile style network. which search spaces / ebnchmarks get used",
+     "typos": [
+      {
+       "word": "mobile",
+       "typo": "mtbile",
+       "op": "sub"
+      },
+      {
+       "word": "benchmarks",
+       "typo": "ebnchmarks",
+       "op": "swap"
+      }
+     ],
+     "normalised": "multi-objective NAS for phones, accuracy vs latency for a mobile style network. which search spaces / benchmarks get used neural architecture",
+     "changes": [
+      {
+       "token": "phones",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "mtbile",
+       "replacement": "mobile",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "ebnchmarks",
+       "replacement": "benchmarks",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "NAS",
+       "replacement": "neural architecture search",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q37",
+     "typo_text": "GP for predicting molecule properties like solubility, hydration free eneryg and lipophilicity from descriptros",
+     "typos": [
+      {
+       "word": "energy",
+       "typo": "eneryg",
+       "op": "swap"
+      },
+      {
+       "word": "descriptors",
+       "typo": "descriptros",
+       "op": "swap"
+      }
+     ],
+     "normalised": "GP for predicting molecule properties like solubility, hydration free energy and lipophilicity from descriptors genetic programming",
+     "changes": [
+      {
+       "token": "solubility",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "hydration",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "eneryg",
+       "replacement": "energy",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "descriptros",
+       "replacement": "descriptors",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "GP",
+       "replacement": "genetic programming",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q38",
+     "typo_text": "Want to show my MOEA on a ocuple of real engineering problems with 3 ovbjectives, like car side impact or gear train design, not just toy functios",
+     "typos": [
+      {
+       "word": "couple",
+       "typo": "ocuple",
+       "op": "swap"
+      },
+      {
+       "word": "objectives",
+       "typo": "ovbjectives",
+       "op": "ins"
+      },
+      {
+       "word": "functions",
+       "typo": "functios",
+       "op": "del"
+      }
+     ],
+     "normalised": "Want to show my MOEA on a ocuple of real engineering problems with 3 objectives, like car side impact or gear train design, not just toy functios multi-objective evolutionary algorithm",
+     "changes": [
+      {
+       "token": "ocuple",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "ovbjectives",
+       "replacement": "objectives",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "functios",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "MOEA",
+       "replacement": "multi-objective evolutionary algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q39",
+     "typo_text": "need becnhmarks for my GA asap, paper deadlne is jriday. what do people use??",
+     "typos": [
+      {
+       "word": "benchmarks",
+       "typo": "becnhmarks",
+       "op": "swap"
+      },
+      {
+       "word": "deadline",
+       "typo": "deadlne",
+       "op": "del"
+      },
+      {
+       "word": "friday",
+       "typo": "jriday",
+       "op": "sub"
+      }
+     ],
+     "normalised": "need benchmarks for my GA asap, paper deadlne is jriday. what do people use?? genetic algorithm",
+     "changes": [
+      {
+       "token": "becnhmarks",
+       "replacement": "benchmarks",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "deadlne",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "jriday",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "GA",
+       "replacement": "genetic algorithm",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q40",
+     "typo_text": "elaectric delivery vans that have to stop at charging stations, customers have time windows. benkchmarks for that??",
+     "typos": [
+      {
+       "word": "electric",
+       "typo": "elaectric",
+       "op": "ins"
+      },
+      {
+       "word": "benchmarks",
+       "typo": "benkchmarks",
+       "op": "ins"
+      }
+     ],
+     "normalised": "electric delivery vans that have to stop at charging stations, customers have time windows. benchmarks for that?? vehicle routing",
+     "changes": [
+      {
+       "token": "elaectric",
+       "replacement": "electric",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "benkchmarks",
+       "replacement": "benchmarks",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "delivery vans",
+       "replacement": "vehicle routing",
+       "rule": "phrase",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q41",
+     "typo_text": "which function sets have 'hybrid' functions, where the variables get split into groups and each group goes through a idfferent basic function? 10 and 20 dimensions mostly",
+     "typos": [
+      {
+       "word": "different",
+       "typo": "idfferent",
+       "op": "swap"
+      }
+     ],
+     "normalised": "which function sets have 'hybrid' functions, where the variables get split into groups and each group goes through a different basic function? 10 and 20 dimensions mostly",
+     "changes": [
+      {
+       "token": "idfferent",
+       "replacement": "different",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q42",
+     "typo_text": "my ES uses a covariance pdate and i want functions with a sharp ridge, or where one direction is way steeper than the others. around 10-20 variables",
+     "typos": [
+      {
+       "word": "update",
+       "typo": "pdate",
+       "op": "del"
+      }
+     ],
+     "normalised": "my ES uses a covariance pdate and i want functions with a sharp ridge, or where one direction is way steeper than the others. around 10-20 variables evolution strategy",
+     "changes": [
+      {
+       "token": "pdate",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "steeper",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "ES",
+       "replacement": "evolution strategy",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q43",
+     "typo_text": "multi constraint knapsack, 5 to 30 constraints and 100-500 items, i need the standard hard insances",
+     "typos": [
+      {
+       "word": "instances",
+       "typo": "insances",
+       "op": "del"
+      }
+     ],
+     "normalised": "multi constraint knapsack, 5 to 30 constraints and 100-500 items, i need the standard hard instances",
+     "changes": [
+      {
+       "token": "insances",
+       "replacement": "instances",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q44",
+     "typo_text": "I want to scale evolution strategies to a full human-like body learning to walk in a GPU accelerated physics sim, millions of steps. which tasks are tsandard",
+     "typos": [
+      {
+       "word": "standard",
+       "typo": "tsandard",
+       "op": "swap"
+      }
+     ],
+     "normalised": "I want to scale evolution strategies to a full human-like body learning to walk in a GPU accelerated physics sim, million of steps. which tasks are standard",
+     "changes": [
+      {
+       "token": "millions",
+       "replacement": "million",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "tsandard",
+       "replacement": "standard",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q45",
+     "typo_text": "3 cobjective problems where the front has gaps (disconected pieces), around 10 decision varibles. what do ppl use",
+     "typos": [
+      {
+       "word": "objective",
+       "typo": "cobjective",
+       "op": "ins"
+      }
+     ],
+     "normalised": "3 objective problems where the front has gaps (disconnected pieces), around 10 decision variables. what do ppl use",
+     "changes": [
+      {
+       "token": "cobjective",
+       "replacement": "objective",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "disconected",
+       "replacement": "disconnected",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "pieces",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "varibles",
+       "replacement": "variables",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q46",
+     "typo_text": "project scheduling where tasks need workers with speciftic sills and resources are limited, minimise makespazn. what instances do people use",
+     "typos": [
+      {
+       "word": "specific",
+       "typo": "speciftic",
+       "op": "ins"
+      },
+      {
+       "word": "skills",
+       "typo": "sills",
+       "op": "del"
+      },
+      {
+       "word": "makespan",
+       "typo": "makespazn",
+       "op": "ins"
+      }
+     ],
+     "normalised": "project scheduling where tasks need worker with specific sills and resources are limited, minimize makespan. what instances do people use",
+     "changes": [
+      {
+       "token": "workers",
+       "replacement": "worker",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "speciftic",
+       "replacement": "specific",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "sills",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "minimise",
+       "replacement": "minimize",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "makespazn",
+       "replacement": "makespan",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q47",
+     "typo_text": "my operator works coordinate by coordinate and i suspect it breaks when the problem is rotatedl / non-separable. need functions that come in both separable and rotted versinos, 20-40D",
+     "typos": [
+      {
+       "word": "rotated",
+       "typo": "rotatedl",
+       "op": "ins"
+      },
+      {
+       "word": "rotated",
+       "typo": "rotted",
+       "op": "del"
+      },
+      {
+       "word": "versions",
+       "typo": "versinos",
+       "op": "swap"
+      }
+     ],
+     "normalised": "my operator works coordinate by coordinate and i suspect it break when the problem is rotated / non-separable. need functions that come in both separable and rotted version, 20-40D",
+     "changes": [
+      {
+       "token": "suspect",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "breaks",
+       "replacement": "break",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "rotatedl",
+       "replacement": "rotated",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "rotted",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "versinos",
+       "replacement": "version",
+       "rule": "typo",
+       "confidence": 0.8
+      }
+     ]
+    },
+    {
+     "query_id": "Q48",
+     "typo_text": "are there real-world sinle objective problems people use instead of math functions? stuff like parameter estimation for frzquency modulated sound waves or radar code design, bound constrained",
+     "typos": [
+      {
+       "word": "single",
+       "typo": "sinle",
+       "op": "del"
+      },
+      {
+       "word": "frequency",
+       "typo": "frzquency",
+       "op": "sub"
+      }
+     ],
+     "normalised": "are there real-world sinle objective problems people use instead of math functions? stuff like parameter estimation for frequency modulated sound waves or radar code design, bound constrained",
+     "changes": [
+      {
+       "token": "sinle",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "frzquency",
+       "replacement": "frequency",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "modulated",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q49",
+     "typo_text": "control of a lpanar robot arm with lots of redundant joints, reaching targets with smooth joint angles, in a quality diversity setting",
+     "typos": [
+      {
+       "word": "planar",
+       "typo": "lpanar",
+       "op": "swap"
+      }
+     ],
+     "normalised": "control of a planar robot arm with lots of redundant joints, reaching targets with smooth joint angles, in a quality diversity setting",
+     "changes": [
+      {
+       "token": "lpanar",
+       "replacement": "planar",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "joints",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q50",
+     "typo_text": "evolxing CNN architectures but i only have one GPU, so im using small 28x28 grayscale images of clothing items. what benhcmarks match that",
+     "typos": [
+      {
+       "word": "evolving",
+       "typo": "evolxing",
+       "op": "sub"
+      },
+      {
+       "word": "benchmarks",
+       "typo": "benhcmarks",
+       "op": "swap"
+      }
+     ],
+     "normalised": "evolving CNN architectures but i only have one GPU, so im using small 28x28 grey-scale images of clothing items. what benchmarks match that convolutional neural network",
+     "changes": [
+      {
+       "token": "evolxing",
+       "replacement": "evolving",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "grayscale",
+       "replacement": "grey-scale",
+       "rule": "typo",
+       "confidence": 0.8
+      },
+      {
+       "token": "benhcmarks",
+       "replacement": "benchmarks",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "CNN",
+       "replacement": "convolutional neural network",
+       "rule": "abbreviation",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q51",
+     "typo_text": "my probldem is half ibnary variables and half real ones. is there a simple test function that mixes a bit counting part with a smooth continuous part?",
+     "typos": [
+      {
+       "word": "problem",
+       "typo": "probldem",
+       "op": "ins"
+      },
+      {
+       "word": "binary",
+       "typo": "ibnary",
+       "op": "swap"
+      }
+     ],
+     "normalised": "my problem is half binary variables and half real ones. is there a simple test function that mixes a bit counting part with a smooth continuous part?",
+     "changes": [
+      {
+       "token": "probldem",
+       "replacement": "problem",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "ibnary",
+       "replacement": "binary",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "mixes",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q52",
+     "typo_text": "is TSPLIe still the thing people use or is there something newer",
+     "typos": [
+      {
+       "word": "TSPLIB",
+       "typo": "TSPLIe",
+       "op": "sub"
+      }
+     ],
+     "normalised": "is Tsplib still the thing people use or is there something newer",
+     "changes": [
+      {
+       "token": "TSPLIe",
+       "replacement": "tsplib",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "newer",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q53",
+     "typo_text": "I want to compae with numbers from older papers that used a 25 function test set at 30 and 50D where one of the functionr has noise added. which one is that",
+     "typos": [
+      {
+       "word": "compare",
+       "typo": "compae",
+       "op": "del"
+      },
+      {
+       "word": "functions",
+       "typo": "functionr",
+       "op": "sub"
+      }
+     ],
+     "normalised": "I want to compae with numbers from older papers that used a 25 function test set at 30 and 50D where one of the functionr has noise added. which one is that",
+     "changes": [
+      {
+       "token": "compae",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "older",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "functionr",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q54",
+     "typo_text": "Im doing bayesjian optimisation style comparisnos with a tiny budget (around 100-200 evals) and low dimension, 2 to 6. which test functions are standard for that",
+     "typos": [
+      {
+       "word": "bayesian",
+       "typo": "bayesjian",
+       "op": "ins"
+      },
+      {
+       "word": "comparisons",
+       "typo": "comparisnos",
+       "op": "swap"
+      }
+     ],
+     "normalised": "Im doing bayesian optimisation style comparisons with a tiny budget (around 100-200 fvals) and low dimension, 2 to 6. which test functions are standard for that",
+     "changes": [
+      {
+       "token": "bayesjian",
+       "replacement": "bayesian",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "comparisnos",
+       "replacement": "comparisons",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "evals",
+       "replacement": "fvals",
+       "rule": "typo",
+       "confidence": 1.0
+      }
+     ]
+    },
+    {
+     "query_id": "Q55",
+     "typo_text": "For a teaching demo I want cheap 2D functions that look nice on contour plots so students can watch the population move around. few local minima, uothing crazy.",
+     "typos": [
+      {
+       "word": "nothing",
+       "typo": "uothing",
+       "op": "sub"
+      }
+     ],
+     "normalised": "For a teaching demo I want cheap 2D functions that look nice on contour plots so student can watch the population move around. few local minima, nothing crazy.",
+     "changes": [
+      {
+       "token": "plots",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "students",
+       "replacement": "student",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "watch",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      },
+      {
+       "token": "uothing",
+       "replacement": "nothing",
+       "rule": "typo",
+       "confidence": 1.0
+      },
+      {
+       "token": "crazy",
+       "replacement": null,
+       "rule": "uncertain",
+       "confidence": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "test3": [
+  {
+   "query_id": "Q02",
+   "token": "winners",
+   "replacement": "winner",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q04",
+   "token": "moves",
+   "replacement": "modes",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q04",
+   "token": "MOEA",
+   "replacement": "multi-objective evolutionary algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q05",
+   "token": "TSP",
+   "replacement": "travelling salesman problem traveling salesman",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q06",
+   "token": "select",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q06",
+   "token": "depends",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q07",
+   "token": "salting",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q07",
+   "token": "streets",
+   "replacement": "street",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q08",
+   "token": "platformer",
+   "replacement": "platform",
+   "rule": "typo",
+   "confidence": 0.8
+  },
+  {
+   "query_id": "Q08",
+   "token": "adventure",
+   "replacement": "venture",
+   "rule": "typo",
+   "confidence": 0.8
+  },
+  {
+   "query_id": "Q08",
+   "token": "judged",
+   "replacement": "judge",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q08",
+   "token": "playability",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q09",
+   "token": "moves",
+   "replacement": "modes",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q10",
+   "token": "two objectives",
+   "replacement": "multi-objective",
+   "rule": "phrase",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q11",
+   "token": "MOEAs",
+   "replacement": "multi-objective evolutionary algorithms",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q12",
+   "token": "two objectives",
+   "replacement": "multi-objective",
+   "rule": "phrase",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q13",
+   "token": "strings",
+   "replacement": "string",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q14",
+   "token": "dimesions",
+   "replacement": "dimensions",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q14",
+   "token": "evals",
+   "replacement": "fvals",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q15",
+   "token": "hundred",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q16",
+   "token": "recovers",
+   "replacement": "recovery",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q16",
+   "token": "GP",
+   "replacement": "genetic programming",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q18",
+   "token": "colours",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q18",
+   "token": "GA",
+   "replacement": "genetic algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q20",
+   "token": "MOEA",
+   "replacement": "multi-objective evolutionary algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q20",
+   "token": "MOEA/D",
+   "replacement": "multi-objective evolutionary algorithm based on decomposition",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q20",
+   "token": "NSGA-II",
+   "replacement": "non-dominated sorting genetic algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q21",
+   "token": "periods",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q21",
+   "token": "curricula",
+   "replacement": "curriculum",
+   "rule": "typo",
+   "confidence": 0.8
+  },
+  {
+   "query_id": "Q21",
+   "token": "clashes",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q22",
+   "token": "seizures",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q22",
+   "token": "mental",
+   "replacement": "rental",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q23",
+   "token": "exactly",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q24",
+   "token": "DE",
+   "replacement": "differential evolution",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q25",
+   "token": "supervisor",
+   "replacement": "supervised",
+   "rule": "typo",
+   "confidence": 0.8
+  },
+  {
+   "query_id": "Q25",
+   "token": "usual",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q25",
+   "token": "couple",
+   "replacement": "coupled",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q25",
+   "token": "include",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q26",
+   "token": "underpowered",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q26",
+   "token": "forth",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q26",
+   "token": "versions",
+   "replacement": "version",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q27",
+   "token": "fuzzifier",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q27",
+   "token": "PSO",
+   "replacement": "particle swarm optimization",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q28",
+   "token": "EA",
+   "replacement": "evolutionary algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q29",
+   "token": "sitting",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q29",
+   "token": "boundry",
+   "replacement": "boundary",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q29",
+   "token": "PSO",
+   "replacement": "particle swarm optimization",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q30",
+   "token": "slippery",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q30",
+   "token": "tiles",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q30",
+   "token": "falling",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q30",
+   "token": "holes",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q32",
+   "token": "minimise",
+   "replacement": "minimize",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q32",
+   "token": "turbines",
+   "replacement": "turbine",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q32",
+   "token": "thier",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q33",
+   "token": "choosing",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q33",
+   "token": "places",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q33",
+   "token": "collect",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q33",
+   "token": "versions",
+   "replacement": "version",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q33",
+   "token": "hundreds",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q34",
+   "token": "GA",
+   "replacement": "genetic algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q35",
+   "token": "DE",
+   "replacement": "differential evolution",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q36",
+   "token": "phones",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q36",
+   "token": "NAS",
+   "replacement": "neural architecture search",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q37",
+   "token": "solubility",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q37",
+   "token": "hydration",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q37",
+   "token": "GP",
+   "replacement": "genetic programming",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q38",
+   "token": "couple",
+   "replacement": "coupled",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q38",
+   "token": "MOEA",
+   "replacement": "multi-objective evolutionary algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q39",
+   "token": "deadline",
+   "replacement": "headline",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q39",
+   "token": "friday",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q39",
+   "token": "GA",
+   "replacement": "genetic algorithm",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q40",
+   "token": "delivery vans",
+   "replacement": "vehicle routing",
+   "rule": "phrase",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q42",
+   "token": "steeper",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q42",
+   "token": "ES",
+   "replacement": "evolution strategy",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q44",
+   "token": "millions",
+   "replacement": "million",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q45",
+   "token": "disconected",
+   "replacement": "disconnected",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q45",
+   "token": "pieces",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q45",
+   "token": "varibles",
+   "replacement": "variables",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q46",
+   "token": "workers",
+   "replacement": "worker",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q46",
+   "token": "skills",
+   "replacement": "skill",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q46",
+   "token": "minimise",
+   "replacement": "minimize",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q47",
+   "token": "suspect",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q47",
+   "token": "breaks",
+   "replacement": "break",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q47",
+   "token": "versions",
+   "replacement": "version",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q48",
+   "token": "modulated",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q49",
+   "token": "joints",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q50",
+   "token": "grayscale",
+   "replacement": "grey-scale",
+   "rule": "typo",
+   "confidence": 0.8
+  },
+  {
+   "query_id": "Q50",
+   "token": "CNN",
+   "replacement": "convolutional neural network",
+   "rule": "abbreviation",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q51",
+   "token": "mixes",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q52",
+   "token": "newer",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q53",
+   "token": "older",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q54",
+   "token": "evals",
+   "replacement": "fvals",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q55",
+   "token": "plots",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q55",
+   "token": "students",
+   "replacement": "student",
+   "rule": "typo",
+   "confidence": 1.0
+  },
+  {
+   "query_id": "Q55",
+   "token": "watch",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  },
+  {
+   "query_id": "Q55",
+   "token": "crazy",
+   "replacement": null,
+   "rule": "uncertain",
+   "confidence": 0.0
+  }
+ ]
+}
