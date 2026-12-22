@@ -54,3 +54,23 @@ The module is not adopted.
   the validator rejects fields, and whether any recovery or harm appears are all unknown until Part 4 runs.
 - **The evidence check proves a quote exists, not that it supports the value.** Human review of the review pack covers
   this.
+
+## Amendment 1 (2026-12-22): provider changed to Gemini
+
+See `AMENDMENT_1.md`.
+
+- **Provider:** Part 4 uses the Gemini API (`GeminiClient`, `urllib`), because the available key is a Google key. The
+  provider is chosen with `EVOLVE_LLM_PROVIDER` (`gemini` or `anthropic`), with **no default**.
+- **Model:** exactly one, from `EVOLVE_LLM_MODEL`, with **no default**. The evaluation refuses `--go` without it.
+- **Recording:** the provider and model are recorded in every result and cache file.
+- **Unchanged:** the schema, the validation rules, the evaluation design and the decision rule.
+
+Deviations 1 and 5 above apply to the Anthropic client only. Gemini is sent `temperature: 0`, and has no default model.
+
+**Gemini client tests:** 22 offline tests with a fake opener. They cover success, a bad JSON body, bad model JSON,
+rate limits with and without recovery, timeouts, a missing key, a missing or invalid model, blocked and incomplete
+responses, provider selection and the cache key. They also check that the key goes in the header, not the URL or the
+body, and that it never appears in any exception or result.
+
+**Not verified:** no real Gemini call has been made. The request and response shapes follow Google's public REST
+`generateContent` format, but they are untested against the live service.

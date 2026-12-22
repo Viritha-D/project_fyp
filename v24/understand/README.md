@@ -15,8 +15,8 @@ The design and evaluation are pre-registered in `STEP2_CRITERIA.md`.
 
 ## Privacy
 
-> **When this is enabled, the user's query text is sent to a third-party LLM provider** (by default the Anthropic
-> Messages API) over HTTPS. Do not enable it where queries may contain personal or confidential information, unless
+> **When this is enabled, the user's query text is sent to a third-party LLM provider** (Google's Gemini API or the
+> Anthropic Messages API, as chosen with `EVOLVE_LLM_PROVIDER`) over HTTPS. Do not enable it where queries may contain personal or confidential information, unless
 > that is acceptable under your data policy and the provider's terms. With it off (the default), nothing leaves the
 > machine.
 
@@ -30,21 +30,23 @@ The design and evaluation are pre-registered in `STEP2_CRITERIA.md`.
 
 | variable | meaning |
 |---|---|
-| `EVOLVE_LLM_KEY` | API key. Required; with no key, every call falls back. |
-| `EVOLVE_LLM_MODEL` | Model ID. Defaults to `claude-opus-5-6`. |
-| `EVOLVE_LLM_BASE_URL` | API base URL. Defaults to `https://api.anthropic.com`. |
+| `EVOLVE_LLM_PROVIDER` | `gemini` or `anthropic`. **No default** (Amendment 1). |
+| `EVOLVE_LLM_KEY` | API key. Required; with no key, every call falls back. Gemini sends it only in the `x-goog-api-key` header, never in the URL. |
+| `EVOLVE_LLM_MODEL` | Model ID. **No default for Gemini or for the Part 4 evaluation.** The Anthropic client alone falls back to `claude-opus-5-6`. |
+| `EVOLVE_LLM_BASE_URL` | API base URL. Defaults to the provider's public endpoint. |
 | `EVOLVE_LLM_RPM` | Rate limit in requests per minute. Defaults to 10. |
 | `EVOLVE_LLM_STRUCTURED=1` | Opt-in: also sends `output_config.format` (JSON schema). **Not tested here, because no key was available.** |
 
 ```python
 import sys; sys.path.insert(0, 'v24')
-from understand import understand, AnthropicMessagesClient
-r = understand("my GA keeps getting stuck on bumpy functions", AnthropicMessagesClient())
+from understand import understand, make_client          # provider from EVOLVE_LLM_PROVIDER
+r = understand("my GA keeps getting stuck on bumpy functions", make_client())
 print(r['showback']); print(r['retrieval_text'])
 ```
 
-**Temperature.** No temperature is sent: the current API version (`2026-10-21`) rejects sampling parameters on every
-model. Repeatability in evaluation comes from the response cache.
+**Temperature.** Gemini is sent `temperature: 0`, with JSON response mode. The Anthropic client sends no temperature,
+because the current API version (`2026-10-21`) rejects sampling parameters on every model. Repeatability in evaluation
+also comes from the response cache, which is keyed by provider, model, prompt version and query.
 
 ## Safety and fallback behaviour
 
@@ -71,8 +73,8 @@ quote "functions" for `problem_type: continuous`. That is why every filled field
 |---|---|
 | `schema.py` | closed schema, validator, independent re-check |
 | `prompt.py` | system prompt, query wrapping, `PROMPT_VERSION` |
-| `clients.py` | `MockClient`, `AnthropicMessagesClient` (urllib), `RateLimiter`, `ClientError` |
+| `clients.py` | `MockClient`, `GeminiClient` and `AnthropicMessagesClient` (urllib), `make_client`, `RateLimiter`, `ClientError` |
 | `core.py` | `understand()`, `retrieval_text()`, `showback()` |
 | `make_review_pack.py` | writes `review_pack.md` (30 vague probes and their show-back) |
 | `../run_step2_eval.py` | Part 4 evaluation (plans first; real calls only with `--go`) |
-| `../tests/test_understand.py` | offline tests, no network |
+| `../tests/test_understand.py`, `../tests/test_gemini_client.py` | offline tests, no network |
