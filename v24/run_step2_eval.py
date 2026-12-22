@@ -5,7 +5,8 @@ Default (plan only): print the planned number of API calls and the rate-limit ti
 made. Real calls need --go, given only after the owner's go-ahead.
 
   python v24/run_step2_eval.py            # plan only (no network)
-  python v24/run_step2_eval.py --go       # run: needs EVOLVE_LLM_KEY; caches every response under v24/understand/cache/
+  python v24/run_step2_eval.py --go       # run: needs EVOLVE_LLM_KEY, EVOLVE_LLM_PROVIDER and EVOLVE_LLM_MODEL (no defaults);
+                                          # caches every response under v24/understand/cache/
 
 Data: clean paper-derived out-of-fold queries; a fixed random subset of 200 scored queries per seed
 (random.Random(seed).sample(sorted(scored keys), 200)); seeds 42 and 43; synthetic typos with Step 1's inject_typos
@@ -25,8 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / 'v24'), str(ROOT / 'retrieval_v2'), str(ROOT / 'retrieval_v2/evaluation'), str(ROOT / 'retrieval_v2/v22')]
 from run_step1_eval import inject_typos, paired  # noqa: E402
-from understand import PROMPT_VERSION, AnthropicMessagesClient, cache_key, understand  # noqa: E402
-from understand.clients import DEFAULT_MODEL  # noqa: E402
+from understand import PROMPT_VERSION, cache_key, make_client, understand  # noqa: E402
 
 EV = ROOT / 'retrieval_v2/evaluation'
 CACHE = ROOT / 'v24/understand/cache'
@@ -51,11 +51,11 @@ def subsets():
     return out
 
 
-def plan(S, model, rpm):
+def plan(S, provider, model, rpm):
     texts = {t for s in S.values() for t in s['clean'] + s['typo']}
-    cached = sum((CACHE / f'{cache_key(model, t)}.json').exists() for t in texts)
+    cached = sum((CACHE / f'{cache_key(provider, model, t)}.json').exists() for t in texts) if provider and model else 0
     calls = len(texts) - cached
-    print(f'PLAN (no API call made): model {model}, prompt {PROMPT_VERSION}')
+    print(f'PLAN (no API call made): provider {provider or "NOT SET"}, model {model or "NOT SET"}, prompt {PROMPT_VERSION}')
     for seed, s in S.items():
         print(f'  seed {seed}: {len(s["clean"])} clean + {len(s["typo"])} typo queries')
     print(f'  unique queries {len(texts)}, already cached {cached}, planned API calls {calls}')
@@ -74,7 +74,8 @@ def run(S, client, fold_dir):
     fam_kind = {f: x['family_kind'] for f, x in fams.items()}
     by_paper = {k: g for k, g in rows.groupby('paper_key')}
     stats = {'calls': 0, 'failures': 0, 'reasons': {}}
-    res = {'model': client.model, 'prompt_version': PROMPT_VERSION, 'bootstrap': {'resamples': 10000, 'seed': 42}}
+    res = {'provider': client.provider, 'model': client.model, 'prompt_version': PROMPT_VERSION,
+           'bootstrap': {'resamples': 10000, 'seed': 42}}
 
     def und(text):
         r = understand(text, client, cache_dir=CACHE)
@@ -141,19 +142,23 @@ def main():
     ap.add_argument('--go', action='store_true', help='make real API calls (only after the owner\'s go-ahead)')
     ap.add_argument('--fold-dir', default=str(Path(tempfile.gettempdir()) / 'v24_fold_indexes'))
     a = ap.parse_args()
-    model = os.environ.get('EVOLVE_LLM_MODEL') or DEFAULT_MODEL
+    provider = os.environ.get('EVOLVE_LLM_PROVIDER', '').strip().lower()
+    model = os.environ.get('EVOLVE_LLM_MODEL', '').strip()
     rpm = int(os.environ.get('EVOLVE_LLM_RPM', 10))
     S = subsets()
-    calls = plan(S, model, rpm)
+    calls = plan(S, provider, model, rpm)
     if not a.go:
         print('STOP: plan only. Rerun with --go after the go-ahead.')
         return 0
     if not os.environ.get('EVOLVE_LLM_KEY'):
         print('STOP: EVOLVE_LLM_KEY is not set; Part 4 cannot run.')
         return 2
+    if provider not in ('gemini', 'anthropic') or not model:
+        print('STOP: EVOLVE_LLM_PROVIDER (gemini | anthropic) and EVOLVE_LLM_MODEL must both be set (no defaults; Amendment 1).')
+        return 2
     assert 'retrieval_v2' not in Path(a.fold_dir).resolve().parts
     try:
-        res = run(S, AnthropicMessagesClient(), a.fold_dir)
+        res = run(S, make_client(), a.fold_dir)
     except RuntimeError as e:
         print(f'STOPPED: {e}')
         return 3

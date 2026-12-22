@@ -4,7 +4,7 @@ These are 30 hand-written, deliberately vague probes. None is a development or t
 
 **Your task:** judge each show-back for **invented specifics**, meaning anything stated that the query does not say. Mark each row OK, or name the invented item. The assistant does not judge these.
 
-**Generated with:** client `none (EVOLVE_LLM_KEY not set)`, prompt `understand-v1`. 0 of 30 probes were understood; the rest show the fallback.
+**Generated with:** client `none (key, provider or model not set)`, prompt `understand-v1`. 0 of 30 probes were understood; the rest show the fallback.
 
 > **Pending.** No API key was set when this file was generated, so every probe shows the fallback ("understanding unavailable", glossary-only). Regenerate it with a key (`python v24/understand/make_review_pack.py --cache`) before judging.
 

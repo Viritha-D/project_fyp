@@ -3,7 +3,7 @@ Write v24/understand/review_pack.md: 30 vague, hand-written probe queries and th
 and teammates to judge for invented specifics. The assistant does not judge them.
 
 The probes were written for this step; none is a development or test query.
-Uses the real client when EVOLVE_LLM_KEY is set (one call per probe, cached under v24/understand/cache/ only with
+Uses the real client when EVOLVE_LLM_KEY, EVOLVE_LLM_PROVIDER and EVOLVE_LLM_MODEL are set (one call per probe, cached under v24/understand/cache/ only with
 --cache); otherwise every probe shows the fallback ("understanding unavailable").
 
 Usage: python v24/understand/make_review_pack.py [--cache]
@@ -16,7 +16,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from understand import AnthropicMessagesClient, PROMPT_VERSION, understand  # noqa: E402
+from understand import PROMPT_VERSION, make_client, understand  # noqa: E402
 
 PROBES = [
     'what should i test my optimiser on?',
@@ -56,7 +56,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--cache', action='store_true', help='cache responses under v24/understand/cache/')
     a = ap.parse_args()
-    client = AnthropicMessagesClient() if os.environ.get('EVOLVE_LLM_KEY') else None
+    ready = os.environ.get('EVOLVE_LLM_KEY') and os.environ.get('EVOLVE_LLM_PROVIDER') and os.environ.get('EVOLVE_LLM_MODEL')
+    client = make_client() if ready else None
     cache = HERE / 'cache' if a.cache else None
     rows = [understand(q, client, cache_dir=cache) for q in PROBES]
     n_ok = sum(r['status'] == 'understood' for r in rows)
@@ -64,7 +65,7 @@ def main():
          'These are 30 hand-written, deliberately vague probes. None is a development or test query.', '',
          '**Your task:** judge each show-back for **invented specifics**, meaning anything stated that the query does '
          'not say. Mark each row OK, or name the invented item. The assistant does not judge these.', '',
-         f'**Generated with:** client `{client.model if client else "none (EVOLVE_LLM_KEY not set)"}`, prompt '
+         f'**Generated with:** client `{(client.provider + " / " + client.model) if client else "none (key, provider or model not set)"}`, prompt '
          f'`{PROMPT_VERSION}`. {n_ok} of {len(rows)} probes were understood; the rest show the fallback.', '']
     if client is None:
         L += ['> **Pending.** No API key was set when this file was generated, so every probe shows the fallback '
