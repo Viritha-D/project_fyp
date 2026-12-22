@@ -33,8 +33,9 @@ def _glossary(query, verified_only):
     return normalise(query, verified_only=verified_only)
 
 
-def cache_key(model, query):
-    return hashlib.sha256(json.dumps([model, PROMPT_VERSION, query]).encode('utf-8')).hexdigest()
+def cache_key(provider, model, query):
+    """SHA-256 of (provider, model, prompt version, query) (Amendment 1)."""
+    return hashlib.sha256(json.dumps([provider, model, PROMPT_VERSION, query]).encode('utf-8')).hexdigest()
 
 
 def _present(term, text):
@@ -75,7 +76,8 @@ def understand(query, client=None, cache_dir=None, verified_only=False):
     query = str(query)
     fb = _glossary(query, verified_only)
     res = {'query': query, 'status': 'understanding unavailable', 'reason': None, 'fields': None, 'validation': None,
-           'retrieval_text': fb.augmented, 'fallback': fb.to_dict(), 'model': getattr(client, 'model', None),
+           'retrieval_text': fb.augmented, 'fallback': fb.to_dict(), 'provider': getattr(client, 'provider', None),
+           'model': getattr(client, 'model', None),
            'prompt_version': PROMPT_VERSION, 'from_cache': False}
     if client is None:
         res['reason'] = 'no client configured (understanding is off)'
@@ -83,7 +85,7 @@ def understand(query, client=None, cache_dir=None, verified_only=False):
         return res
     raw, path = None, None
     if cache_dir is not None:
-        path = Path(cache_dir) / f'{cache_key(client.model, query)}.json'
+        path = Path(cache_dir) / f'{cache_key(client.provider, client.model, query)}.json'
         if path.exists():
             raw, res['from_cache'] = json.loads(path.read_text(encoding='utf-8'))['response'], True
     try:
@@ -91,7 +93,8 @@ def understand(query, client=None, cache_dir=None, verified_only=False):
             raw = client.complete(SYSTEM, user_message(query))
             if path is not None:
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(json.dumps({'model': client.model, 'prompt_version': PROMPT_VERSION, 'query': query,
+                path.write_text(json.dumps({'provider': client.provider, 'model': client.model,
+                                            'prompt_version': PROMPT_VERSION, 'query': query,
                                             'response': raw}, ensure_ascii=False) + '\n', encoding='utf-8')
         fields, report = schema.validate(raw, query)
     except ClientError as e:
