@@ -47,3 +47,21 @@ These are all exactly as committed in `STEP2_CRITERIA.md` (`62ba0e4`):
 - the cost control: plan first, real calls only with `--go` after the owner's go-ahead, and a stop at a 5% error rate;
 - the decision rule;
 - the rule that adoption into the app waits for Step 3.
+
+## Addendum (2026-12-23): the Part 4 model, fixed before any generation result
+
+**Model: `gemini-2.5-flash-lite`, provider `gemini`.**
+
+The owner asked the assistant to choose a Gemini model available on the free tier. The model was chosen before any
+generation call. The only call so far was a read-only listing of the models the key can use.
+
+**Why this model:**
+
+- **Stable, pinned name.** It is not a preview and not a `-latest` alias, so it cannot change during the run.
+- **Free-tier quota.** The flash-lite tier has the largest free-tier daily request quota. That covers the 735 planned
+  evaluation calls plus 30 review-pack calls. The current quota could not be checked through the API, so this is
+  **unverified**.
+- **No thinking by default.** It returns plain JSON.
+
+The model is set for the run as `EVOLVE_LLM_MODEL=gemini-2.5-flash-lite`, and recorded in every result and cache
+file. Nothing else in this amendment or in `STEP2_CRITERIA.md` changes.
