@@ -65,3 +65,21 @@ generation call. The only call so far was a read-only listing of the models the 
 
 The model is set for the run as `EVOLVE_LLM_MODEL=gemini-2.5-flash-lite`, and recorded in every result and cache
 file. Nothing else in this amendment or in `STEP2_CRITERIA.md` changes.
+
+## Addendum 2 (2026-12-23): the model changes to `gemini-3.5-flash-lite`, still before any generation result
+
+**What happened.** The first `--go` attempt with `gemini-2.5-flash-lite` produced no generation result: no response
+was cached and no result file was written. The API answered 404, saying the model "is no longer available to new
+users" and recommending `gemini-3.5-flash-lite`. The run was stopped.
+
+**The model is now `gemini-3.5-flash-lite`**, provider `gemini`.
+
+- **Same reasoning as the first addendum:** a stable, pinned flash-lite model, not a preview or `-latest` alias, chosen
+  at the owner's request for the free tier.
+- **Probe before choosing:** one trivial request ("Reply with the JSON {\"ok\": true}", unrelated to any evaluation
+  query) confirmed that it works with JSON mode and returns no thinking parts.
+- **Fixed now**, still before any generation result on evaluation data, and recorded in every result and cache file.
+
+**Calls made so far.** One model listing; one 404 diagnostic on the old model; one trivial probe on the new model; and
+the stopped first attempt, which cached nothing. None of these touched evaluation queries in a way that produced a
+result.
