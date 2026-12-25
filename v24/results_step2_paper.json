@@ -1,0 +1,292 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "understand-v1",
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 42
+ },
+ "planned_calls": 253,
+ "complete": true,
+ "amendments": [
+  "AMENDMENT_1.md (with addenda 1-2)",
+  "AMENDMENT_2.md"
+ ],
+ "run1": {
+  "calls": 498,
+  "failures": 25,
+  "error_rate": 0.050200803212851405,
+  "note": "STEP2_RUN_1.md"
+ },
+ "seed42": {
+  "n": 200,
+  "harness_reproduced": 200,
+  "fallbacks": 6,
+  "faithfulness": {
+   "responses_understood": 394,
+   "fields_rejected_by_validator": 221,
+   "fields_accepted": 2597,
+   "unsupported_after_validation": 0
+  },
+  "systems": {
+   "blend": {
+    "means": {
+     "clean": {
+      "hit@1": 0.12,
+      "hit@5": 0.19,
+      "mrr": 0.1618888888888889
+     },
+     "clean_u": {
+      "hit@1": 0.12,
+      "hit@5": 0.2,
+      "mrr": 0.16480555555555554
+     },
+     "typo": {
+      "hit@1": 0.095,
+      "hit@5": 0.17,
+      "mrr": 0.14140277777777777
+     },
+     "typo_u": {
+      "hit@1": 0.115,
+      "hit@5": 0.2,
+      "mrr": 0.15933333333333333
+     }
+    },
+    "a_recovered_hit5": {
+     "diff": 0.03,
+     "lo": 0.0,
+     "hi": 0.065,
+     "n": 200
+    },
+    "a_drop_hit5": {
+     "diff": 0.02,
+     "lo": -0.015,
+     "hi": 0.055,
+     "n": 200
+    },
+    "b_harm": {
+     "hit@1": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 200
+     },
+     "hit@5": {
+      "diff": 0.01,
+      "lo": 0.0,
+      "hi": 0.025,
+      "n": 200
+     },
+     "mrr": {
+      "diff": 0.0029166666666666664,
+      "lo": 0.0,
+      "hi": 0.007083333333333333,
+      "n": 200
+     }
+    }
+   },
+   "stacked": {
+    "means": {
+     "clean": {
+      "hit@1": 0.15,
+      "hit@5": 0.36,
+      "mrr": 0.23996626984126984
+     },
+     "clean_u": {
+      "hit@1": 0.15,
+      "hit@5": 0.36,
+      "mrr": 0.2400079365079365
+     },
+     "typo": {
+      "hit@1": 0.14,
+      "hit@5": 0.34,
+      "mrr": 0.225515873015873
+     },
+     "typo_u": {
+      "hit@1": 0.16,
+      "hit@5": 0.35,
+      "mrr": 0.23792460317460318
+     }
+    },
+    "a_recovered_hit5": {
+     "diff": 0.01,
+     "lo": -0.02,
+     "hi": 0.04,
+     "n": 200
+    },
+    "a_drop_hit5": {
+     "diff": 0.02,
+     "lo": -0.01,
+     "hi": 0.05,
+     "n": 200
+    },
+    "b_harm": {
+     "hit@1": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 200
+     },
+     "hit@5": {
+      "diff": 0.0,
+      "lo": -0.015,
+      "hi": 0.015,
+      "n": 200
+     },
+     "mrr": {
+      "diff": 4.1666666666666516e-05,
+      "lo": -0.0030000000000000005,
+      "hi": 0.003125,
+      "n": 200
+     }
+    }
+   }
+  }
+ },
+ "calls": {
+  "calls": 800,
+  "new_api_calls": 253,
+  "failures": 11,
+  "error_rate": 0.01375,
+  "reasons": {
+   "invalid response (not JSON: Expecting ':' delimiter)": 3,
+   "invalid response (keys differ from the schema: missing ['technical_terms'], extra [' technical_terms'])": 3,
+   "invalid response (keys differ from the schema: missing [], extra [' \u0442\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0439_ terms '])": 1,
+   "invalid response (keys differ from the schema: missing [], extra [' \u0442\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0439_\u0442\u0435\u0440\u043c\u0438\u043d\u044b'])": 1,
+   "invalid response (keys differ from the schema: missing [], extra [' \u0442\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u0439_terms'])": 2,
+   "invalid response (keys differ from the schema: missing [], extra [' \u0442\u0435\u0445\u043d\u0456\u0447\u043d\u0438\u0445_terms'])": 1
+  }
+ },
+ "seed43": {
+  "n": 200,
+  "harness_reproduced": 200,
+  "fallbacks": 5,
+  "faithfulness": {
+   "responses_understood": 395,
+   "fields_rejected_by_validator": 212,
+   "fields_accepted": 2661,
+   "unsupported_after_validation": 0
+  },
+  "systems": {
+   "blend": {
+    "means": {
+     "clean": {
+      "hit@1": 0.1,
+      "hit@5": 0.2,
+      "mrr": 0.1464861111111111
+     },
+     "clean_u": {
+      "hit@1": 0.11,
+      "hit@5": 0.21,
+      "mrr": 0.15556944444444443
+     },
+     "typo": {
+      "hit@1": 0.09,
+      "hit@5": 0.16,
+      "mrr": 0.12654166666666666
+     },
+     "typo_u": {
+      "hit@1": 0.11,
+      "hit@5": 0.185,
+      "mrr": 0.14927777777777776
+     }
+    },
+    "a_recovered_hit5": {
+     "diff": 0.025,
+     "lo": -0.005,
+     "hi": 0.055,
+     "n": 200
+    },
+    "a_drop_hit5": {
+     "diff": 0.04,
+     "lo": 0.015,
+     "hi": 0.07,
+     "n": 200
+    },
+    "b_harm": {
+     "hit@1": {
+      "diff": 0.01,
+      "lo": 0.0,
+      "hi": 0.025,
+      "n": 200
+     },
+     "hit@5": {
+      "diff": 0.01,
+      "lo": 0.0,
+      "hi": 0.025,
+      "n": 200
+     },
+     "mrr": {
+      "diff": 0.009083333333333334,
+      "lo": 0.0004166666666666666,
+      "hi": 0.021,
+      "n": 200
+     }
+    }
+   },
+   "stacked": {
+    "means": {
+     "clean": {
+      "hit@1": 0.155,
+      "hit@5": 0.315,
+      "mrr": 0.22391865079365078
+     },
+     "clean_u": {
+      "hit@1": 0.155,
+      "hit@5": 0.31,
+      "mrr": 0.22454960317460318
+     },
+     "typo": {
+      "hit@1": 0.14,
+      "hit@5": 0.3,
+      "mrr": 0.2100515873015873
+     },
+     "typo_u": {
+      "hit@1": 0.16,
+      "hit@5": 0.3,
+      "mrr": 0.22075992063492061
+     }
+    },
+    "a_recovered_hit5": {
+     "diff": 0.0,
+     "lo": -0.03,
+     "hi": 0.025,
+     "n": 200
+    },
+    "a_drop_hit5": {
+     "diff": 0.015,
+     "lo": -0.01,
+     "hi": 0.04,
+     "n": 200
+    },
+    "b_harm": {
+     "hit@1": {
+      "diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 200
+     },
+     "hit@5": {
+      "diff": -0.005,
+      "lo": -0.025,
+      "hi": 0.01,
+      "n": 200
+     },
+     "mrr": {
+      "diff": 0.0006309523809523808,
+      "lo": -0.0030714285714285717,
+      "hi": 0.004333333333333333,
+      "n": 200
+     }
+    }
+   }
+  }
+ },
+ "decision": {
+  "a_recovery_both_seeds": false,
+  "b_no_meaningful_harm": true,
+  "c_zero_unsupported": true,
+  "d_fallbacks_work": true,
+  "adopt_candidate": false
+ }
+}
