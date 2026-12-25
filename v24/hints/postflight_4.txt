@@ -1,0 +1,44 @@
+Postflight (Step 4) 2026-12-25T09:12:41Z on v2.4-dev
+== sha256sum -c retrieval_v2/evaluation/FROZEN_HASHES.txt
+retrieval_v2/recommend_v21.py: OK
+retrieval_v2/config.json: OK
+families_v5.json: OK
+entity_to_family_v5.csv: OK
+family_notes_v5.json: OK
+entity_embeddings_v2.npy: OK
+paper_embeddings.npy: OK
+retrieval_v2/v21_model.json: OK
+retrieval_v2/evaluation/families_browse.csv: OK
+retrieval_v2/v21.py: OK
+retrieval_v2/hybrid.py: OK
+retrieval_v2/v22/blend.py: OK
+retrieval_v2/v22/v22_selection.json: OK
+retrieval_v2/evaluation/evaluate.py: OK
+retrieval_v2/evaluation/score_human_queries.py: OK
+problem_entities_enriched_v2.json: OK
+entity_ids_order_v2.txt: OK
+entity_notes_v2.json: OK
+paper_to_entity_map_v2.csv: OK
+papers_master_with_matching_text_v2.csv: OK
+exit: 0
+== sha256sum -c retrieval_v2/evaluation/FROZEN_HASHES_v23.txt
+retrieval_v2/recommend_v23.py: OK
+retrieval_v2/recommend_v21.py: OK
+retrieval_v2/v21.py: OK
+retrieval_v2/hybrid.py: OK
+retrieval_v2/v22/blend.py: OK
+retrieval_v2/v22/v22_selection.json: OK
+retrieval_v2/config.json: OK
+retrieval_v2/v21_model.json: OK
+retrieval_v2/evaluation/evaluate.py: OK
+families_v5.json: OK
+entity_to_family_v5.csv: OK
+family_notes_v5.json: OK
+entity_embeddings_v2.npy: OK
+paper_embeddings.npy: OK
+problem_entities_enriched_v2.json: OK
+entity_ids_order_v2.txt: OK
+entity_notes_v2.json: OK
+paper_to_entity_map_v2.csv: OK
+papers_master_with_matching_text_v2.csv: OK
+exit: 0
