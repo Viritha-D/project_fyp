@@ -74,3 +74,18 @@ body, and that it never appears in any exception or result.
 
 **Not verified:** no real Gemini call has been made. The request and response shapes follow Google's public REST
 `generateContent` format, but they are untested against the live service.
+
+## Part 4 completed (2026-12-25)
+
+See `STEP2_RESULTS.md`.
+
+| rule | result |
+|---|---|
+| (a) recovery on both seeds | failed: seed 42 lower bound exactly 0; seed 43 interval includes 0 |
+| (b) no meaningful harm | met |
+| (c) 0 unsupported fields | met |
+| (d) fallbacks work | met |
+
+**Not an adopt-candidate.** The final error rate was 1.375% (11 / 800); run 1 stopped at 5.02%.
+
+The review pack now has real outputs and awaits human judging.
