@@ -12,7 +12,8 @@ Data: clean paper-derived out-of-fold queries; a fixed random subset of 200 scor
 (random.Random(seed).sample(sorted(scored keys), 200)); seeds 42 and 43; synthetic typos with Step 1's inject_typos
 seeded random.Random(seed). Ranking uses the Step 1b training-only fold harness (indexes rebuilt outside
 retrieval_v2/), which must reproduce the recorded clean top 5s. The 55 development and 60 test queries are not used.
-Stops and reports if the error rate passes 5%.
+Stops and reports if the error rate passes 5% (Amendment 2: every response used, cached or new, is one call; failures
+are logged to v24/understand/failures_run2.jsonl without query text; partial results are written after each seed).
 """
 
 import argparse
@@ -63,7 +64,42 @@ def plan(S, provider, model, rpm):
     return calls
 
 
-def run(S, client, fold_dir):
+class ErrorTracker:
+    """Amendment 2: every response used (cached or new) is one call; every fallback is one failure; failures are
+    appended to a log (seed, condition, query SHA-256, reason, UTC time; no query text, no key); the 5% stop applies
+    from 20 calls on."""
+
+    def __init__(self, log_path, max_rate=MAX_ERROR_RATE, min_calls=20):
+        self.log_path, self.max_rate, self.min_calls = Path(log_path), max_rate, min_calls
+        self.calls = self.failures = self.new_calls = 0
+        self.reasons = {}
+
+    def record(self, seed, condition, text, r):
+        import hashlib
+        from datetime import datetime, timezone
+        self.calls += 1
+        self.new_calls += 0 if r['from_cache'] else 1
+        if r['status'] != 'understood':
+            self.failures += 1
+            self.reasons[r['reason']] = self.reasons.get(r['reason'], 0) + 1
+            with open(self.log_path, 'a', encoding='utf-8') as fh:
+                fh.write(json.dumps({'seed': seed, 'condition': condition,
+                                     'query_sha256': hashlib.sha256(text.encode('utf-8')).hexdigest(),
+                                     'reason': r['reason'], 'from_cache': r['from_cache'],
+                                     'utc': datetime.now(timezone.utc).isoformat(timespec='seconds')}) + '\n')
+        if self.calls >= self.min_calls and self.failures / self.calls > self.max_rate:
+            raise RuntimeError(f'error rate {self.failures}/{self.calls} passed {self.max_rate:.0%}; stopping')
+
+    def summary(self):
+        return {'calls': self.calls, 'new_api_calls': self.new_calls, 'failures': self.failures,
+                'error_rate': self.failures / self.calls if self.calls else 0.0, 'reasons': self.reasons}
+
+
+def write_results(res):
+    (ROOT / 'v24/results_step2_paper.json').write_text(json.dumps(res, indent=1, default=float) + '\n', encoding='utf-8')
+
+
+def run(S, client, fold_dir, tracker, res):
     import evaluate as ev
     import numpy as np
     import pandas as pd
@@ -73,19 +109,10 @@ def run(S, client, fold_dir):
     exclude, emb_all = v21.excluded_entities(), np.load(ROOT / 'paper_embeddings.npy')
     fam_kind = {f: x['family_kind'] for f, x in fams.items()}
     by_paper = {k: g for k, g in rows.groupby('paper_key')}
-    stats = {'calls': 0, 'failures': 0, 'reasons': {}}
-    res = {'provider': client.provider, 'model': client.model, 'prompt_version': PROMPT_VERSION,
-           'bootstrap': {'resamples': 10000, 'seed': 42}}
 
-    def und(text):
+    def und(seed, condition, text):
         r = understand(text, client, cache_dir=CACHE)
-        if not r['from_cache']:
-            stats['calls'] += 1
-        if r['status'] != 'understood':
-            stats['failures'] += 1
-            stats['reasons'][r['reason']] = stats['reasons'].get(r['reason'], 0) + 1
-        if stats['calls'] >= 20 and stats['failures'] / max(1, stats['calls']) > MAX_ERROR_RATE:
-            raise RuntimeError(f'error rate {stats["failures"]}/{stats["calls"]} passed {MAX_ERROR_RATE:.0%}; stopping')
+        tracker.record(seed, condition, text, r)
         return r
     for seed, s in S.items():
         papers = pd.read_csv(FOLDS_FILE[seed], dtype={'fold': int}, keep_default_na=False)
@@ -93,7 +120,7 @@ def run(S, client, fold_dir):
         old_b = pd.read_csv(ROOT / f'retrieval_v2/v22/results_v22_seed{seed}.csv', keep_default_na=False)
         old_b = dict(zip(old_b[old_b.system == 'blend lambda=0.5'].key, old_b[old_b.system == 'blend lambda=0.5'].top5))
         fold_of = dict(zip(papers.paper_key, papers.fold))
-        U = {'clean': [und(t) for t in s['clean']], 'typo': [und(t) for t in s['typo']]}
+        U = {'clean': [und(seed, 'clean', t) for t in s['clean']], 'typo': [und(seed, 'typo', t) for t in s['typo']]}
         texts = {'clean': s['clean'], 'clean_u': [u['retrieval_text'] for u in U['clean']],
                  'typo': s['typo'], 'typo_u': [u['retrieval_text'] for u in U['typo']]}
         ranked = {c: [None] * SUBSET for c in texts}
@@ -110,22 +137,25 @@ def run(S, client, fold_dir):
         repro = sum(';'.join(r['blend'][:5]) == old_b[k] for k, r in zip(s['keys'], ranked['clean']))
         if repro != SUBSET:
             res[f'seed{seed}'] = {'stopped': f'harness reproduced {repro}/{SUBSET} recorded blend top 5s'}
-            continue
-        m = {c: {sy: [ev.per_query(r[sy][:10], g) for r, g in zip(ranked[c], golds)] for sy in ('blend', 'stacked')} for c in texts}
-        col = lambda c, sy, k: [x[k] for x in m[c][sy]]
-        und_all = U['clean'] + U['typo']
-        res[f'seed{seed}'] = {
-            'n': SUBSET, 'harness_reproduced': repro,
-            'faithfulness': {'responses_understood': sum(u['status'] == 'understood' for u in und_all),
-                             'fields_rejected_by_validator': sum(u['validation']['rejected'] for u in und_all if u['validation']),
-                             'fields_accepted': sum(u['validation']['accepted'] for u in und_all if u['validation']),
-                             'unsupported_after_validation': sum(u['validation']['unsupported_after_validation'] for u in und_all if u['validation'])},
-            'systems': {sy: {'means': {c: {k: sum(col(c, sy, k)) / SUBSET for k in METRICS} for c in texts},
-                             'a_recovered_hit5': paired(col('typo', sy, 'hit@5'), col('typo_u', sy, 'hit@5')),
-                             'a_drop_hit5': paired(col('typo', sy, 'hit@5'), col('clean', sy, 'hit@5')),
-                             'b_harm': {k: paired(col('clean', sy, k), col('clean_u', sy, k)) for k in METRICS}}
-                        for sy in ('blend', 'stacked')}}
-    res['calls'] = stats
+        else:
+            m = {c: {sy: [ev.per_query(r[sy][:10], g) for r, g in zip(ranked[c], golds)] for sy in ('blend', 'stacked')} for c in texts}
+            col = lambda c, sy, k: [x[k] for x in m[c][sy]]
+            und_all = U['clean'] + U['typo']
+            res[f'seed{seed}'] = {
+                'n': SUBSET, 'harness_reproduced': repro,
+                'fallbacks': sum(u['status'] != 'understood' for u in und_all),
+                'faithfulness': {'responses_understood': sum(u['status'] == 'understood' for u in und_all),
+                                 'fields_rejected_by_validator': sum(u['validation']['rejected'] for u in und_all if u['validation']),
+                                 'fields_accepted': sum(u['validation']['accepted'] for u in und_all if u['validation']),
+                                 'unsupported_after_validation': sum(u['validation']['unsupported_after_validation'] for u in und_all if u['validation'])},
+                'systems': {sy: {'means': {c: {k: sum(col(c, sy, k)) / SUBSET for k in METRICS} for c in texts},
+                                 'a_recovered_hit5': paired(col('typo', sy, 'hit@5'), col('typo_u', sy, 'hit@5')),
+                                 'a_drop_hit5': paired(col('typo', sy, 'hit@5'), col('clean', sy, 'hit@5')),
+                                 'b_harm': {k: paired(col('clean', sy, k), col('clean_u', sy, k)) for k in METRICS}}
+                            for sy in ('blend', 'stacked')}}
+        res['calls'] = tracker.summary()
+        write_results(res)                                   # partial results after each seed (Amendment 2)
+        print(f'seed {seed} done; calls so far {tracker.summary()}', flush=True)
     b = {sd: res[sd]['systems']['blend'] for sd in ('seed42', 'seed43') if 'systems' in res.get(sd, {})}
     res['decision'] = None if len(b) < 2 else {
         'a_recovery_both_seeds': all(x['a_recovered_hit5']['lo'] > 0 for x in b.values()),
@@ -134,6 +164,7 @@ def run(S, client, fold_dir):
         'd_fallbacks_work': True}
     if res['decision']:
         res['decision']['adopt_candidate'] = all(res['decision'].values())
+    res['complete'] = True
     return res
 
 
@@ -157,14 +188,21 @@ def main():
         print('STOP: EVOLVE_LLM_PROVIDER (gemini | anthropic) and EVOLVE_LLM_MODEL must both be set (no defaults; Amendment 1).')
         return 2
     assert 'retrieval_v2' not in Path(a.fold_dir).resolve().parts
+    client = make_client()
+    res = {'provider': client.provider, 'model': client.model, 'prompt_version': PROMPT_VERSION,
+           'bootstrap': {'resamples': 10000, 'seed': 42}, 'planned_calls': calls, 'complete': False,
+           'amendments': ['AMENDMENT_1.md (with addenda 1-2)', 'AMENDMENT_2.md'],
+           'run1': {'calls': 498, 'failures': 25, 'error_rate': 25 / 498, 'note': 'STEP2_RUN_1.md'}}
+    tracker = ErrorTracker(ROOT / 'v24/understand/failures_run2.jsonl')
     try:
-        res = run(S, make_client(), a.fold_dir)
+        res = run(S, client, a.fold_dir, tracker, res)
     except RuntimeError as e:
+        res.update(stopped=str(e), calls=tracker.summary())
+        write_results(res)
         print(f'STOPPED: {e}')
         return 3
-    res['planned_calls'] = calls
-    (ROOT / 'v24/results_step2_paper.json').write_text(json.dumps(res, indent=1, default=float) + '\n', encoding='utf-8')
-    print(json.dumps(res.get('decision'), indent=1))
+    write_results(res)
+    print(json.dumps({'calls': res['calls'], 'decision': res.get('decision')}, indent=1))
     print('wrote v24/results_step2_paper.json')
     return 0
 
