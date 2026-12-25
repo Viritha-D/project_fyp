@@ -1,0 +1,72 @@
+{
+ "algorithm_families_shown": 29,
+ "algorithm_families_total": 3312,
+ "coverage": 0.0152,
+ "displayed_family_statistics": 85,
+ "distinct_original_paper_id": 5903,
+ "distinct_paper_id_roots": 1494,
+ "families_with_a_displayed_statistic": 33,
+ "families_with_rows": 2172,
+ "global_modes": {
+  "dimensionality": 10,
+  "max_evaluations_or_generations": 10000,
+  "population_size": 100
+ },
+ "hints_bytes": 763819,
+ "hints_sha256": "cad43fcada7cbe8bc006b48858a5f5d66c7d8c2d0a38ff29baac37c2a153d0ee",
+ "input": {
+  "bytes": 8002073,
+  "file": "master_dataset_clean.csv",
+  "lfs_pointer": true,
+  "read_from": "local LFS object (verified against the pointer)",
+  "sha256": "4119193c55d1c533a156fd67b84a92a7d97d4fc304c09cf63561ffcd733f8a63"
+ },
+ "mapping_sha256": {
+  "ambiguous.json": "1868765048a9fd118b5bccbdcd54f1e83cda019cb9c2464445578ec1d843c063",
+  "entity_to_family_v5.csv": "fe97735e7cb3b205c0f8fbe71aabfcaf68b30009440be34dc685402101a39700",
+  "families_v5.json": "0bc4dccb2aa69d638b8629637334750168e535a9fe6d147063ea6f5d26adc2d1",
+  "glossary.json": "7d77273cea71d265a0a64f16a0e9c194577dab250e142b98c4b8fd45b8085f9a",
+  "paper_to_entity_map_v2.csv": "abe4c16683529fb1a33c5aa3c94069f0aa8c1accee4521ca9fdc669c5159c73a"
+ },
+ "papers": 1488,
+ "parse_rates": {
+  "dimensionality": {
+   "excluded_by_reason": {
+    "not reported": 2117,
+    "range": 131,
+    "unparseable": 1482,
+    "variable": 1842
+   },
+   "paper_rate": 0.3389,
+   "papers_total": 1487,
+   "papers_with_value": 504,
+   "row_rate": 0.5087,
+   "rows_parsed": 5769,
+   "rows_total": 11341
+  },
+  "max_evaluations_or_generations": {
+   "excluded_by_reason": {},
+   "paper_rate": 1.0,
+   "papers_total": 1487,
+   "papers_with_value": 1487,
+   "row_rate": 1.0,
+   "rows_parsed": 11341,
+   "rows_total": 11341
+  },
+  "population_size": {
+   "excluded_by_reason": {},
+   "paper_rate": 1.0,
+   "papers_total": 1487,
+   "papers_with_value": 1487,
+   "row_rate": 1.0,
+   "rows_parsed": 11341,
+   "rows_total": 11341
+  }
+ },
+ "rows": 11342,
+ "rows_mapped": 11341,
+ "unmapped_by_benchmark_name": {
+  "Not Reported": 1
+ },
+ "version": "v2.4-hints-1"
+}
