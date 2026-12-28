@@ -1,0 +1,1507 @@
+{
+ "reviewer": "Sanjesh Nandha K",
+ "reviewer_slot": "Reviewer 1",
+ "date_finished": "2026-12-28",
+ "source_file": "v24/normalise/glossary_review.md (branch v2.4-dev), as typeset in glossary_review_SNK.pdf",
+ "decision_key": {
+  "A": "accept",
+  "R": "reject",
+  "U": "unsure (goes to third reviewer)"
+ },
+ "counts_stated_in_pdf": {
+  "total": 189,
+  "A": 136,
+  "R": 39,
+  "U": 14
+ },
+ "counts_recomputed_from_this_file": {
+  "total": 189,
+  "A": 136,
+  "R": 39,
+  "U": 14
+ },
+ "transcription": "Transcribed from the PDF text by position-based parsing; the PDF is the reviewer's own record. Verify every row against glossary_review.md before use.",
+ "table1_abbreviations_and_phrases": [
+  {
+   "n": 1,
+   "rule": "abbreviation",
+   "from": "TSP",
+   "appended": "travelling salesman problem traveling salesman",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 2,
+   "rule": "abbreviation",
+   "from": "CVRP",
+   "appended": "capacitated vehicle routing problem",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 3,
+   "rule": "abbreviation",
+   "from": "VRP",
+   "appended": "vehicle routing problem",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 4,
+   "rule": "abbreviation",
+   "from": "VRPTW",
+   "appended": "vehicle routing problem with time windows",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 5,
+   "rule": "abbreviation",
+   "from": "MOEA",
+   "appended": "multi-objective evolutionary algorithm",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 6,
+   "rule": "abbreviation",
+   "from": "MOEAs",
+   "appended": "multi-objective evolutionary algorithms",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 7,
+   "rule": "abbreviation",
+   "from": "MOO",
+   "appended": "multi-objective optimization",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 8,
+   "rule": "abbreviation",
+   "from": "MOP",
+   "appended": "multi-objective optimization problem",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 9,
+   "rule": "abbreviation",
+   "from": "MaOP",
+   "appended": "many-objective optimization problem",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 10,
+   "rule": "abbreviation",
+   "from": "NAS",
+   "appended": "neural architecture search",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 11,
+   "rule": "abbreviation",
+   "from": "HPO",
+   "appended": "hyperparameter optimization",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 12,
+   "rule": "abbreviation",
+   "from": "GA",
+   "appended": "genetic algorithm",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 13,
+   "rule": "abbreviation",
+   "from": "DE",
+   "appended": "differential evolution",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 14,
+   "rule": "abbreviation",
+   "from": "PSO",
+   "appended": "particle swarm optimization",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 15,
+   "rule": "abbreviation",
+   "from": "ACO",
+   "appended": "ant colony optimization",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 16,
+   "rule": "abbreviation",
+   "from": "ES",
+   "appended": "evolution strategy",
+   "match": "exact",
+   "dec": "A",
+   "note": "",
+   "annotation": "suggestion only"
+  },
+  {
+   "n": 17,
+   "rule": "abbreviation",
+   "from": "CMA-ES",
+   "appended": "covariance matrix adaptation evolution strategy",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 18,
+   "rule": "abbreviation",
+   "from": "EDA",
+   "appended": "estimation of distribution algorithm",
+   "match": "exact",
+   "dec": "A",
+   "note": "",
+   "annotation": "suggestion only"
+  },
+  {
+   "n": 19,
+   "rule": "abbreviation",
+   "from": "GP",
+   "appended": "genetic programming",
+   "match": "exact",
+   "dec": "A",
+   "note": "",
+   "annotation": "suggestion only"
+  },
+  {
+   "n": 20,
+   "rule": "abbreviation",
+   "from": "CEC",
+   "appended": "IEEE Congress on Evolutionary Computation benchmark suite",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 21,
+   "rule": "abbreviation",
+   "from": "BBOB",
+   "appended": "black-box optimization benchmarking COCO",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 22,
+   "rule": "abbreviation",
+   "from": "COCO",
+   "appended": "comparing continuous optimizers BBOB",
+   "match": "exact",
+   "dec": "A",
+   "note": "",
+   "annotation": "suggestion only"
+  },
+  {
+   "n": 23,
+   "rule": "abbreviation",
+   "from": "QAP",
+   "appended": "quadratic assignment problem",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 24,
+   "rule": "abbreviation",
+   "from": "JSSP",
+   "appended": "job shop scheduling problem",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 25,
+   "rule": "abbreviation",
+   "from": "JSP",
+   "appended": "job shop scheduling problem",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 26,
+   "rule": "abbreviation",
+   "from": "FJSP",
+   "appended": "flexible job shop scheduling problem",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 27,
+   "rule": "abbreviation",
+   "from": "PFSP",
+   "appended": "permutation flow shop scheduling problem",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 28,
+   "rule": "abbreviation",
+   "from": "MKP",
+   "appended": "multidimensional knapsack problem",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 29,
+   "rule": "abbreviation",
+   "from": "SAT",
+   "appended": "boolean satisfiability",
+   "match": "exact",
+   "dec": "A",
+   "note": "",
+   "annotation": "suggestion only"
+  },
+  {
+   "n": 30,
+   "rule": "abbreviation",
+   "from": "MAX-SAT",
+   "appended": "maximum satisfiability",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 31,
+   "rule": "abbreviation",
+   "from": "MaxSAT",
+   "appended": "maximum satisfiability",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 32,
+   "rule": "abbreviation",
+   "from": "RL",
+   "appended": "reinforcement learning",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 33,
+   "rule": "abbreviation",
+   "from": "LSGO",
+   "appended": "large-scale global optimization",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 34,
+   "rule": "abbreviation",
+   "from": "UAV",
+   "appended": "unmanned aerial vehicle",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 35,
+   "rule": "abbreviation",
+   "from": "MOEA/D",
+   "appended": "multi-objective evolutionary algorithm based on decomposition",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 36,
+   "rule": "abbreviation",
+   "from": "NSGA-II",
+   "appended": "non-dominated sorting genetic algorithm",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 37,
+   "rule": "abbreviation",
+   "from": "HV",
+   "appended": "hypervolume",
+   "match": "exact",
+   "dec": "A",
+   "note": "",
+   "annotation": "suggestion only"
+  },
+  {
+   "n": 38,
+   "rule": "abbreviation",
+   "from": "IGD",
+   "appended": "inverted generational distance",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 39,
+   "rule": "abbreviation",
+   "from": "TTP",
+   "appended": "travelling thief problem",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 40,
+   "rule": "abbreviation",
+   "from": "BBO",
+   "appended": "black-box optimization",
+   "match": "exact",
+   "dec": "R",
+   "note": "BBO also commonly means biogeography-based optimisation (Simon, 2008), an EC algorithm"
+  },
+  {
+   "n": 41,
+   "rule": "abbreviation",
+   "from": "DOP",
+   "appended": "dynamic optimization problem",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 42,
+   "rule": "abbreviation",
+   "from": "DOPs",
+   "appended": "dynamic optimization problems",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 43,
+   "rule": "abbreviation",
+   "from": "MINLP",
+   "appended": "mixed-integer nonlinear programming",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 44,
+   "rule": "abbreviation",
+   "from": "MIP",
+   "appended": "mixed-integer programming",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 45,
+   "rule": "abbreviation",
+   "from": "EA",
+   "appended": "evolutionary algorithm",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 46,
+   "rule": "abbreviation",
+   "from": "EAs",
+   "appended": "evolutionary algorithms",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 47,
+   "rule": "abbreviation",
+   "from": "GECCO",
+   "appended": "Genetic and Evolutionary Computation Conference",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 48,
+   "rule": "abbreviation",
+   "from": "CNN",
+   "appended": "convolutional neural network",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 49,
+   "rule": "abbreviation",
+   "from": "ML",
+   "appended": "machine learning",
+   "match": "exact",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 50,
+   "rule": "phrase",
+   "from": "bumpy",
+   "appended": "multimodal rugged",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 51,
+   "rule": "phrase",
+   "from": "many peaks",
+   "appended": "multimodal",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 52,
+   "rule": "phrase",
+   "from": "lots of peaks",
+   "appended": "multimodal",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 53,
+   "rule": "phrase",
+   "from": "lots of local optima",
+   "appended": "multimodal",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 54,
+   "rule": "phrase",
+   "from": "many local optima",
+   "appended": "multimodal",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 55,
+   "rule": "phrase",
+   "from": "lots of local minima",
+   "appended": "multimodal",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 56,
+   "rule": "phrase",
+   "from": "many local minima",
+   "appended": "multimodal",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 57,
+   "rule": "phrase",
+   "from": "one peak",
+   "appended": "unimodal",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 58,
+   "rule": "phrase",
+   "from": "single peak",
+   "appended": "unimodal",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 59,
+   "rule": "phrase",
+   "from": "one valley",
+   "appended": "unimodal",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 60,
+   "rule": "phrase",
+   "from": "two goals",
+   "appended": "multi-objective conflicting objectives",
+   "match": "any",
+   "dec": "R",
+   "note": "adds “conflicting”, which two goals need not be; “multi-objective” alone fits (as in row 61)"
+  },
+  {
+   "n": 61,
+   "rule": "phrase",
+   "from": "two objectives",
+   "appended": "multi-objective",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 62,
+   "rule": "phrase",
+   "from": "goals that fight",
+   "appended": "multi-objective conflicting objectives",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 63,
+   "rule": "phrase",
+   "from": "competing goals",
+   "appended": "multi-objective conflicting objectives",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 64,
+   "rule": "phrase",
+   "from": "conflicting goals",
+   "appended": "multi-objective conflicting objectives",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 65,
+   "rule": "phrase",
+   "from": "trade-off",
+   "appended": "multi-objective",
+   "match": "any",
+   "dec": "U",
+   "note": "“trade-off” is also used for the exploration–exploitation trade-off in single-objective work"
+  },
+  {
+   "n": 66,
+   "rule": "phrase",
+   "from": "tradeoff",
+   "appended": "multi-objective",
+   "match": "any",
+   "dec": "U",
+   "note": "same as row 65"
+  },
+  {
+   "n": 67,
+   "rule": "phrase",
+   "from": "trade off",
+   "appended": "multi-objective",
+   "match": "any",
+   "dec": "U",
+   "note": "same as row 65"
+  },
+  {
+   "n": 68,
+   "rule": "phrase",
+   "from": "many goals",
+   "appended": "many-objective",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 69,
+   "rule": "phrase",
+   "from": "several goals",
+   "appended": "multi-objective",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 70,
+   "rule": "phrase",
+   "from": "answer changes each run",
+   "appended": "noisy",
+   "match": "any",
+   "dec": "U",
+   "note": "varying results may come from a stochastic algorithm on a deterministic problem, not a noisy objective"
+  },
+  {
+   "n": 71,
+   "rule": "phrase",
+   "from": "results change each run",
+   "appended": "noisy",
+   "match": "any",
+   "dec": "U",
+   "note": "same as row 70"
+  },
+  {
+   "n": 72,
+   "rule": "phrase",
+   "from": "different every run",
+   "appended": "noisy",
+   "match": "any",
+   "dec": "U",
+   "note": "same as row 70"
+  },
+  {
+   "n": 73,
+   "rule": "phrase",
+   "from": "changes every time",
+   "appended": "noisy",
+   "match": "any",
+   "dec": "U",
+   "note": "could describe a noisy or a dynamic problem"
+  },
+  {
+   "n": 74,
+   "rule": "phrase",
+   "from": "random noise",
+   "appended": "noisy",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 75,
+   "rule": "phrase",
+   "from": "noisy evaluations",
+   "appended": "noisy",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 76,
+   "rule": "phrase",
+   "from": "changes over time",
+   "appended": "dynamic optimization",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 77,
+   "rule": "phrase",
+   "from": "moving optimum",
+   "appended": "dynamic optimization",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 78,
+   "rule": "phrase",
+   "from": "environment changes",
+   "appended": "dynamic optimization",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 79,
+   "rule": "phrase",
+   "from": "slow to evaluate",
+   "appended": "expensive optimization surrogate",
+   "match": "any",
+   "dec": "U",
+   "note": "“expensive optimization” fits; “surrogate” adds a solution method the user did not state"
+  },
+  {
+   "n": 80,
+   "rule": "phrase",
+   "from": "takes hours to evaluate",
+   "appended": "expensive optimization surrogate",
+   "match": "any",
+   "dec": "U",
+   "note": "same as row 79"
+  },
+  {
+   "n": 81,
+   "rule": "phrase",
+   "from": "costly to evaluate",
+   "appended": "expensive optimization surrogate",
+   "match": "any",
+   "dec": "U",
+   "note": "same as row 79"
+  },
+  {
+   "n": 82,
+   "rule": "phrase",
+   "from": "delivery routes",
+   "appended": "vehicle routing",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 83,
+   "rule": "phrase",
+   "from": "delivery trucks",
+   "appended": "vehicle routing",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 84,
+   "rule": "phrase",
+   "from": "delivery vans",
+   "appended": "vehicle routing",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 85,
+   "rule": "phrase",
+   "from": "visit cities",
+   "appended": "travelling salesman",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 86,
+   "rule": "phrase",
+   "from": "visiting cities",
+   "appended": "travelling salesman",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 87,
+   "rule": "phrase",
+   "from": "shortest tour",
+   "appended": "travelling salesman",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 88,
+   "rule": "phrase",
+   "from": "jobs on machines",
+   "appended": "job shop scheduling",
+   "match": "any",
+   "dec": "R",
+   "note": "job shop is narrower; jobs on machines may also be flow-shop or parallel-machine scheduling"
+  },
+  {
+   "n": 89,
+   "rule": "phrase",
+   "from": "machine scheduling",
+   "appended": "job shop scheduling",
+   "match": "any",
+   "dec": "R",
+   "note": "machine scheduling is broader than job shop (single, parallel, flow-shop machines)"
+  },
+  {
+   "n": 90,
+   "rule": "phrase",
+   "from": "exam timetable",
+   "appended": "timetabling",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 91,
+   "rule": "phrase",
+   "from": "class schedule",
+   "appended": "timetabling",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 92,
+   "rule": "phrase",
+   "from": "school timetable",
+   "appended": "timetabling",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 93,
+   "rule": "phrase",
+   "from": "yes/no decisions",
+   "appended": "binary",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 94,
+   "rule": "phrase",
+   "from": "on/off decisions",
+   "appended": "binary",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 95,
+   "rule": "phrase",
+   "from": "yes or no decisions",
+   "appended": "binary",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 96,
+   "rule": "phrase",
+   "from": "whole numbers",
+   "appended": "integer",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 97,
+   "rule": "phrase",
+   "from": "tune hyperparameters",
+   "appended": "hyperparameter optimization",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 98,
+   "rule": "phrase",
+   "from": "tuning hyperparameters",
+   "appended": "hyperparameter optimization",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 99,
+   "rule": "phrase",
+   "from": "network architecture",
+   "appended": "neural architecture search",
+   "match": "any",
+   "dec": "U",
+   "note": "“network architecture” may refer to communication or computer network design"
+  },
+  {
+   "n": 100,
+   "rule": "phrase",
+   "from": "packing boxes",
+   "appended": "bin packing",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 101,
+   "rule": "phrase",
+   "from": "pack boxes",
+   "appended": "bin packing",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 102,
+   "rule": "phrase",
+   "from": "flat regions",
+   "appended": "plateau",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 103,
+   "rule": "phrase",
+   "from": "flat areas",
+   "appended": "plateau",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 104,
+   "rule": "phrase",
+   "from": "misleading",
+   "appended": "deceptive",
+   "match": "any",
+   "dec": "U",
+   "note": "“misleading” is common in everyday use (e.g. misleading results); deceptive applies only to landscapes"
+  },
+  {
+   "n": 105,
+   "rule": "phrase",
+   "from": "thousands of variables",
+   "appended": "large-scale high-dimensional",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 106,
+   "rule": "phrase",
+   "from": "huge number of variables",
+   "appended": "large-scale high-dimensional",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 107,
+   "rule": "phrase",
+   "from": "no gradient",
+   "appended": "black-box derivative-free",
+   "match": "any",
+   "dec": "U",
+   "note": "“derivative-free” fits; “black-box” claims more, as the function may be known but non-differentiable"
+  },
+  {
+   "n": 108,
+   "rule": "phrase",
+   "from": "no gradients",
+   "appended": "black-box derivative-free",
+   "match": "any",
+   "dec": "U",
+   "note": "same as row 107"
+  },
+  {
+   "n": 109,
+   "rule": "phrase",
+   "from": "black box",
+   "appended": "black-box",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  },
+  {
+   "n": 110,
+   "rule": "phrase",
+   "from": "restrictions",
+   "appended": "constraints",
+   "match": "any",
+   "dec": "A",
+   "note": ""
+  }
+ ],
+ "table2_protect_rows": [
+  {
+   "n": 111,
+   "from": "rastrigin",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 112,
+   "from": "schwefel",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 113,
+   "from": "ackley",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 114,
+   "from": "griewank",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 115,
+   "from": "rosenbrock",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 116,
+   "from": "sphere",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 117,
+   "from": "weierstrass",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 118,
+   "from": "katsuura",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 119,
+   "from": "lunacek",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 120,
+   "from": "nsga",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 121,
+   "from": "moead",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 122,
+   "from": "zdt",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 123,
+   "from": "dtlz",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 124,
+   "from": "wfg",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 125,
+   "from": "bbob",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 126,
+   "from": "coco",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 127,
+   "from": "cec",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 128,
+   "from": "tsplib",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 129,
+   "from": "onemax",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 130,
+   "from": "leadingones",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 131,
+   "from": "maxsat",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 132,
+   "from": "cvrplib",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 133,
+   "from": "qaplib",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 134,
+   "from": "jsplib",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 135,
+   "from": "taillard",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 136,
+   "from": "solomon",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 137,
+   "from": "nasbench",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 138,
+   "from": "hpobench",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 139,
+   "from": "mujoco",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 140,
+   "from": "openai",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 141,
+   "from": "pygmo",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 142,
+   "from": "jmetal",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 143,
+   "from": "pymoo",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 144,
+   "from": "platemo",
+   "dec": "R",
+   "note": "protect row"
+  },
+  {
+   "n": 145,
+   "from": "cmaes",
+   "dec": "R",
+   "note": "protect row"
+  }
+ ],
+ "table3_uk_to_us": [
+  {
+   "uk": "minimise",
+   "us": "minimize",
+   "dec": "A"
+  },
+  {
+   "uk": "parameterise",
+   "us": "parameterize",
+   "dec": "A"
+  },
+  {
+   "uk": "minimised",
+   "us": "minimized",
+   "dec": "A"
+  },
+  {
+   "uk": "parameterised",
+   "us": "parameterized",
+   "dec": "A"
+  },
+  {
+   "uk": "minimising",
+   "us": "minimizing",
+   "dec": "A"
+  },
+  {
+   "uk": "randomised",
+   "us": "randomized",
+   "dec": "A"
+  },
+  {
+   "uk": "minimisation",
+   "us": "minimization",
+   "dec": "A"
+  },
+  {
+   "uk": "colour",
+   "us": "color",
+   "dec": "A"
+  },
+  {
+   "uk": "maximise",
+   "us": "maximize",
+   "dec": "A"
+  },
+  {
+   "uk": "colours",
+   "us": "colors",
+   "dec": "A"
+  },
+  {
+   "uk": "maximised",
+   "us": "maximized",
+   "dec": "A"
+  },
+  {
+   "uk": "colouring",
+   "us": "coloring",
+   "dec": "A"
+  },
+  {
+   "uk": "maximising",
+   "us": "maximizing",
+   "dec": "A"
+  },
+  {
+   "uk": "behaviour",
+   "us": "behavior",
+   "dec": "A"
+  },
+  {
+   "uk": "maximisation",
+   "us": "maximization",
+   "dec": "A"
+  },
+  {
+   "uk": "neighbour",
+   "us": "neighbor",
+   "dec": "A"
+  },
+  {
+   "uk": "optimise",
+   "us": "optimize",
+   "dec": "A"
+  },
+  {
+   "uk": "neighbours",
+   "us": "neighbors",
+   "dec": "A"
+  },
+  {
+   "uk": "optimised",
+   "us": "optimized",
+   "dec": "A"
+  },
+  {
+   "uk": "neighbourhood",
+   "us": "neighborhood",
+   "dec": "A"
+  },
+  {
+   "uk": "optimising",
+   "us": "optimizing",
+   "dec": "A"
+  },
+  {
+   "uk": "modelling",
+   "us": "modeling",
+   "dec": "A"
+  },
+  {
+   "uk": "optimisation",
+   "us": "optimization",
+   "dec": "A"
+  },
+  {
+   "uk": "labelled",
+   "us": "labeled",
+   "dec": "A"
+  },
+  {
+   "uk": "optimiser",
+   "us": "optimizer",
+   "dec": "A"
+  },
+  {
+   "uk": "travelling",
+   "us": "traveling",
+   "dec": "A"
+  },
+  {
+   "uk": "optimisers",
+   "us": "optimizers",
+   "dec": "A"
+  },
+  {
+   "uk": "analyse",
+   "us": "analyze",
+   "dec": "A"
+  },
+  {
+   "uk": "normalise",
+   "us": "normalize",
+   "dec": "A"
+  },
+  {
+   "uk": "grey",
+   "us": "gray",
+   "dec": "A"
+  },
+  {
+   "uk": "normalised",
+   "us": "normalized",
+   "dec": "A"
+  },
+  {
+   "uk": "greyscale",
+   "us": "grayscale",
+   "dec": "A"
+  },
+  {
+   "uk": "normalisation",
+   "us": "normalization",
+   "dec": "A"
+  },
+  {
+   "uk": "centre",
+   "us": "center",
+   "dec": "A"
+  },
+  {
+   "uk": "generalise",
+   "us": "generalize",
+   "dec": "A"
+  },
+  {
+   "uk": "fibre",
+   "us": "fiber",
+   "dec": "A"
+  },
+  {
+   "uk": "generalisation",
+   "us": "generalization",
+   "dec": "A"
+  },
+  {
+   "uk": "programme",
+   "us": "program",
+   "dec": "A"
+  }
+ ],
+ "table4_ambiguous_abbreviations": [
+  {
+   "abbrev": "GP",
+   "dec": "A"
+  },
+  {
+   "abbrev": "ES",
+   "dec": "A"
+  },
+  {
+   "abbrev": "EDA",
+   "dec": "A"
+  },
+  {
+   "abbrev": "HV",
+   "dec": "A"
+  },
+  {
+   "abbrev": "COCO",
+   "dec": "A"
+  },
+  {
+   "abbrev": "SAT",
+   "dec": "A"
+  }
+ ],
+ "corrections": {
+  "date": "2026-12-28",
+  "original_file_sha256": "9e0fc907dd14c12ac9a228a4586172d131aff268902299d2f8c218dc013dfa12",
+  "why": "In 6 rows the PDF prints the label \"(suggestion only)\" after the expansion; the transcription put it inside \"appended\". The appended text in glossary_review.md (code span) and glossary.json is the plain expansion, so \"appended\" now holds that text and the label is kept in \"annotation\". No decision, note, row or count was changed.",
+  "changes": [
+   {
+    "n": 16,
+    "from": "ES",
+    "field": "appended",
+    "was": "evolution strategy (suggestion only)",
+    "now": "evolution strategy",
+    "annotation_kept_as": "suggestion only"
+   },
+   {
+    "n": 18,
+    "from": "EDA",
+    "field": "appended",
+    "was": "estimation of distribution algorithm (suggestion only)",
+    "now": "estimation of distribution algorithm",
+    "annotation_kept_as": "suggestion only"
+   },
+   {
+    "n": 19,
+    "from": "GP",
+    "field": "appended",
+    "was": "genetic programming (suggestion only)",
+    "now": "genetic programming",
+    "annotation_kept_as": "suggestion only"
+   },
+   {
+    "n": 22,
+    "from": "COCO",
+    "field": "appended",
+    "was": "comparing continuous optimizers BBOB (suggestion only)",
+    "now": "comparing continuous optimizers BBOB",
+    "annotation_kept_as": "suggestion only"
+   },
+   {
+    "n": 29,
+    "from": "SAT",
+    "field": "appended",
+    "was": "boolean satisfiability (suggestion only)",
+    "now": "boolean satisfiability",
+    "annotation_kept_as": "suggestion only"
+   },
+   {
+    "n": 37,
+    "from": "HV",
+    "field": "appended",
+    "was": "hypervolume (suggestion only)",
+    "now": "hypervolume",
+    "annotation_kept_as": "suggestion only"
+   }
+  ]
+ }
+}
