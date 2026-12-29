@@ -7,7 +7,7 @@
     "genetic programming",
     "Gaussian process"
    ],
-   "status": "draft",
+   "status": "verified",
    "why": "surrogate / Bayesian optimisation contexts use GP for Gaussian process"
   },
   {
@@ -17,7 +17,7 @@
     "early stopping",
     "expert system"
    ],
-   "status": "draft",
+   "status": "verified",
    "why": "also a common word in other languages"
   },
   {
@@ -27,7 +27,7 @@
     "exploratory data analysis",
     "electronic design automation"
    ],
-   "status": "draft",
+   "status": "verified",
    "why": "several common readings"
   },
   {
@@ -36,7 +36,7 @@
     "hypervolume",
     "high voltage"
    ],
-   "status": "draft",
+   "status": "verified",
    "why": "power-grid applications use HV for high voltage"
   },
   {
@@ -45,7 +45,7 @@
     "COCO/BBOB benchmarking platform",
     "Common Objects in Context image dataset"
    ],
-   "status": "draft",
+   "status": "verified",
    "why": "machine-learning queries use COCO for the image dataset"
   },
   {
@@ -55,7 +55,7 @@
     "satellite",
     "exam"
    ],
-   "status": "draft",
+   "status": "verified",
    "why": "several common readings"
   }
  ]

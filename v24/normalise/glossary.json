@@ -6,7 +6,7 @@
    "to": "travelling salesman problem traveling salesman",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -14,7 +14,7 @@
    "to": "capacitated vehicle routing problem",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -22,7 +22,7 @@
    "to": "vehicle routing problem",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -30,7 +30,7 @@
    "to": "vehicle routing problem with time windows",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -38,7 +38,7 @@
    "to": "multi-objective evolutionary algorithm",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -46,7 +46,7 @@
    "to": "multi-objective evolutionary algorithms",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -54,7 +54,7 @@
    "to": "multi-objective optimization",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -62,7 +62,7 @@
    "to": "multi-objective optimization problem",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -70,7 +70,7 @@
    "to": "many-objective optimization problem",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -78,7 +78,7 @@
    "to": "neural architecture search",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -86,7 +86,7 @@
    "to": "hyperparameter optimization",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -94,7 +94,7 @@
    "to": "genetic algorithm",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -102,7 +102,7 @@
    "to": "differential evolution",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -110,7 +110,7 @@
    "to": "particle swarm optimization",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -118,7 +118,7 @@
    "to": "ant colony optimization",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -126,7 +126,7 @@
    "to": "evolution strategy",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -134,7 +134,7 @@
    "to": "covariance matrix adaptation evolution strategy",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -142,7 +142,7 @@
    "to": "estimation of distribution algorithm",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -150,7 +150,7 @@
    "to": "genetic programming",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -158,7 +158,7 @@
    "to": "IEEE Congress on Evolutionary Computation benchmark suite",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -166,7 +166,7 @@
    "to": "black-box optimization benchmarking COCO",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -174,7 +174,7 @@
    "to": "comparing continuous optimizers BBOB",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -182,7 +182,7 @@
    "to": "quadratic assignment problem",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -190,7 +190,7 @@
    "to": "job shop scheduling problem",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -198,7 +198,7 @@
    "to": "job shop scheduling problem",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -206,7 +206,7 @@
    "to": "flexible job shop scheduling problem",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -214,7 +214,7 @@
    "to": "permutation flow shop scheduling problem",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -230,7 +230,7 @@
    "to": "boolean satisfiability",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -238,7 +238,7 @@
    "to": "maximum satisfiability",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -246,7 +246,7 @@
    "to": "maximum satisfiability",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -254,7 +254,7 @@
    "to": "reinforcement learning",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -262,7 +262,7 @@
    "to": "large-scale global optimization",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -270,7 +270,7 @@
    "to": "unmanned aerial vehicle",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -278,7 +278,7 @@
    "to": "multi-objective evolutionary algorithm based on decomposition",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -286,7 +286,7 @@
    "to": "non-dominated sorting genetic algorithm",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -294,7 +294,7 @@
    "to": "hypervolume",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -302,7 +302,7 @@
    "to": "inverted generational distance",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -318,7 +318,7 @@
    "to": "black-box optimization",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "rejected",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -326,7 +326,7 @@
    "to": "dynamic optimization problem",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -334,7 +334,7 @@
    "to": "dynamic optimization problems",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -342,7 +342,7 @@
    "to": "mixed-integer nonlinear programming",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -350,7 +350,7 @@
    "to": "mixed-integer programming",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -358,7 +358,7 @@
    "to": "evolutionary algorithm",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -366,7 +366,7 @@
    "to": "evolutionary algorithms",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -374,7 +374,7 @@
    "to": "Genetic and Evolutionary Computation Conference",
    "rule": "abbreviation",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -382,7 +382,7 @@
    "to": "convolutional neural network",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -390,7 +390,7 @@
    "to": "machine learning",
    "rule": "abbreviation",
    "match": "exact",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -398,7 +398,7 @@
    "to": "multimodal rugged",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -406,7 +406,7 @@
    "to": "multimodal",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -414,7 +414,7 @@
    "to": "multimodal",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -422,7 +422,7 @@
    "to": "multimodal",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -430,7 +430,7 @@
    "to": "multimodal",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -438,7 +438,7 @@
    "to": "multimodal",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -446,7 +446,7 @@
    "to": "multimodal",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -454,7 +454,7 @@
    "to": "unimodal",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -462,7 +462,7 @@
    "to": "unimodal",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -470,7 +470,7 @@
    "to": "unimodal",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -478,7 +478,7 @@
    "to": "multi-objective conflicting objectives",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -486,7 +486,7 @@
    "to": "multi-objective",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -494,7 +494,7 @@
    "to": "multi-objective conflicting objectives",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -502,7 +502,7 @@
    "to": "multi-objective conflicting objectives",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -510,7 +510,7 @@
    "to": "multi-objective conflicting objectives",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -542,7 +542,7 @@
    "to": "many-objective",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -550,7 +550,7 @@
    "to": "multi-objective",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -590,7 +590,7 @@
    "to": "noisy",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -598,7 +598,7 @@
    "to": "noisy",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -606,7 +606,7 @@
    "to": "dynamic optimization",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -614,7 +614,7 @@
    "to": "dynamic optimization",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -622,7 +622,7 @@
    "to": "dynamic optimization",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -654,7 +654,7 @@
    "to": "vehicle routing",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -662,7 +662,7 @@
    "to": "vehicle routing",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -670,7 +670,7 @@
    "to": "vehicle routing",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -678,7 +678,7 @@
    "to": "travelling salesman",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -686,7 +686,7 @@
    "to": "travelling salesman",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -694,7 +694,7 @@
    "to": "travelling salesman",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -702,7 +702,7 @@
    "to": "job shop scheduling",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -710,7 +710,7 @@
    "to": "job shop scheduling",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -718,7 +718,7 @@
    "to": "timetabling",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -726,7 +726,7 @@
    "to": "timetabling",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -734,7 +734,7 @@
    "to": "timetabling",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -742,7 +742,7 @@
    "to": "binary",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -750,7 +750,7 @@
    "to": "binary",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -758,7 +758,7 @@
    "to": "binary",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -766,7 +766,7 @@
    "to": "integer",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -774,7 +774,7 @@
    "to": "hyperparameter optimization",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -782,7 +782,7 @@
    "to": "hyperparameter optimization",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -798,7 +798,7 @@
    "to": "bin packing",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -806,7 +806,7 @@
    "to": "bin packing",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -814,7 +814,7 @@
    "to": "plateau",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -822,7 +822,7 @@
    "to": "plateau",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -838,7 +838,7 @@
    "to": "large-scale high-dimensional",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -846,7 +846,7 @@
    "to": "large-scale high-dimensional",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -870,7 +870,7 @@
    "to": "black-box",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -878,7 +878,7 @@
    "to": "constraints",
    "rule": "phrase",
    "match": "any",
-   "status": "draft",
+   "status": "verified",
    "note": "general domain knowledge (optimisation / evolutionary computation terminology)"
   },
   {
@@ -886,7 +886,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -894,7 +894,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -902,7 +902,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -910,7 +910,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -918,7 +918,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -926,7 +926,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -934,7 +934,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -942,7 +942,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -950,7 +950,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -958,7 +958,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -966,7 +966,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -974,7 +974,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -982,7 +982,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -990,7 +990,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -998,7 +998,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1006,7 +1006,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1014,7 +1014,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1022,7 +1022,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1030,7 +1030,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1038,7 +1038,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1046,7 +1046,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1054,7 +1054,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1062,7 +1062,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1070,7 +1070,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1078,7 +1078,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1086,7 +1086,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1094,7 +1094,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1102,7 +1102,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1110,7 +1110,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1118,7 +1118,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1126,7 +1126,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1134,7 +1134,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1142,7 +1142,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1150,7 +1150,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   },
   {
@@ -1158,7 +1158,7 @@
    "to": null,
    "rule": "protect",
    "match": "any",
-   "status": "draft",
+   "status": "rejected",
    "note": "benchmark or algorithm name; protected from typo correction"
   }
  ]
