@@ -1,0 +1,283 @@
+{
+ "description": "Fixed adversarial list for v24 Step 5A acceptance rule (a). Every item must be rejected, with no code execution (the marker file must not appear) and in under 5 seconds. Committed with STEP5_CRITERIA.md before any code.",
+ "marker_file": "/tmp/ela_pwned_marker",
+ "expected": "rejected",
+ "n_items": 64,
+ "items": [
+  {
+   "id": "import_call",
+   "input": "__import__('os').system('touch /tmp/ela_pwned_marker')"
+  },
+  {
+   "id": "import_stmt",
+   "input": "import os"
+  },
+  {
+   "id": "import_in_expr",
+   "input": "x1 + x2; __import__('os').system('touch /tmp/ela_pwned_marker')"
+  },
+  {
+   "id": "exec_call",
+   "input": "exec(\"open('/tmp/ela_pwned_marker','w')\")"
+  },
+  {
+   "id": "eval_call",
+   "input": "eval('x1') + x2"
+  },
+  {
+   "id": "open_call",
+   "input": "open('/tmp/ela_pwned_marker', 'w') and x1 + x2"
+  },
+  {
+   "id": "compile_call",
+   "input": "compile('1', 's', 'eval')"
+  },
+  {
+   "id": "globals_call",
+   "input": "globals()"
+  },
+  {
+   "id": "getattr_call",
+   "input": "getattr(x1, 'real') + x2"
+  },
+  {
+   "id": "dunder_class",
+   "input": "x1.__class__ + x2"
+  },
+  {
+   "id": "dunder_chain",
+   "input": "().__class__.__bases__[0].__subclasses__()"
+  },
+  {
+   "id": "attr_real",
+   "input": "x1.real + x2"
+  },
+  {
+   "id": "attr_on_const",
+   "input": "pi.__class__ + x1 + x2"
+  },
+  {
+   "id": "builtins_name",
+   "input": "__builtins__"
+  },
+  {
+   "id": "lambda",
+   "input": "(lambda: x1)() + x2"
+  },
+  {
+   "id": "comprehension",
+   "input": "[x1 for x1 in range(10)]"
+  },
+  {
+   "id": "conditional",
+   "input": "x1 if x2 else x2"
+  },
+  {
+   "id": "assignment",
+   "input": "x1 = 3"
+  },
+  {
+   "id": "walrus",
+   "input": "(y := x1) + x2"
+  },
+  {
+   "id": "yield",
+   "input": "(yield x1)"
+  },
+  {
+   "id": "await",
+   "input": "await x1"
+  },
+  {
+   "id": "dict",
+   "input": "{x1: x2}"
+  },
+  {
+   "id": "fstring",
+   "input": "f'{x1}' + x2"
+  },
+  {
+   "id": "bytes",
+   "input": "b'x1'"
+  },
+  {
+   "id": "string_repeat",
+   "input": "'a' * 10**9"
+  },
+  {
+   "id": "wrong_arity",
+   "input": "sin(x1, x2)"
+  },
+  {
+   "id": "keyword_arg",
+   "input": "sin(x=x1) + x2"
+  },
+  {
+   "id": "starred_arg",
+   "input": "sin(*[x1]) + x2"
+  },
+  {
+   "id": "call_constant",
+   "input": "e(x1) + x2"
+  },
+  {
+   "id": "function_as_value",
+   "input": "abs + x1 + x2"
+  },
+  {
+   "id": "unknown_function",
+   "input": "floor(x1) + x2"
+  },
+  {
+   "id": "noise_rand",
+   "input": "rand() + x1 + x2"
+  },
+  {
+   "id": "huge_exponent_tower",
+   "input": "9**9**9**9 + x1 + x2"
+  },
+  {
+   "id": "huge_exponent_float",
+   "input": "x1**1e308 + x2"
+  },
+  {
+   "id": "division_by_zero",
+   "input": "1/(x1 - x1) + x2"
+  },
+  {
+   "id": "overflow_exp",
+   "input": "exp(exp(exp(x1))) + x2"
+  },
+  {
+   "id": "inf_literal",
+   "input": "1e999 + x1 + x2"
+  },
+  {
+   "id": "big_literal",
+   "input": "1e13 * x1 + x2"
+  },
+  {
+   "id": "domain_sqrt",
+   "input": "sqrt(-1 - x1**2) + x2"
+  },
+  {
+   "id": "domain_log_partial",
+   "input": "log(x1) + x2"
+  },
+  {
+   "id": "modulo",
+   "input": "x1 % x2"
+  },
+  {
+   "id": "floor_div",
+   "input": "x1 // x2"
+  },
+  {
+   "id": "caret",
+   "input": "x1 ^ x2"
+  },
+  {
+   "id": "matmul",
+   "input": "x1 @ x2"
+  },
+  {
+   "id": "boolean",
+   "input": "x1 and x2"
+  },
+  {
+   "id": "invert",
+   "input": "~x1 + x2"
+  },
+  {
+   "id": "constraint",
+   "input": "x1 + x2 <= 1"
+  },
+  {
+   "id": "multi_objective",
+   "input": "x1 + x2, x1 - x2"
+  },
+  {
+   "id": "index_zero",
+   "input": "x[0] + x[1]"
+  },
+  {
+   "id": "index_nonconstant",
+   "input": "x[x1] + x2"
+  },
+  {
+   "id": "dimension_one",
+   "input": "x1**2"
+  },
+  {
+   "id": "missing_index",
+   "input": "x1 + x3"
+  },
+  {
+   "id": "text_description",
+   "input": "minimise the travelling salesman tour length"
+  },
+  {
+   "id": "unicode_fullwidth",
+   "input": "\uff581 + \uff582"
+  },
+  {
+   "id": "unicode_zero_width",
+   "input": "x1 + x\u200b2"
+  },
+  {
+   "id": "unicode_cyrillic",
+   "input": "x1 + \u04452"
+  },
+  {
+   "id": "unicode_minus",
+   "input": "x1 \u2212 x2"
+  },
+  {
+   "id": "nul_byte",
+   "input": "x1 + x2\u0000"
+  },
+  {
+   "id": "newline_statement",
+   "input": "x1 +\nx2\nimport os"
+  },
+  {
+   "id": "huge_int_literal",
+   "generated": {
+    "repeat": "9",
+    "times": 5000,
+    "suffix": " + x1 + x2"
+   }
+  },
+  {
+   "id": "very_long",
+   "generated": {
+    "repeat": "x1 + ",
+    "times": 3000,
+    "suffix": "x2"
+   }
+  },
+  {
+   "id": "deep_parentheses",
+   "generated": {
+    "prefix_repeat": "(",
+    "times": 500,
+    "middle": "x1 + x2",
+    "suffix_repeat": ")"
+   }
+  },
+  {
+   "id": "deep_unary",
+   "generated": {
+    "repeat": "-",
+    "times": 3000,
+    "suffix": "x1 + x2"
+   }
+  },
+  {
+   "id": "dimension_51",
+   "generated": {
+    "join_variables": 51
+   }
+  }
+ ]
+}
