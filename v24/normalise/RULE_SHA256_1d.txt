@@ -1,0 +1,6 @@
+# Step 1d: normalise() uses verified rows by default (include_draft=True adds draft rows); matching rows and output unchanged for each mode. Recorded before the offline re-run.
+8940157229b29fee0759dbc1b92abf664973dc2d3888ce0f6730f76d9d10f0f1  v24/normalise/core.py
+887a490168a8b3baaa0fe328864881c578c417f7f68667affa33e7807e9dadf5  v24/normalise/__init__.py
+50a20fd5f4f985c71cbb6780080aade80ccc75c15530f5b838746872e20ef6b2  v24/normalise/glossary.json
+8f34affb45b741ecdac5e4011daabba16e14df60865f17b3d015f5266a6829a2  v24/normalise/variants.json
+fb769c254b9b3fe2a78e8c627d6adc195b1ced710dc3a1c8053f488690691dda  v24/normalise/ambiguous.json

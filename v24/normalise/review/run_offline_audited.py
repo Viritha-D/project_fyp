@@ -6,8 +6,9 @@ Run a v24 evaluation script's main() offline and audited (used for the verified-
 - Records every file opened and stops if a test-query file is opened (queries_t1..t4, scored_queries_final, ...).
 - For run_step1c_eval.py only: its rule_check() compares the rule files with RULE_SHA256_1c.txt, which holds the
   glossary hashes from BEFORE the review statuses were set. It is replaced here by a check that core.py and
-  __init__.py still match RULE_SHA256_1c.txt and that the three JSON files match the hashes pre-registered in
-  APPLY_PLAN.md. Nothing in the repository is edited.
+  __init__.py match one recorded pin file in full (RULE_SHA256_1c.txt, or RULE_SHA256_1d.txt after the
+  verified-by-default change) and that the three JSON files match the hashes pre-registered in APPLY_PLAN.md.
+  Nothing in the repository is edited.
 
 Usage (from the repository root):
   HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 python v24/normalise/review/run_offline_audited.py v24/run_step1_eval.py --verified-only
@@ -21,6 +22,8 @@ import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 BAD = re.compile(r'queries_t[1-4]|scored_queries_final|test_queries|human_quer|evolve_questions')
+CODE_PINS = ('RULE_SHA256_1c.txt', 'RULE_SHA256_1d.txt')
+CODE_FILES = ('core.py', '__init__.py')
 EXPECT = {'glossary.json': '50a20fd5f4f985c71cbb6780080aade80ccc75c15530f5b838746872e20ef6b2',   # APPLY_PLAN.md
           'variants.json': '8f34affb45b741ecdac5e4011daabba16e14df60865f17b3d015f5266a6829a2',
           'ambiguous.json': 'fb769c254b9b3fe2a78e8c627d6adc195b1ced710dc3a1c8053f488690691dda'}
@@ -51,14 +54,23 @@ def main():
     if hasattr(mod, 'rule_check'):
         def rule_check():
             from normalise import rule_sha256
-            now, pinned = rule_sha256(), {}
-            for line in open(os.path.join(ROOT, 'v24/normalise/RULE_SHA256_1c.txt')).read().splitlines():
-                if line and not line.startswith('#'):
-                    h, p = line.split(None, 1)
-                    pinned[os.path.basename(p)] = h
-            want = {k: EXPECT.get(k, pinned[k]) for k in now}
-            assert now == want, f'rule files differ from plan: {[k for k in now if now[k] != want[k]]}'
-            print('rule check: core.py/__init__.py match RULE_SHA256_1c.txt; JSON files match APPLY_PLAN.md')
+            now, matched = rule_sha256(), None
+            for pin in CODE_PINS:
+                path = os.path.join(ROOT, 'v24/normalise', pin)
+                if not os.path.exists(path):
+                    continue
+                pinned = {}
+                for line in open(path).read().splitlines():
+                    if line and not line.startswith('#'):
+                        h, p = line.split(None, 1)
+                        pinned[os.path.basename(p)] = h
+                if all(now[k] == pinned[k] for k in CODE_FILES):
+                    matched = pin
+                    break
+            assert matched, f'core.py/__init__.py match none of {CODE_PINS}'
+            bad = [k for k in EXPECT if now[k] != EXPECT[k]]
+            assert not bad, f'JSON files differ from APPLY_PLAN.md: {bad}'
+            print(f'rule check: core.py/__init__.py match {matched}; JSON files match APPLY_PLAN.md')
             return now
         mod.rule_check = rule_check
     try:
