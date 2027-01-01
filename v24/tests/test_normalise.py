@@ -2,6 +2,7 @@
 Test sentences are written for the tests; none is a development or test query."""
 import json
 import time
+from pathlib import Path
 
 import pytest
 
@@ -78,7 +79,31 @@ def test_protected_tokens_untouched():
     assert r.augmented.startswith(q)
 
 
-def test_verified_only_uses_no_draft_entries():
+def _row(n):
+    return json.loads((Path(__file__).resolve().parents[1] / 'normalise/glossary.json').read_text(encoding='utf-8'))['entries'][n - 1]
+
+
+def test_verified_only_draft_row_does_not_fire():
+    assert (_row(107)['from'], _row(107)['status']) == ('no gradient', 'draft')
+    r = normalise('a problem with no gradient', verified_only=True)
+    assert r.changes == [] and r.augmented == r.original
+
+
+def test_verified_only_verified_row_fires():
+    assert (_row(1)['from'], _row(1)['status']) == ('TSP', 'verified')
+    r = normalise('benchmarks for TSP', verified_only=True)
+    assert [c['token'] for c in r.changes] == ['TSP']
+    assert r.augmented == 'benchmarks for TSP ' + _row(1)['to']
+
+
+def test_rejected_row_never_fires():
+    assert (_row(40)['from'], _row(40)['status'], _row(40)['match']) == ('BBO', 'rejected', 'exact')
+    for verified_only in (True, False):
+        r = normalise('benchmarks for BBO', verified_only=verified_only)
+        assert r.changes == [] and r.augmented == r.original
+
+
+def test_verified_only_uses_only_verified_rows():
     # Statuses come from the glossary files (set by the reviews), so this holds whatever the current statuses are.
     rows = lambda res: res['abbrev'] + res['phrases']                # ambiguous rows are suggestions only, never here
     full, verified = rows(_resources(False)), rows(_resources(True))
