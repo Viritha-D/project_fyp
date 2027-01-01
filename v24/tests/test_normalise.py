@@ -79,8 +79,18 @@ def test_protected_tokens_untouched():
 
 
 def test_verified_only_uses_no_draft_entries():
-    r = normalise('benchmarks for TSP with a GA, minimise cost, bumpy', verified_only=True)
-    assert r.changes == [] and r.augmented == r.original           # every entry is still draft
+    # Statuses come from the glossary files (set by the reviews), so this holds whatever the current statuses are.
+    rows = lambda res: res['abbrev'] + res['phrases']                # ambiguous rows are suggestions only, never here
+    full, verified = rows(_resources(False)), rows(_resources(True))
+    assert verified and all(e['status'] == 'verified' for e in verified)
+    assert not any(e['status'] == 'rejected' for e in full)        # rejected rows are never used in either mode
+    unverified = [e for e in full if e['status'] != 'verified']
+    for e in unverified:                                            # a draft row's own text triggers nothing from it
+        r = normalise(f"benchmarks for {e['from']}", verified_only=True)
+        assert all(c['token'] != e['from'] for c in r.changes), e['from']
+    for e in verified[:10]:                                         # and a verified row's text is still expanded
+        r = normalise(f"benchmarks for {e['from']}", verified_only=True)
+        assert any(c['token'] == e['from'] for c in r.changes), e['from']
 
 
 def test_deterministic_and_json():
