@@ -65,6 +65,31 @@ used by the app:** `app.py` and the Streamlit app import none of `v24/normalise/
 | **Limits** | Authorship and AI assistance were not verified (the form did not ask about AI), nor was the contributors' non-team status. |
 | **Main commits** | `38f693a` collection note; `0794185` preparation script; `527e0bb` questions; `1f597c3` lock |
 
+## Step 5A: formula input with ELA (`v24/ela/`)
+
+| | |
+|---|---|
+| **What it does** | The user types one continuous, single-objective formula in `x1..xd` or `x[1]..x[d]` (2 ≤ d ≤ 50) and a box. An AST-whitelist parser with its own float interpreter (no eval or exec) reads it. The module measures 9 landscape features from at most 1,201 evaluations with a fixed seed, and lists the 3 reference families with the nearest features. The reference set is 17 textbook families × d ∈ {2, 5, 10, 20}, 68 entries. Anything unsupported gets a fixed message and a reason (`v24/ela/STEP5_CRITERIA.md`, `v24/ela/README.md`, `v24/ela/reference_features.json`). |
+| **Default state** | OFF. Not imported by `app.py`. |
+| **Acceptance rule (a) to (c)** (`STEP5_CRITERIA.md` section 7) | (a) safety: 64 of 64 items in `v24/ela/adversarial_inputs.json` rejected, with no code execution (the marker file never appeared) and each in under 5 seconds. (b) determinism: identical output within one process and in fresh processes with different hash seeds, and `build_reference.py --check` rebuilds `reference_features.json` byte for byte. (c) the module tests pass (94 test cases in `v24/tests/test_ela.py`), and so does the existing suite. |
+| **(d) Held-out set, run once** (`v24/ela/results_step5.json`; set in `v24/ela/heldout_v1.json`, committed before the feature code) | 34 items, 0 excluded, 0 rejected by the parser. **Top-3: 33 of 34 = 97.1%, 95% Wilson interval 85.1% to 99.5%. Top-1: 29 of 34 = 85.3%, 69.9% to 93.6%.** Reported as information, not pass or fail. The one top-3 miss is the shifted and scaled Alpine at d=30 (top 3: rastrigin, Styblinski-Tang, Levy). The true family came second in four cases: sphere d=3 (behind griewank), rastrigin d=15 (behind Alpine), griewank d=7 (behind sphere), Alpine d=7 (behind rastrigin). |
+| **Verdict** | Meets acceptance rules (a) to (c); (d) is reported as information only. App integration was out of scope, and the module is not in the app. |
+| **Limits** | The held-out formulas use the same textbook definitions as the reference set, changed only by dimension, shift and output scaling. So the result shows consistency under those changes, not recognition of new families or of formulas users write. Coverage is limited to the 17 reference families. Cigar and ellipsoid are the same function at d=2, and Griewank on [−600, 600] has features close to sphere's (`README.md`). The ELA plan PDF in the repository (`ELA Integration Plan Inputs, Reference Library and Mapping.pdf`) is a Git LFS pointer whose object is not available locally, so it was not used (`STEP5_CRITERIA.md` section 2). If every random-walk value is equal while the design sample is not, `walk_acf1` and `walk_turns` are set to 0. This rule is documented in `README.md` and is outside the pre-registration. |
+| **Main commits** | `d3f7fb1` criteria and adversarial list; `172e90e` held-out set; `95e5a6e` parser; `80b368a` features and reference set; `cfce468` runner and tests; `354054a` held-out result |
+
+## Step 5B: algorithm view, family to algorithms (`v24/hints/`)
+
+| | |
+|---|---|
+| **What it does** | For a benchmark family with rows from at least 5 papers, lists at most 5 algorithms, each "reported in N papers" with N ≥ 5. The builder (`build_family_algorithms.py`) writes a new file, `algorithms_by_family.json`, and leaves `hints.json` byte-identical (`v24/hints/STEP5B_CRITERIA.md`). |
+| **Default state** | OFF. `family_algorithms.py` is not imported by `app.py`. |
+| **Coverage** (`v24/hints/algorithms_by_family_manifest.json`) | 33 families have rows from at least 5 papers, but only 3 show any algorithm. 5 entries are displayed: DTLZ (F00033) with NSGA-II (8 papers), NSGA-III (8) and MOEA/D (6); CEC 2017 suite (F00090) with DE (8); OneMax (F00445) with (1+1) EA (6). The smallest displayed N is 6. |
+| **Cause of low coverage** (`algorithms_by_family.json`) | Algorithm names are fragmented. Across the 33 families, the median number of algorithms each reported in fewer than 5 papers is 25 per family. The 5-paper rule was not lowered. |
+| **Winners** (`STEP5B_CRITERIA.md` section 2) | **Not extractable.** `Winning_Strategy` equals `Algorithm_Name` in all 11,342 rows. `Is_Optimal_Found` says only whether a row reached the optimum, not which algorithm won. No "reported as best" count is built, and the file records `winners_extractable: false`. |
+| **Acceptance** | `build_family_algorithms.py --check`: every displayed count recomputed from its listed rows, 0 problems; a rebuild is byte-identical and `hints.json` is unchanged. The module tests pass (9 test cases in `v24/tests/test_family_algorithms.py`). |
+| **Human spot-check** (`v24/hints/spot_check_pack_algorithms.md`) | 5 items, every displayed entry, because only 5 exist; the criteria asked for 30. **Pending human check.** |
+| **Main commits** | `90d07c5` builder and built file; `13f45a2` lookup and tests; `4dfc8cd` spot-check pack; `10c343a` README section |
+
 ## Not verified
 
 - Whether the extracted experiment settings in the dataset match the original papers' text.
@@ -73,3 +98,6 @@ used by the app:** `app.py` and the Streamlit app import none of `v24/normalise/
 - A third reviewer's decisions on the 16 draft glossary rows.
 - Who wrote the 100 human questions, whether AI helped, and whether the contributors are outside the team.
 - Any effect of the normaliser, the understanding module or the hints on real users' questions. No such evaluation has been run.
+- Step 5A on formulas users actually write, or on families outside its 17-family reference set. The held-out set used the reference definitions.
+- The content of the ELA plan PDF, because its LFS object is not available locally.
+- The Step 5B spot-check pack (5 items), which no human has checked yet.
