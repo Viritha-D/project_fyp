@@ -2,7 +2,10 @@
 v2.4 query normalisation, Step 1c (glossary-driven only). Deterministic, standard library only. Experimental and
 default OFF: nothing in app.py or v2.3 imports it.
 
-normalise(query, verified_only=False) -> Normalised(original, augmented, changes, suggestions, version)
+normalise(query, include_draft=False) -> Normalised(original, augmented, changes, suggestions, version)
+  rows used     by default only rows with status 'verified'. include_draft=True also uses 'draft' rows. Rows with
+                status 'rejected' are never used. The older keyword verified_only keeps its meaning
+                (verified_only=False is include_draft=True); include_draft=True with verified_only=True is an error.
   changes      applied, all APPEND-ONLY (the user's text is never rewritten):
                - abbreviation expansions (glossary.json, rule 'abbreviation')
                - everyday-to-technical phrases (glossary.json, rule 'phrase')
@@ -62,8 +65,12 @@ def _present(term, low):
     return re.search(r'(?<![a-z0-9])' + re.escape(term.lower()) + r'(?![a-z0-9])', low) is not None
 
 
-def normalise(query, verified_only=False):
-    res = _resources(bool(verified_only))
+def normalise(query, include_draft=False, *, verified_only=None):
+    if verified_only is not None:
+        if include_draft and verified_only:
+            raise ValueError('include_draft=True conflicts with verified_only=True')
+        include_draft = not verified_only
+    res = _resources(not include_draft)
     original = str(query)
     changes, suggestions, appended = [], [], []
     for tok in TOKEN.findall(original):

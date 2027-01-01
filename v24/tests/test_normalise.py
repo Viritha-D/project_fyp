@@ -103,6 +103,31 @@ def test_rejected_row_never_fires():
         assert r.changes == [] and r.augmented == r.original
 
 
+def test_default_skips_draft_and_rejected_rows():
+    assert (_row(60)['from'], _row(60)['status']) == ('two goals', 'rejected')
+    for q in ('a problem with no gradient', 'benchmarks for BBO', 'a problem with two goals'):
+        r = normalise(q)                                            # default: verified rows only
+        assert r.changes == [] and r.augmented == r.original, q
+    assert [c['token'] for c in normalise('benchmarks for TSP').changes] == ['TSP']
+
+
+def test_include_draft_uses_draft_rows_never_rejected():
+    r = normalise('a problem with no gradient', include_draft=True)
+    assert [c['token'] for c in r.changes] == ['no gradient']
+    assert r.augmented == 'a problem with no gradient ' + _row(107)['to']
+    for q in ('benchmarks for BBO', 'a problem with two goals'):
+        r = normalise(q, include_draft=True)
+        assert r.changes == [] and r.augmented == r.original, q
+
+
+def test_legacy_verified_only_keyword_keeps_its_meaning():
+    for q in ('a problem with no gradient and TSP', 'benchmarks for BBO'):
+        assert normalise(q, verified_only=False).to_dict() == normalise(q, include_draft=True).to_dict()
+        assert normalise(q, verified_only=True).to_dict() == normalise(q).to_dict()
+    with pytest.raises(ValueError):
+        normalise('benchmarks for TSP', include_draft=True, verified_only=True)
+
+
 def test_verified_only_uses_only_verified_rows():
     # Statuses come from the glossary files (set by the reviews), so this holds whatever the current statuses are.
     rows = lambda res: res['abbrev'] + res['phrases']                # ambiguous rows are suggestions only, never here
