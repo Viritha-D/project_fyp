@@ -1,0 +1,1431 @@
+{
+ "excluded_not_in_knowledge_base": 0,
+ "inputs_sha256": {
+  "ela.py": "435d91413b6405329b0d699c4ccb9a9e1b70c0759a948928db0bf2f13ef1449e",
+  "formula.py": "32c68c5a2780479d780dc418ca45a8ce4431e20e347ba01b964bdda1af7692ce",
+  "functions.py": "ebec409120edcfe0d65dcc9592e571ae462b51f778a5ff6044334f304354c4c4",
+  "heldout_v1.json": "bd211b75be52532b9df67a4e4ca2db51a7e697a18f10b6b7aeb1c68bd7d6e362",
+  "reference_features.json": "1ad3796e9b71dae4cfc101aa48ea63f35a4409dfd3a71332bc1e3926aeb60268"
+ },
+ "items": [
+  {
+   "closest": [
+    {
+     "distance": 1.003516,
+     "family_id": "F00294",
+     "family_name": "griewank",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.003566,
+     "family_id": "F00266",
+     "family_name": "sphere",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.831466,
+     "family_id": "F00659",
+     "family_name": "Salomon",
+     "nearest_reference_dimension": 5
+    }
+   ],
+   "dimension": 3,
+   "family_id": "F00266",
+   "family_name": "sphere",
+   "features": {
+    "disp10": 0.396264,
+    "fdc": 0.935869,
+    "lin_r2": 0.017604,
+    "quad_cond": 0.0,
+    "quad_r2": 1.0,
+    "walk_acf1": 0.937218,
+    "walk_turns": 0.477387,
+    "y_kurt": -0.42693,
+    "y_skew": 0.212467
+   },
+   "id": "F00266_A_plain_d3",
+   "ok": true,
+   "rank_of_true_family": 2,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.054714,
+     "family_id": "F00266",
+     "family_name": "sphere",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.054715,
+     "family_id": "F00294",
+     "family_name": "griewank",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.387518,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 15,
+   "family_id": "F00266",
+   "family_name": "sphere",
+   "features": {
+    "disp10": 0.787351,
+    "fdc": 0.633432,
+    "lin_r2": 0.193391,
+    "quad_cond": 0.0,
+    "quad_r2": 1.0,
+    "walk_acf1": 0.981209,
+    "walk_turns": 0.482412,
+    "y_kurt": -0.082222,
+    "y_skew": 0.220435
+   },
+   "id": "F00266_B_shifted_scaled_d15",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.528533,
+     "family_id": "F00319",
+     "family_name": "ellipsoid",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 0.553452,
+     "family_id": "F00447",
+     "family_name": "discus",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.667439,
+     "family_id": "F00048",
+     "family_name": "different powers",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 7,
+   "family_id": "F00319",
+   "family_name": "ellipsoid",
+   "features": {
+    "disp10": 0.842918,
+    "fdc": 0.166808,
+    "lin_r2": 0.009806,
+    "quad_cond": 5.999997,
+    "quad_r2": 1.0,
+    "walk_acf1": 0.964593,
+    "walk_turns": 0.502513,
+    "y_kurt": -0.66398,
+    "y_skew": 0.734017
+   },
+   "id": "F00319_A_plain_d7",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.577419,
+     "family_id": "F00319",
+     "family_name": "ellipsoid",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 0.772276,
+     "family_id": "F00447",
+     "family_name": "discus",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.766099,
+     "family_id": "F00446",
+     "family_name": "cigar",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 30,
+   "family_id": "F00319",
+   "family_name": "ellipsoid",
+   "features": {
+    "disp10": 0.94767,
+    "fdc": 0.191414,
+    "lin_r2": 0.10312,
+    "quad_cond": 6.000003,
+    "quad_r2": 1.0,
+    "walk_acf1": 0.984551,
+    "walk_turns": 0.472362,
+    "y_kurt": -0.581579,
+    "y_skew": 0.304894
+   },
+   "id": "F00319_B_shifted_scaled_d30",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.709562,
+     "family_id": "F01495",
+     "family_name": "Alpine",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 0.922014,
+     "family_id": "F00054",
+     "family_name": "rastrigin",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.42516,
+     "family_id": "F01737",
+     "family_name": "F4 (Styblinski-Tang)",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 15,
+   "family_id": "F00054",
+   "family_name": "rastrigin",
+   "features": {
+    "disp10": 0.86355,
+    "fdc": 0.336625,
+    "lin_r2": 0.028638,
+    "quad_cond": 0.275423,
+    "quad_r2": 0.477262,
+    "walk_acf1": 0.713711,
+    "walk_turns": 0.577889,
+    "y_kurt": 0.084835,
+    "y_skew": 0.153835
+   },
+   "id": "F00054_A_plain_d15",
+   "ok": true,
+   "rank_of_true_family": 2,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.437845,
+     "family_id": "F00054",
+     "family_name": "rastrigin",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.726295,
+     "family_id": "F01495",
+     "family_name": "Alpine",
+     "nearest_reference_dimension": 2
+    },
+    {
+     "distance": 1.797503,
+     "family_id": "F00659",
+     "family_name": "Salomon",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 3,
+   "family_id": "F00054",
+   "family_name": "rastrigin",
+   "features": {
+    "disp10": 0.597464,
+    "fdc": 0.670094,
+    "lin_r2": 0.128149,
+    "quad_cond": 0.156014,
+    "quad_r2": 0.592006,
+    "walk_acf1": 0.372603,
+    "walk_turns": 0.628141,
+    "y_kurt": -0.654562,
+    "y_skew": 0.09276
+   },
+   "id": "F00054_B_shifted_scaled_d3",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.995871,
+     "family_id": "F00053",
+     "family_name": "rosenbrock",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 2.61115,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 2.629441,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 30,
+   "family_id": "F00053",
+   "family_name": "rosenbrock",
+   "features": {
+    "disp10": 0.890311,
+    "fdc": 0.606215,
+    "lin_r2": 0.457446,
+    "quad_cond": 1.669735,
+    "quad_r2": 0.892839,
+    "walk_acf1": 0.961179,
+    "walk_turns": 0.522613,
+    "y_kurt": -0.222805,
+    "y_skew": 0.343914
+   },
+   "id": "F00053_A_plain_d30",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.028695,
+     "family_id": "F00053",
+     "family_name": "rosenbrock",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 3.014497,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 3.107314,
+     "family_id": "F00266",
+     "family_name": "sphere",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 7,
+   "family_id": "F00053",
+   "family_name": "rosenbrock",
+   "features": {
+    "disp10": 0.721125,
+    "fdc": 0.730202,
+    "lin_r2": 0.495827,
+    "quad_cond": 1.527729,
+    "quad_r2": 0.91618,
+    "walk_acf1": 0.954518,
+    "walk_turns": 0.462312,
+    "y_kurt": 0.756442,
+    "y_skew": 1.007882
+   },
+   "id": "F00053_B_shifted_scaled_d7",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 3.098019,
+     "family_id": "F00320",
+     "family_name": "ackley",
+     "nearest_reference_dimension": 2
+    },
+    {
+     "distance": 3.778243,
+     "family_id": "F00872",
+     "family_name": "Michalewicz",
+     "nearest_reference_dimension": 2
+    },
+    {
+     "distance": 5.015773,
+     "family_id": "F00659",
+     "family_name": "Salomon",
+     "nearest_reference_dimension": 5
+    }
+   ],
+   "dimension": 3,
+   "family_id": "F00320",
+   "family_name": "ackley",
+   "features": {
+    "disp10": 0.394363,
+    "fdc": 0.772825,
+    "lin_r2": 0.003976,
+    "quad_cond": 0.126,
+    "quad_r2": 0.444887,
+    "walk_acf1": 0.8516,
+    "walk_turns": 0.613065,
+    "y_kurt": 10.555701,
+    "y_skew": -3.056008
+   },
+   "id": "F00320_A_plain_d3",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.578802,
+     "family_id": "F00320",
+     "family_name": "ackley",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 2.264972,
+     "family_id": "F00054",
+     "family_name": "rastrigin",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 2.400804,
+     "family_id": "F00659",
+     "family_name": "Salomon",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 15,
+   "family_id": "F00320",
+   "family_name": "ackley",
+   "features": {
+    "disp10": 0.807744,
+    "fdc": 0.520704,
+    "lin_r2": 0.103258,
+    "quad_cond": 0.121022,
+    "quad_r2": 0.609734,
+    "walk_acf1": 0.151365,
+    "walk_turns": 0.61809,
+    "y_kurt": 1.35235,
+    "y_skew": -0.927857
+   },
+   "id": "F00320_B_shifted_scaled_d15",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.599979,
+     "family_id": "F00266",
+     "family_name": "sphere",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 0.600192,
+     "family_id": "F00294",
+     "family_name": "griewank",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.244076,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 7,
+   "family_id": "F00294",
+   "family_name": "griewank",
+   "features": {
+    "disp10": 0.656695,
+    "fdc": 0.733204,
+    "lin_r2": 0.021198,
+    "quad_cond": 0.000251,
+    "quad_r2": 0.999999,
+    "walk_acf1": 0.958119,
+    "walk_turns": 0.502513,
+    "y_kurt": -0.316601,
+    "y_skew": 0.328318
+   },
+   "id": "F00294_A_plain_d7",
+   "ok": true,
+   "rank_of_true_family": 2,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.948018,
+     "family_id": "F00294",
+     "family_name": "griewank",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 0.948018,
+     "family_id": "F00266",
+     "family_name": "sphere",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.238416,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 30,
+   "family_id": "F00294",
+   "family_name": "griewank",
+   "features": {
+    "disp10": 0.85896,
+    "fdc": 0.502498,
+    "lin_r2": 0.144446,
+    "quad_cond": 0.0,
+    "quad_r2": 1.0,
+    "walk_acf1": 0.909478,
+    "walk_turns": 0.472362,
+    "y_kurt": 0.134328,
+    "y_skew": 0.359113
+   },
+   "id": "F00294_B_shifted_scaled_d30",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.477892,
+     "family_id": "F00660",
+     "family_name": "schwefel",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.734521,
+     "family_id": "F00872",
+     "family_name": "Michalewicz",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.933717,
+     "family_id": "F01495",
+     "family_name": "Alpine",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 15,
+   "family_id": "F00660",
+   "family_name": "schwefel",
+   "features": {
+    "disp10": 1.011949,
+    "fdc": 0.100216,
+    "lin_r2": 0.080051,
+    "quad_cond": 1.977863,
+    "quad_r2": 0.098443,
+    "walk_acf1": 0.810574,
+    "walk_turns": 0.517588,
+    "y_kurt": -0.146914,
+    "y_skew": -0.01113
+   },
+   "id": "F00660_A_plain_d15",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.662918,
+     "family_id": "F00660",
+     "family_name": "schwefel",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.583561,
+     "family_id": "F00872",
+     "family_name": "Michalewicz",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.942872,
+     "family_id": "F01495",
+     "family_name": "Alpine",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 3,
+   "family_id": "F00660",
+   "family_name": "schwefel",
+   "features": {
+    "disp10": 1.170155,
+    "fdc": 0.116126,
+    "lin_r2": 0.061698,
+    "quad_cond": 1.49871,
+    "quad_r2": 0.113454,
+    "walk_acf1": 0.697008,
+    "walk_turns": 0.557789,
+    "y_kurt": -0.353013,
+    "y_skew": 0.008035
+   },
+   "id": "F00660_B_shifted_scaled_d3",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.474702,
+     "family_id": "F00446",
+     "family_name": "cigar",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 0.971049,
+     "family_id": "F00447",
+     "family_name": "discus",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.63969,
+     "family_id": "F00319",
+     "family_name": "ellipsoid",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 30,
+   "family_id": "F00446",
+   "family_name": "cigar",
+   "features": {
+    "disp10": 0.852452,
+    "fdc": 0.495188,
+    "lin_r2": 0.02009,
+    "quad_cond": 5.999977,
+    "quad_r2": 1.0,
+    "walk_acf1": 0.953603,
+    "walk_turns": 0.497487,
+    "y_kurt": 0.136992,
+    "y_skew": 0.31338
+   },
+   "id": "F00446_A_plain_d30",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.170883,
+     "family_id": "F00446",
+     "family_name": "cigar",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.315363,
+     "family_id": "F00447",
+     "family_name": "discus",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.904997,
+     "family_id": "F00319",
+     "family_name": "ellipsoid",
+     "nearest_reference_dimension": 2
+    }
+   ],
+   "dimension": 7,
+   "family_id": "F00446",
+   "family_name": "cigar",
+   "features": {
+    "disp10": 0.687862,
+    "fdc": 0.486686,
+    "lin_r2": 0.176449,
+    "quad_cond": 5.999963,
+    "quad_r2": 1.0,
+    "walk_acf1": 0.969784,
+    "walk_turns": 0.492462,
+    "y_kurt": 0.173011,
+    "y_skew": 0.601626
+   },
+   "id": "F00446_B_shifted_scaled_d7",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.952846,
+     "family_id": "F00447",
+     "family_name": "discus",
+     "nearest_reference_dimension": 2
+    },
+    {
+     "distance": 1.131188,
+     "family_id": "F00319",
+     "family_name": "ellipsoid",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.718384,
+     "family_id": "F00446",
+     "family_name": "cigar",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 3,
+   "family_id": "F00447",
+   "family_name": "discus",
+   "features": {
+    "disp10": 0.633027,
+    "fdc": 0.263613,
+    "lin_r2": 0.050019,
+    "quad_cond": 6.00002,
+    "quad_r2": 1.0,
+    "walk_acf1": 0.951086,
+    "walk_turns": 0.532663,
+    "y_kurt": -0.622406,
+    "y_skew": 0.721379
+   },
+   "id": "F00447_A_plain_d3",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.542443,
+     "family_id": "F00447",
+     "family_name": "discus",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 0.664916,
+     "family_id": "F00319",
+     "family_name": "ellipsoid",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.705162,
+     "family_id": "F00048",
+     "family_name": "different powers",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 15,
+   "family_id": "F00447",
+   "family_name": "discus",
+   "features": {
+    "disp10": 0.979302,
+    "fdc": 0.152729,
+    "lin_r2": 0.035908,
+    "quad_cond": 6.00001,
+    "quad_r2": 1.0,
+    "walk_acf1": 0.933757,
+    "walk_turns": 0.532663,
+    "y_kurt": -0.579214,
+    "y_skew": 0.793869
+   },
+   "id": "F00447_B_shifted_scaled_d15",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.119079,
+     "family_id": "F00048",
+     "family_name": "different powers",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.689735,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.839419,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 7,
+   "family_id": "F00048",
+   "family_name": "different powers",
+   "features": {
+    "disp10": 0.726519,
+    "fdc": 0.334951,
+    "lin_r2": 0.015859,
+    "quad_cond": 2.056037,
+    "quad_r2": 0.820312,
+    "walk_acf1": 0.936538,
+    "walk_turns": 0.537688,
+    "y_kurt": 2.139376,
+    "y_skew": 1.669305
+   },
+   "id": "F00048_A_plain_d7",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.358014,
+     "family_id": "F00048",
+     "family_name": "different powers",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.690617,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.84889,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 30,
+   "family_id": "F00048",
+   "family_name": "different powers",
+   "features": {
+    "disp10": 0.92681,
+    "fdc": 0.300159,
+    "lin_r2": 0.227349,
+    "quad_cond": 2.645726,
+    "quad_r2": 0.799691,
+    "walk_acf1": 0.970778,
+    "walk_turns": 0.492462,
+    "y_kurt": 0.968067,
+    "y_skew": 1.074923
+   },
+   "id": "F00048_B_shifted_scaled_d30",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.51026,
+     "family_id": "F00874",
+     "family_name": "Zakharov",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 4.725389,
+     "family_id": "F00053",
+     "family_name": "rosenbrock",
+     "nearest_reference_dimension": 2
+    },
+    {
+     "distance": 5.190616,
+     "family_id": "F00048",
+     "family_name": "different powers",
+     "nearest_reference_dimension": 5
+    }
+   ],
+   "dimension": 15,
+   "family_id": "F00874",
+   "family_name": "Zakharov",
+   "features": {
+    "disp10": 0.910808,
+    "fdc": 0.392332,
+    "lin_r2": 0.644921,
+    "quad_cond": 1.392521,
+    "quad_r2": 0.665209,
+    "walk_acf1": 0.954825,
+    "walk_turns": 0.507538,
+    "y_kurt": 12.947106,
+    "y_skew": 3.039622
+   },
+   "id": "F00874_A_plain_d15",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.403275,
+     "family_id": "F00874",
+     "family_name": "Zakharov",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 4.78509,
+     "family_id": "F00048",
+     "family_name": "different powers",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 5.028837,
+     "family_id": "F00053",
+     "family_name": "rosenbrock",
+     "nearest_reference_dimension": 2
+    }
+   ],
+   "dimension": 3,
+   "family_id": "F00874",
+   "family_name": "Zakharov",
+   "features": {
+    "disp10": 0.606107,
+    "fdc": 0.559682,
+    "lin_r2": 0.458184,
+    "quad_cond": 1.472665,
+    "quad_r2": 0.601007,
+    "walk_acf1": 0.931187,
+    "walk_turns": 0.502513,
+    "y_kurt": 14.007816,
+    "y_skew": 3.583491
+   },
+   "id": "F00874_B_shifted_scaled_d3",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.899502,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.008607,
+     "family_id": "F00048",
+     "family_name": "different powers",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.213466,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 30,
+   "family_id": "F01912",
+   "family_name": "Levy",
+   "features": {
+    "disp10": 0.887367,
+    "fdc": 0.373694,
+    "lin_r2": 0.047369,
+    "quad_cond": 2.644475,
+    "quad_r2": 0.6451,
+    "walk_acf1": 0.902326,
+    "walk_turns": 0.537688,
+    "y_kurt": 0.277344,
+    "y_skew": 0.46633
+   },
+   "id": "F01912_A_plain_d30",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.196258,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.618675,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.704423,
+     "family_id": "F01737",
+     "family_name": "F4 (Styblinski-Tang)",
+     "nearest_reference_dimension": 2
+    }
+   ],
+   "dimension": 7,
+   "family_id": "F01912",
+   "family_name": "Levy",
+   "features": {
+    "disp10": 0.759501,
+    "fdc": 0.601854,
+    "lin_r2": 0.221016,
+    "quad_cond": 1.272109,
+    "quad_r2": 0.73328,
+    "walk_acf1": 0.849007,
+    "walk_turns": 0.532663,
+    "y_kurt": 1.199214,
+    "y_skew": 1.122478
+   },
+   "id": "F01912_B_shifted_scaled_d7",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.732352,
+     "family_id": "F01737",
+     "family_name": "F4 (Styblinski-Tang)",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.117841,
+     "family_id": "F01495",
+     "family_name": "Alpine",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.262304,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 3,
+   "family_id": "F01737",
+   "family_name": "F4 (Styblinski-Tang)",
+   "features": {
+    "disp10": 0.908969,
+    "fdc": 0.402438,
+    "lin_r2": 0.06756,
+    "quad_cond": 0.250073,
+    "quad_r2": 0.378496,
+    "walk_acf1": 0.952661,
+    "walk_turns": 0.492462,
+    "y_kurt": 0.749675,
+    "y_skew": 0.915682
+   },
+   "id": "F01737_A_plain_d3",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.622652,
+     "family_id": "F01737",
+     "family_name": "F4 (Styblinski-Tang)",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.662703,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.893282,
+     "family_id": "F01495",
+     "family_name": "Alpine",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 15,
+   "family_id": "F01737",
+   "family_name": "F4 (Styblinski-Tang)",
+   "features": {
+    "disp10": 0.877258,
+    "fdc": 0.379329,
+    "lin_r2": 0.292258,
+    "quad_cond": 0.419092,
+    "quad_r2": 0.590441,
+    "walk_acf1": 0.948115,
+    "walk_turns": 0.472362,
+    "y_kurt": 0.356162,
+    "y_skew": 0.683946
+   },
+   "id": "F01737_B_shifted_scaled_d15",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.052226,
+     "family_id": "F00054",
+     "family_name": "rastrigin",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.063427,
+     "family_id": "F01495",
+     "family_name": "Alpine",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.126679,
+     "family_id": "F01737",
+     "family_name": "F4 (Styblinski-Tang)",
+     "nearest_reference_dimension": 5
+    }
+   ],
+   "dimension": 7,
+   "family_id": "F01495",
+   "family_name": "Alpine",
+   "features": {
+    "disp10": 0.8299,
+    "fdc": 0.315926,
+    "lin_r2": 0.023758,
+    "quad_cond": 0.164217,
+    "quad_r2": 0.286295,
+    "walk_acf1": 0.829224,
+    "walk_turns": 0.537688,
+    "y_kurt": -0.408511,
+    "y_skew": 0.243156
+   },
+   "id": "F01495_A_plain_d7",
+   "ok": true,
+   "rank_of_true_family": 2,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.577016,
+     "family_id": "F00054",
+     "family_name": "rastrigin",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 0.82597,
+     "family_id": "F01737",
+     "family_name": "F4 (Styblinski-Tang)",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 0.942772,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 30,
+   "family_id": "F01495",
+   "family_name": "Alpine",
+   "features": {
+    "disp10": 0.914235,
+    "fdc": 0.342722,
+    "lin_r2": 0.080661,
+    "quad_cond": 0.515956,
+    "quad_r2": 0.537733,
+    "walk_acf1": 0.842444,
+    "walk_turns": 0.527638,
+    "y_kurt": 0.039491,
+    "y_skew": 0.328797
+   },
+   "id": "F01495_B_shifted_scaled_d30",
+   "ok": true,
+   "rank_of_true_family": null,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.95742,
+     "family_id": "F00659",
+     "family_name": "Salomon",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 2.275231,
+     "family_id": "F00054",
+     "family_name": "rastrigin",
+     "nearest_reference_dimension": 2
+    },
+    {
+     "distance": 2.568651,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 15,
+   "family_id": "F00659",
+   "family_name": "Salomon",
+   "features": {
+    "disp10": 0.786202,
+    "fdc": 0.597007,
+    "lin_r2": 0.031608,
+    "quad_cond": 0.051601,
+    "quad_r2": 0.925907,
+    "walk_acf1": 0.798885,
+    "walk_turns": 0.688442,
+    "y_kurt": 0.042302,
+    "y_skew": -0.207715
+   },
+   "id": "F00659_A_plain_d15",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.973123,
+     "family_id": "F00659",
+     "family_name": "Salomon",
+     "nearest_reference_dimension": 2
+    },
+    {
+     "distance": 1.725287,
+     "family_id": "F00294",
+     "family_name": "griewank",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.725465,
+     "family_id": "F00266",
+     "family_name": "sphere",
+     "nearest_reference_dimension": 5
+    }
+   ],
+   "dimension": 3,
+   "family_id": "F00659",
+   "family_name": "Salomon",
+   "features": {
+    "disp10": 0.40282,
+    "fdc": 0.906001,
+    "lin_r2": 0.11852,
+    "quad_cond": 0.022193,
+    "quad_r2": 0.897071,
+    "walk_acf1": 0.881457,
+    "walk_turns": 0.59799,
+    "y_kurt": -0.408286,
+    "y_skew": -0.498254
+   },
+   "id": "F00659_B_shifted_scaled_d3",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.396333,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.063003,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 20
+    },
+    {
+     "distance": 1.160693,
+     "family_id": "F00048",
+     "family_name": "different powers",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 30,
+   "family_id": "F01494",
+   "family_name": "Dixon-Price",
+   "features": {
+    "disp10": 0.875509,
+    "fdc": 0.410936,
+    "lin_r2": 0.021812,
+    "quad_cond": 1.394116,
+    "quad_r2": 0.926745,
+    "walk_acf1": 0.954238,
+    "walk_turns": 0.532663,
+    "y_kurt": -0.102872,
+    "y_skew": 0.394462
+   },
+   "id": "F01494_A_plain_d30",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.377998,
+     "family_id": "F01494",
+     "family_name": "Dixon-Price",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.647077,
+     "family_id": "F01912",
+     "family_name": "Levy",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.723495,
+     "family_id": "F00266",
+     "family_name": "sphere",
+     "nearest_reference_dimension": 20
+    }
+   ],
+   "dimension": 7,
+   "family_id": "F01494",
+   "family_name": "Dixon-Price",
+   "features": {
+    "disp10": 0.695942,
+    "fdc": 0.47621,
+    "lin_r2": 0.22448,
+    "quad_cond": 1.640976,
+    "quad_r2": 0.930328,
+    "walk_acf1": 0.960119,
+    "walk_turns": 0.507538,
+    "y_kurt": 0.647104,
+    "y_skew": 0.933375
+   },
+   "id": "F01494_B_shifted_scaled_d7",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  },
+  {
+   "closest": [
+    {
+     "distance": 1.234608,
+     "family_id": "F00872",
+     "family_name": "Michalewicz",
+     "nearest_reference_dimension": 2
+    },
+    {
+     "distance": 2.09539,
+     "family_id": "F01495",
+     "family_name": "Alpine",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 2.502219,
+     "family_id": "F00054",
+     "family_name": "rastrigin",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 3,
+   "family_id": "F00872",
+   "family_name": "Michalewicz",
+   "features": {
+    "disp10": 0.699034,
+    "fdc": 0.291017,
+    "lin_r2": 0.019904,
+    "quad_cond": 0.270288,
+    "quad_r2": 0.153682,
+    "walk_acf1": 0.705153,
+    "walk_turns": 0.567839,
+    "y_kurt": 2.045869,
+    "y_skew": -1.49627
+   },
+   "id": "F00872_A_plain_d3",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "A_plain"
+  },
+  {
+   "closest": [
+    {
+     "distance": 0.866897,
+     "family_id": "F00872",
+     "family_name": "Michalewicz",
+     "nearest_reference_dimension": 5
+    },
+    {
+     "distance": 1.096515,
+     "family_id": "F00660",
+     "family_name": "schwefel",
+     "nearest_reference_dimension": 10
+    },
+    {
+     "distance": 1.572281,
+     "family_id": "F01495",
+     "family_name": "Alpine",
+     "nearest_reference_dimension": 10
+    }
+   ],
+   "dimension": 15,
+   "family_id": "F00872",
+   "family_name": "Michalewicz",
+   "features": {
+    "disp10": 0.94869,
+    "fdc": 0.160036,
+    "lin_r2": 0.046766,
+    "quad_cond": 0.937896,
+    "quad_r2": 0.09823,
+    "walk_acf1": 0.747958,
+    "walk_turns": 0.552764,
+    "y_kurt": 0.555919,
+    "y_skew": -0.638265
+   },
+   "id": "F00872_B_shifted_scaled_d15",
+   "ok": true,
+   "rank_of_true_family": 1,
+   "reason": null,
+   "variant": "B_shifted_scaled"
+  }
+ ],
+ "misses_top3": [
+  "F01495_B_shifted_scaled_d30"
+ ],
+ "n_items": 34,
+ "rejected_by_parser_or_sampler": 0,
+ "rule": "STEP5_CRITERIA.md 7(d): run once; reported as information, not pass/fail",
+ "top1": {
+  "k": 29,
+  "n": 34,
+  "rate": 0.8529,
+  "wilson95": [
+   0.6987,
+   0.9355
+  ]
+ },
+ "top3": {
+  "k": 33,
+  "n": 34,
+  "rate": 0.9706,
+  "wilson95": [
+   0.8508,
+   0.9948
+  ]
+ },
+ "version": "v2.4-ela-1"
+}
