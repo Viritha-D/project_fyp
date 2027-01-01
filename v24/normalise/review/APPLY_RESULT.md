@@ -109,3 +109,42 @@ In both settings 23 queries change and there are 29 applied changes. No rejected
 - **Development queries:** no draft row appears in any development query.
 
 These numbers are from paper-derived and development queries. They are not an independent test. The 60 test queries were not used.
+
+## Offline run record (added 2027-01-01)
+
+### The first attempts, which were not used
+
+| Attempt | Script | Time (UTC, 2026-12-29) | Outcome |
+|---|---|---|---|
+| 1 | `run_step1_eval.py --verified-only` | 08:11:52 to 08:14:33 | finished; its result is byte-identical to the offline run |
+| 2 | `run_step1c_eval.py --verified-only` | 08:14:38 to about 08:23 | stopped by me before it finished; no output kept |
+
+**Host contacted:** both attempts logged the warning "You are sending unauthenticated requests to the HF Hub". That means the Hugging Face Hub, `huggingface.co`.
+
+**Purpose, as observed:** model version checks only. In the offline runs, the same loader logged the two requests it would otherwise have made, both metadata lookups for models already in the local cache:
+
+- `https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2`
+- `https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2`
+
+In both offline runs it then used the cached version. The logs show nothing else that touched the network.
+
+**Was query text sent? This cannot be confirmed from a guard record.** The first attempts ran before the socket guard was added, and nothing captured their network traffic. The logs are consistent with metadata lookups only: the embeddings and the cross-encoder are computed locally from cached weights. But that is what the library is expected to do, not something recorded for those attempts.
+
+### The runs that were used
+
+- **Offline settings:** `HF_HUB_OFFLINE=1` and `TRANSFORMERS_OFFLINE=1`, through an audit hook that refuses any socket connection and stops on any test-query file.
+- **Outcome:** both runs finished.
+- **What the guard shows:** it logs the files opened, not connection attempts. So it shows only that no connection error was raised, not a count of attempts. The loader's own messages show that offline mode stopped the Hub lookups before any connection.
+- **Check of the committed wrapper:** `run_offline_audited.py` is committed alongside this note. On 2027-01-01 the development-query run was repeated with it, and the result was byte-identical to `results_step1_phase2.json`.
+
+### Exact commands
+
+Run from the repository root, with the project's Python environment:
+
+```
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 python v24/normalise/review/run_offline_audited.py v24/run_step1_eval.py --verified-only
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 python v24/normalise/review/run_offline_audited.py v24/run_step1c_eval.py --verified-only
+```
+
+- **Why the wrapper is needed for Step 1c:** the plain command, `HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 python v24/run_step1c_eval.py --verified-only`, now stops at its own `rule_check`. `RULE_SHA256_1c.txt` holds the glossary hashes from before the review statuses were set. The wrapper replaces only that check, as the plan describes.
+- **Where output goes:** the scripts write `v24/results_step1_phase2.json` and `v24/results_step1c_paper_verified.json`. The committed copies are in this folder.
