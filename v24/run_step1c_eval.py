@@ -7,7 +7,9 @@ other folds' stored candidate rows, blend 0.5. The clean rankings must reproduce
 Reports hit@1, hit@5 and MRR, baseline vs normalised (paired bootstrap, 10,000 resamples, seed 42), and every applied
 change. The 55 development queries and the 60 independent-test queries are NOT used.
 
-  python v24/run_step1c_eval.py [--verified-only] [--fold-dir DIR]
+  python v24/run_step1c_eval.py [--include-draft] [--fold-dir DIR]
+Verified glossary rows only by default (--verified-only is accepted and means the same); --include-draft also uses
+draft rows. Rejected rows are never used.
 Writes v24/results_step1c_paper[_verified].json. All numbers are exploratory while any glossary entry is unverified.
 """
 
@@ -40,10 +42,14 @@ def rule_check():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--verified-only', action='store_true')
+    ap.add_argument('--verified-only', action='store_true', help='the default; kept for older commands')
+    ap.add_argument('--include-draft', action='store_true', help='also use glossary rows with status draft')
     ap.add_argument('--seeds', type=int, nargs='+', default=[42, 43])
     ap.add_argument('--fold-dir', default=str(Path(tempfile.gettempdir()) / 'v24_fold_indexes'))
     a = ap.parse_args()
+    if a.include_draft and a.verified_only:
+        ap.error('--include-draft and --verified-only contradict each other')
+    a.verified_only = not a.include_draft
     assert 'retrieval_v2' not in Path(a.fold_dir).resolve().parts, 'fold indexes must not be written under retrieval_v2/'
     import evaluate as ev
     import numpy as np

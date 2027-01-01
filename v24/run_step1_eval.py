@@ -5,8 +5,10 @@ Calls the frozen rankers unedited: recommend_v23.rank_batch_v23 (blend 0.5, prim
 (stacked). Metrics: the existing evaluate.per_query. Paired bootstrap: 10,000 resamples, seed 42 (standard library).
 Development queries only (queries_v2); the 60 independent-test queries are never read.
 
-  python v24/run_step1_eval.py                 # Phase 1: all glossary entries (exploratory, not quotable)
-  python v24/run_step1_eval.py --verified-only # Phase 2: only glossary entries with status 'verified'
+  python v24/run_step1_eval.py                 # Phase 2 (default): only glossary entries with status 'verified'
+  python v24/run_step1_eval.py --verified-only # the same; the flag is kept for older commands
+  python v24/run_step1_eval.py --include-draft # Phase 1: verified and draft entries (exploratory, not quotable)
+Rejected entries are never used.
 
 Writes v24/results_step1_phase1.json or v24/results_step1_phase2.json.
 """
@@ -108,8 +110,12 @@ def col(rows, m):
 # ------------------------------------------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--verified-only', action='store_true')
+    ap.add_argument('--verified-only', action='store_true', help='the default; kept for older commands')
+    ap.add_argument('--include-draft', action='store_true', help='also use glossary entries with status draft')
     a = ap.parse_args()
+    if a.include_draft and a.verified_only:
+        ap.error('--include-draft and --verified-only contradict each other')
+    a.verified_only = not a.include_draft
     phase = 2 if a.verified_only else 1
     g = json.loads(GLOSSARY.read_text(encoding='utf-8'))
     sha = hashlib.sha256(GLOSSARY.read_bytes()).hexdigest()
