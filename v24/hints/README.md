@@ -58,3 +58,19 @@ python v24/hints/make_spot_check.py
   glossary abbreviations (DE, GA, PSO, …). Spelling variants such as "optimisation" and "optimization", and versions
   such as "NSGA-II" and "Non-dominated Sorting Genetic Algorithm II", may stay separate.
 - **A count of papers says how often a pairing was reported,** not that it is a good choice.
+
+## Step 5B: benchmark family → algorithms (`STEP5B_CRITERIA.md`)
+
+This step adds new files only; `hints.json`, `build_hints.py` and `hints.py` are unchanged.
+
+- **Builder:** `build_family_algorithms.py` writes `algorithms_by_family.json` and its manifest. `--check` recomputes
+  every count from its listed rows, checks completeness and the under-5 rule, confirms `hints.json` is unchanged, and
+  confirms a rebuild is byte-identical.
+- **What it lists:** for each family with rows from at least 5 papers, at most 5 algorithms, each "reported in N papers"
+  and each with N ≥ 5.
+- **Lookup:** `family_algorithms.get_family_algorithms(family_id_or_name)`.
+- **Winners are not built.** `Winning_Strategy` equals `Algorithm_Name` in every row, so the source does not say which
+  algorithm won.
+- **Coverage is low**, because algorithm names are fragmented: most families have many algorithms with fewer than 5
+  papers each (the counts are in the manifest).
+- **Spot-check:** `spot_check_pack_algorithms.md` is pending human check.
