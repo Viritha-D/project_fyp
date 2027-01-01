@@ -1,0 +1,502 @@
+[
+ {
+  "question_id": "Q001",
+  "question": "How can an algorithm find the most efficient delivery routes for multiple vehicles while minimizing fuel consumption and total delivery time?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q002",
+  "question": "How can network resources be allocated efficiently to reduce interference and improve communication speed among connected devices?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q003",
+  "question": "How can an algorithm identify unusual patterns in large datasets without having predefined examples of every possible anomaly?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q004",
+  "question": "How can limited computing resources be distributed among multiple users and applications while maintaining efficiency and fairness?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q005",
+  "question": "How can multiple tasks be scheduled efficiently when they have different execution times, priorities and resource requirements?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q006",
+  "question": "How can hospital resources such as beds, medical equipment and staff be allocated efficiently to reduce patient waiting times and improve service quality?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q007",
+  "question": "How can warehouse storage locations be arranged to minimize the distance travelled by workers while collecting and packing products?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q008",
+  "question": "How can bus routes and departure schedules be optimized to reduce passenger waiting times and operating costs?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q009",
+  "question": "How can garbage collection routes be optimized to minimize fuel consumption and ensure timely waste collection across different areas?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q010",
+  "question": "How can water flow be optimized across a distribution network to reduce leakage, pressure imbalance and energy consumption?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q011",
+  "question": "How can an online retailer determine product prices dynamically based on customer demand, inventory levels and market conditions?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q012",
+  "question": "Applied – Renewable energy optimisation\nQuestion:\n\nI'm developing an optimisation algorithm to schedule the charging and discharging of a battery connected to a solar power system. The algorithm needs to minimise electricity costs while maintaining battery health and satisfying energy demand under changing weather conditions. Which test problems would you use to evaluate its performance?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q013",
+  "question": "Vehicle routing\nQuestion:\n\nI'm working on an evolutionary algorithm for planning delivery routes for a fleet of vehicles. Each vehicle has a limited capacity, and the algorithm needs to minimise total travel distance while satisfying delivery time constraints. What test problems would be suitable for evaluating this algorithm?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q014",
+  "question": "Neural network hyperparameter optimisation\nQuestion:\n\nI'm experimenting with an optimisation algorithm that automatically selects neural network hyperparameters, such as learning rate, batch size, and network depth. The search space contains both continuous and discrete variables, and evaluating each solution can be computationally expensive. Which test problems would help assess the algorithm's effectiveness?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q015",
+  "question": "Multimodal landscapes\nQuestion:\n\nI'm studying an optimisation algorithm that performs well on simple landscapes but sometimes gets trapped in local optima when the search space contains many competing solutions. I'd like to understand how well it maintains diversity and escapes local optima. What test problems would you recommend?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q016",
+  "question": "Scalability\nQuestion:\n\nI'm testing a population-based optimisation algorithm and want to understand how its performance changes as the number of decision variables increases. In particular, I'm interested in whether its convergence speed and solution quality deteriorate significantly in high-dimensional search spaces. Which test problems would be appropriate?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q017",
+  "question": "Noisy optimisation\nQuestion:\n\nI'm designing an optimisation algorithm for situations where objective function evaluations contain random noise. The algorithm should identify good solutions without being misled by unreliable fitness values. What test problems would you use to evaluate its robustness?\n\n",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q018",
+  "question": "Dynamic optimisation\nQuestion:\n\nI'm developing an evolutionary algorithm for an environment where the optimal solution changes over time rather than remaining fixed. For example, resource allocation requirements may change unexpectedly during the search process. I'd like to test whether the algorithm can adapt quickly and maintain good solutions after these changes. What test problems would you suggest?",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q019",
+  "question": "Expensive black-box optimisation\nQuestion:\n\nI'm working on an optimisation method where evaluating a candidate solution requires running a computationally expensive simulation. Since only a limited number of evaluations are affordable, the algorithm must make good decisions with a small evaluation budget. Which test problems would best represent this situation?",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q020",
+  "question": "Job-shop scheduling\nQuestion:\n\nI'm building a metaheuristic algorithm to schedule jobs across multiple machines in a manufacturing environment. Each job has a specific sequence of operations, and I want to minimise the total completion time while respecting machine constraints. What test problems would you use to assess the algorithm?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q021",
+  "question": "\nI'm testing an optimisation algorithm that needs to find solutions that remain effective even when some input parameters change unexpectedly. A solution with excellent performance under ideal conditions may become unsuitable when the actual operating conditions differ slightly. Which test problems would help evaluate the algorithm's ability to find robust solutions?",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q022",
+  "question": "Optimisation with expensive and conflicting objectives\nQuestion:\n\nI'm developing an optimisation algorithm for designing lightweight aircraft components, where reducing material weight can conflict with structural strength, fatigue resistance, and manufacturing cost. Each candidate design requires several expensive simulations, and some objectives may contradict one another. What test problems would you use to evaluate whether the algorithm can find a diverse set of high-quality trade-off solutions?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q023",
+  "question": "Deceptive optimisation landscapes\nQuestion:\n\nI'm investigating an evolutionary algorithm that sometimes converges very quickly but ends up far away from the global optimum. I suspect the search landscape contains misleading regions that reward locally promising decisions while making it difficult to reach the actual best solution. Which test problems would help investigate this behaviour?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q024",
+  "question": "Optimisation with disconnected feasible regions\nQuestion:\n\nI'm designing an optimisation algorithm for problems where feasible solutions are separated into several disconnected regions, with large portions of the search space violating constraints. I want to investigate whether the algorithm can discover different feasible regions instead of becoming trapped in the first one it finds. What test problems would be appropriate?",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q025",
+  "question": "Variable interaction and non-separability\nQuestion:\n\nI'm testing an optimisation algorithm on problems where changing one decision variable can significantly affect the usefulness of several other variables. I want to understand whether the algorithm can identify and exploit these dependencies rather than optimising variables as though they were independent. Which test problems would expose this weakness?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q026",
+  "question": "optimisation with expensive human evaluations\nQuestion:\n\nI'm developing an optimisation approach for designing ergonomic products, where evaluating a candidate design involves collecting feedback from human participants rather than calculating a simple mathematical objective. The evaluations are expensive, subjective, and sometimes inconsistent between participants. What test problems or experimental setups would you recommend for evaluating such an algorithm?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q027",
+  "question": "Optimisation with changing decision-space dimensions\nQuestion:\n\nI'm investigating an optimisation algorithm for problems where the number of decision variables can change during the optimisation process. For example, new design components may be introduced or existing components may become irrelevant as the problem evolves. I want to evaluate whether the algorithm can adapt its representation and continue searching effectively without restarting completely. Which test problems would be suitable?",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q028",
+  "question": "LoRA matrix decomposition\nHow can we optimally split a large weight update matrix into two smaller low-rank matrices while minimizing reconstruction error and computational cost? Can different initialization and matrix-splitting strategies improve the final solution?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q029",
+  "question": "How can an optimization algorithm avoid getting trapped in local optima when searching for the best solution in a large search space?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q030",
+  "question": "Federated learning client selection\n\nHow can we select the best clients in a federated learning system when clients have different computing capabilities, network speeds, and data distributions? The goal is to minimize training time while maintaining model accuracy.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q031",
+  "question": "Smart traffic signal optimization\n\nHow can traffic signal timings be optimized dynamically at multiple connected intersections to reduce vehicle waiting time, congestion, and overall travel time? How can the algorithm adapt when traffic density changes unexpectedly?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q032",
+  "question": "Industrial IoT resource allocation\n\nHow can computing and communication resources be optimally allocated among multiple Industrial IoT devices with limited energy and processing capabilities? The objective is to minimize latency and energy consumption while satisfying system constraints.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q033",
+  "question": "Dynamic rank selection in LoRA\n\nHow can the rank of low-rank matrices be dynamically selected during model fine-tuning instead of using a fixed rank? Can an optimization method allocate ranks to different layers based on their contribution to model performance?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q034",
+  "question": "Edge computing task scheduling\n\nHow can tasks generated by multiple IoT devices be optimally distributed between local edge devices and cloud servers? The objective is to minimize execution latency, energy consumption, and communication overhead.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q035",
+  "question": "Federated learning communication optimization\n\nHow can communication between clients and a central server be reduced during federated learning without significantly affecting model convergence and accuracy? Can update compression and selective communication be jointly optimized?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q036",
+  "question": "Multi-objective optimization\nYour question:\nHow can an optimization algorithm handle conflicting objectives such as minimizing execution time, energy consumption, and resource usage simultaneously? How can we identify solutions that provide a good trade-off between these objectives?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q037",
+  "question": "How can an evolutionary algorithm optimize a large number of strategy parameters when some parameters have a much greater impact on the final performance than others?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q038",
+  "question": "How can cooperative coevolution improve optimization when a problem contains multiple groups of interdependent decision variables?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q039",
+  "question": "How can an optimization algorithm adapt to changing environments where a strategy that performs well in one situation may perform poorly in another?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q040",
+  "question": "How can an optimization algorithm balance exploration and exploitation when evaluating each solution is computationally expensive?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q041",
+  "question": "How can an evolutionary algorithm evaluate solutions reliably when their fitness changes depending on the opponent or the environment they are tested against?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q042",
+  "question": "How can an algorithm identify which decision variables contribute most to the overall fitness of a solution and allocate more search effort to them?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q043",
+  "question": "How can evolutionary algorithms handle optimization problems where the evaluation of each candidate solution requires running a complex simulation?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q044",
+  "question": "How can an evolutionary algorithm avoid selecting solutions that perform well against one opponent but poorly against other possible opponents?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q045",
+  "question": "How can population-based algorithms balance maintaining diverse solutions with selecting the best-performing individuals for the next generation?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q046",
+  "question": "How can I choose the number of hash tables and hash functions in locality-sensitive hashing (LSH) to find similar items quickly without missing too many useful matches? I want to balance retrieval quality, memory use, and query time.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q047",
+  "question": "How can I tune the clustering threshold in BIRCH when I have limited memory? I want to keep useful cluster structure while avoiding too many small summaries.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q048",
+  "question": "How can I choose the fading rate in DenStream when clusters change over time? I want it to detect new patterns quickly without forgetting useful older patterns too soon.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q049",
+  "question": "How do inertia and the attraction toward personal and global best positions affect premature convergence in particle swarm optimisation (PSO)? Under what conditions does the swarm lose diversity too early?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q050",
+  "question": "Can PSO help select clustering parameters when each candidate setting takes a long time to evaluate? I want to find useful settings with a limited number of evaluations.",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q051",
+  "question": "How can I choose the neighbourhood radius and minimum number of points in DBSCAN when different clusters have different densities? I want to avoid merging separate groups or treating sparse groups as noise.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q052",
+  "question": "How should I balance mutation and crossover in a genetic algorithm for scheduling tasks with deadlines? I want to reduce late tasks while keeping every proposed schedule feasible.",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q053",
+  "question": "How can I choose a cooling schedule for simulated annealing when I have a fixed computation budget? I want enough exploration to escape poor local solutions while still allowing the search to settle.",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q054",
+  "question": "objective optimisation with disconnected Pareto fronts\nI'm developing a decomposition-based evolutionary algorithm for a multi-objective optimisation problem where the objectives have conflicting search directions and the Pareto-optimal region may consist of multiple disconnected components. I need test problems that can reveal whether the algorithm maintains diversity across the entire Pareto front rather than converging prematurely to only one region.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q055",
+  "question": "Constrained optimisation with narrow feasible regions\nI'm evaluating an adaptive penalty-based evolutionary algorithm on problems where the feasible region occupies only a very small portion of the overall search space. I want to investigate whether the algorithm can maintain a balance between constraint satisfaction and objective improvement without losing population diversity or becoming trapped near infeasible boundaries.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q056",
+  "question": "Large-scale optimisation with overlapping variable groups\nI'm working on a cooperative co-evolutionary algorithm that decomposes a high-dimensional optimisation problem into smaller interacting subcomponents. However, the performance of the decomposition depends heavily on identifying variable interactions correctly, so I need test problems with overlapping variable dependencies and non-uniform interaction structures.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q057",
+  "question": "Deceptive landscapes and linkage learning\nI'm investigating whether linkage-learning evolutionary algorithms can identify epistatic relationships between decision variables when the globally optimal configuration is deliberately difficult to reach through local improvements. I need problem instances with tunable deception and interaction order to distinguish genuine linkage discovery from performance gains caused by population size or mutation rate.",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q058",
+  "question": "ll-conditioning and rotational invariance\nI'm comparing covariance-adaptation strategies in evolutionary algorithms, particularly how effectively they learn search directions when the objective landscape contains strongly correlated variables and eigenvalues spanning several orders of magnitude. I want to distinguish algorithms that genuinely adapt their sampling distributions from those that perform well only when the coordinate system is aligned with the principal search directions.",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q059",
+  "question": "Niching and preservation of multiple global optima\nI'm studying population-based algorithms designed to locate multiple globally optimal solutions in a single run rather than returning only one best candidate. I need landscapes with controllable basin sizes, unequal peak heights, and varying distances between optima to evaluate whether niching mechanisms can preserve distinct solution clusters without sacrificing solution accuracy.",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q060",
+  "question": "Neutrality, plateaus and evolvability\nI'm analysing how neutral regions in a fitness landscape influence the evolvability of mutation-based search algorithms. I want to investigate whether populations can exploit neutral networks to reach better regions of the search space, particularly when improvements are separated by large plateaus and fitness-changing mutations are relatively rare.",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q061",
+  "question": "Dynamic multi-objective optimisation with changing Pareto sets\nI'm designing an evolutionary algorithm for multi-objective environments in which changes to objective functions or constraints cause the Pareto-optimal set itself to move over time. I want to assess how effectively the algorithm detects environmental changes, reuses previously learned population information, and restores convergence and diversity without restarting the entire search process.",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q062",
+  "question": "Mixed-variable optimisation with conditional dependencies\nI'm developing an evolutionary search method for engineering design spaces containing continuous, integer, categorical, and conditional decision variables. Some design choices activate or deactivate other variables, creating irregular search spaces where conventional real-valued variation operators may generate invalid or meaningless solutions. I need test problems that expose these representation and feasibility challenges.",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q063",
+  "question": "Bilevel optimisation with competing decision-makers\nI'm investigating evolutionary algorithms for bilevel optimisation, where an upper-level decision-maker selects a solution while anticipating the optimal response of a lower-level decision-maker. I need test problems with non-convex lower-level objectives and potentially multiple follower-optimal solutions to evaluate whether the algorithm correctly handles the nested dependency rather than simply optimising both levels independently.",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q064",
+  "question": "Surrogate-assisted evolutionary optimisation\nI'm implementing a surrogate-assisted evolutionary algorithm for expensive engineering design problems where only a limited number of exact objective evaluations are affordable. I'm interested in testing how well the algorithm balances surrogate uncertainty and predicted fitness when selecting candidates for expensive evaluation, particularly when the surrogate becomes inaccurate in unexplored regions.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q065",
+  "question": "Robust optimisation under parameter uncertainty\nI'm developing an evolutionary algorithm for robust design optimisation where the objective function depends on uncertain environmental and operating parameters. Rather than finding a solution that performs exceptionally under one nominal condition, I want to identify solutions that maintain acceptable performance across a range of possible scenarios.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q066",
+  "question": "Co-evolutionary optimisation with competing populations\nI'm developing a competitive co-evolutionary algorithm in which two interacting populations continuously influence each other's fitness landscape. I want to investigate whether the algorithm can avoid cycling behaviour and maintain meaningful evolutionary progress when improvements in one population repeatedly invalidate the adaptations of the other.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q067",
+  "question": "Self-adaptation of mutation and crossover parameters\nI'm comparing self-adaptive evolutionary strategies where mutation strength and recombination parameters evolve alongside the candidate solutions. I want to understand whether the algorithm can automatically adjust its exploration intensity across different stages of optimisation, especially when the landscape transitions from broad search regions to narrow convergence basins.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q068",
+  "question": "Population sizing and genetic drift\nI'm studying the relationship between population size, selection intensity, and genetic drift in genetic algorithms operating on deceptive combinatorial landscapes. I want to identify test problems where small populations lose useful building blocks prematurely, while excessively large populations introduce unnecessary computational overhead.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q069",
+  "question": "Discontinuous and non-smooth optimisation landscapes\nI'm evaluating evolutionary algorithms on objective functions that contain discontinuities, sharp ridges, and non-differentiable regions. Since gradient-based information is unreliable or unavailable in these environments, I want to examine whether population-based search can consistently locate global optima without becoming trapped around discontinuity boundaries or narrow feasible regions",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q070",
+  "question": "Algorithm performance under limited evaluation budgets\nI'm investigating how different evolutionary algorithms behave when their total objective-function evaluation budget is extremely restricted. I want problems where convergence speed matters more than eventual asymptotic accuracy, allowing me to determine whether initialization strategies, offspring generation policies, and early selection decisions have a measurable influence on final solution quality",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q071",
+  "question": "Transfer learning across related optimisation landscapes\nI'm exploring an evolutionary optimisation framework that transfers useful population information and learned search distributions from previously solved problems to new but structurally related problems. I want to evaluate whether transferred knowledge accelerates convergence or negatively biases the search when the target problem has different variable interactions, local optima, or landscape characteristics",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q072",
+  "question": "Optimisation with disconnected feasible regions and hidden constraints\nI'm developing an evolutionary algorithm for black-box optimisation where feasibility cannot be determined through an explicit mathematical constraint function. The feasible search space may contain several disconnected regions, and candidate solutions can fail expensive external validation procedures, so I want to evaluate how effectively the algorithm learns feasible regions while continuing to improve objective quality.",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q073",
+  "question": " I'm testing a genetic algorithm for routing a fleet of delivery vans where each customer has a strict time window and vans have limited carrying capacity. I want to minimise both the total distance driven and the number of late deliveries. What test instances should I run it on to check if it scales well?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q074",
+  "question": " I built a particle swarm variant to tune the hyperparameters of a deep neural network, mixing continuous values like learning rate with discrete choices like number of layers and activation functions. Each evaluation takes a few minutes, so my total budget is quite small. What should I benchmark this against without burning huge compute?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q075",
+  "question": "I'm working on an evolutionary algorithm that decides whether to run incoming IoT sensor tasks locally, on a nearby edge server, or in the cloud. It needs to balance energy consumption, latency, and deadline misses under tight bandwidth limits. Are there standard optimisation benchmarks for this kind of multi-objective scheduling setup?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q076",
+  "question": " I modified a differential evolution algorithm to handle rotated, ill-conditioned continuous functions where the variables are heavily dependent on each other. I want to see how badly performance drops when the dimension goes from 10 up to 100 compared to separable problems. What suite gives a clean comparison for this?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q077",
+  "question": "I'm studying how well a new mutation operator escapes local optima on binary search spaces that have huge plateaus and deceptive traps. The problem is strictly discrete (bitstrings), and I want to measure both convergence speed and whether the algorithm gets stuck permanently. What classic test problems should I use?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q078",
+  "question": "I want to evaluate a new reference-point selection mechanism for an evolutionary algorithm dealing with 5 to 10 conflicting objectives at the same time. Specifically, I want to test whether it maintains good diversity across disconnected or degenerate Pareto fronts. Which benchmark suite is best for stress-testing this?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q079",
+  "question": "I'm designing an optimiser for a network routing setup where the link costs don't just change over time—they actively worsen on the exact paths my algorithm picks most often, like a congestion or adversarial effect. The optimal solution shifts specifically in response to my own search trajectory. Is there any standard benchmark that models this?",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q080",
+  "question": " I'm using an interactive genetic algorithm to evolve UI colour palettes where a human picks their favourite layout every generation. The feedback is noisy, sometimes inconsistent over time, and I only get about 50 evaluations before the user gets tired. What benchmark could I use to test my surrogate model offline before running user studies?",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q081",
+  "question": "My algorithm evolves the topology and weights of a small supply-chain network where the number of nodes, edges, and even the type of each node can change during mutation. Solutions can't be represented as fixed-length vectors or simple trees, and evaluating an invalid graph requires a heavy repair step. What test problem would fit this?",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q082",
+  "question": "How can evolutionary algorithms optimize game strategies when the effectiveness of a strategy depends on the actions of other players?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q083",
+  "question": "How can an optimization algorithm identify and recover from premature convergence when the population becomes too similar before finding a good solution?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q084",
+  "question": "How can multiple subpopulations exchange useful information without becoming too similar and losing their individual diversity?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q085",
+  "question": "How can an optimization algorithm find robust solutions that perform consistently well across different environments instead of performing exceptionally well in only one environment?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q086",
+  "question": "How can an evolutionary algorithm decide how much computational time to allocate to different candidate solutions when evaluating all of them is expensive?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q087",
+  "question": "How can an evolutionary algorithm maintain good solutions from earlier generations while still exploring completely new regions of the search space?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q088",
+  "question": "How can cooperative optimization divide a complex problem into smaller tasks without losing important information shared between those tasks?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q089",
+  "question": "How can an evolutionary algorithm reuse knowledge from previous optimization runs to reduce the time required to find good solutions in a new but similar problem?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q090",
+  "question": "Fitness-distance correlation and search difficulty\nI'm investigating the relationship between fitness-distance correlation and the effectiveness of population-based evolutionary search. I need problem instances where the correlation between a candidate's objective value and its distance from the global optimum varies significantly, including landscapes where locally improving solutions provide misleading information about the location of the global optimum. Which test problems would allow me to quantify how landscape deceptiveness affects evolutionary search efficiency?",
+  "kind": "Unusual"
+ },
+ {
+  "question_id": "Q091",
+  "question": "Hessian spectrum and anisotropic search geometry\nI'm analysing how the eigenvalue distribution of the Hessian affects the convergence behaviour of covariance-adaptive evolutionary algorithms. In particular, I want to distinguish between landscapes with extreme conditioning, curved narrow valleys, and spatially varying local geometry, where a single global covariance estimate may not adequately represent the search distribution. Which test problems would be appropriate for evaluating the limitations of covariance adaptation under these conditions?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q092",
+  "question": "Neutrality and information loss in evolutionary search\nI'm studying evolutionary algorithms operating on landscapes where large sets of distinct genotypes map to identical fitness values. My main interest is understanding whether neutral mutations preserve useful structural information or progressively destroy genetic diversity, particularly when fitness improvements require traversing long neutral networks before reaching an improving region. Which test problems can expose the interaction between neutrality, mutational robustness, and evolvability?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q093",
+  "question": "Premature convergence and loss of population entropy\nI'm investigating whether population diversity can be characterised through information-theoretic measures rather than conventional distance-based metrics alone. I want to evaluate evolutionary algorithms on problems where the population may retain substantial numerical variance while losing meaningful structural diversity, making conventional diversity indicators misleading predictors of premature convergence. Which problem classes would be suitable for studying this distinction?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q094",
+  "question": "Critical mutation rates and evolutionary phase transitions\nI'm studying how changes in mutation intensity affect the transition between stable population convergence and randomised search behaviour. I want test landscapes where the relationship between mutation rate, population size, selection pressure, and problem structure can reveal critical transitions in the algorithm's ability to preserve and propagate useful genetic material. Which problems would provide a meaningful basis for analysing these evolutionary phase transitions?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q095",
+  "question": ". Recombination under epistatic variable interactions\nI'm evaluating whether recombination operators can preserve beneficial variable dependencies when the fitness contribution of individual variables is strongly context-dependent. I am particularly interested in cases where conventional crossover disrupts high-quality building blocks, and where the effectiveness of recombination depends on accurately identifying the underlying linkage structure. Which benchmark problems would help distinguish linkage-aware recombination from standard crossover strategies?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q096",
+  "question": "Runtime complexity and black-box optimisation limits\nI'm investigating the relationship between problem structure and the expected optimisation time of different evolutionary operators under restricted information access. I want to compare how algorithms behave when they can only use objective evaluations and cannot exploit gradients, explicit structural information, or problem-specific heuristics, particularly on problems with different black-box complexity characteristics. Which test problems would be suitable for empirically studying the relationship between operator design, query complexity, and optimisation difficulty?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q097",
+  "question": "Multi-fidelity optimisation with biased low-cost evaluations\nI'm developing a multi-fidelity evolutionary algorithm in which candidate solutions can be evaluated using computationally inexpensive approximations or expensive high-accuracy simulations. The challenge is that low-fidelity evaluations may systematically misrank candidates rather than simply introduce random noise, potentially causing the population to converge towards misleading regions. Which test problems would allow me to investigate fidelity-dependent ranking errors, evaluation allocation, and the effectiveness of adaptive promotion strategies?",
+  "kind": "Applied"
+ },
+ {
+  "question_id": "Q098",
+  "question": "Evolvability under changing genotype-phenotype mappings\nI'm studying evolutionary systems in which the mapping between encoded candidate solutions and their resulting phenotypic behaviour can change or become highly nonlinear. I want to investigate how representation redundancy, genotype connectivity, and local mutational neighbourhoods influence the ability of an evolutionary algorithm to discover beneficial phenotypic changes without destroying previously acquired structural information. Which problem classes would provide suitable test cases for studying these representation-dependent evolutionary effects?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q099",
+  "question": "Coevolutionary arms races and objective non-stationarity\nI'm investigating competitive coevolutionary systems in which the fitness of an individual is determined by its performance against an evolving opponent population rather than a fixed objective function. A major concern is that apparent evolutionary progress may result from changes in the opponent population instead of genuine improvements in absolute solution quality, leading to cycling, forgetting, and deceptive fitness improvements. Which test environments would allow me to evaluate historical evaluation, opponent diversity, and long-term evolutionary progress?",
+  "kind": "Theory"
+ },
+ {
+  "question_id": "Q100",
+  "question": "Search space topology and disconnected basins of attraction\nI'm investigating how the topological structure of an optimisation landscape influences the ability of evolutionary algorithms to transition between distinct basins of attraction. In particular, I want to study problems where high-quality solutions are separated by low-fitness barriers, narrow connecting regions, or disconnected feasible components, making conventional mutation and recombination operators ineffective at transferring useful genetic information between regions. Which test problems would be appropriate for evaluating basin connectivity, barrier-crossing ability, and global exploration efficiency?",
+  "kind": "Applied"
+ }
+]
