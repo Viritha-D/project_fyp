@@ -4,7 +4,7 @@ import json
 import os
 import sys
 
-ROOT = '/home/user/project_fyp'
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))   # repository root
 for p in ('retrieval_v2', 'retrieval_v2/evaluation', 'retrieval_v2/v22', 'app'):
     sys.path.insert(0, f'{ROOT}/{p}')
 OUT = os.environ['REG_OUT']
