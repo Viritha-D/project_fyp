@@ -1,0 +1,87 @@
+{
+ "note": "regression check only, never used for evaluation",
+ "about": "Written for v24 Step 0 (ROLLBACK.md) by the assistant, not taken from any evaluation set (not the 60 independent test queries, the 55 development queries, the 400 Step 2 queries or the 100 human questions). Used only to check that the app's ranking output stays byte-identical.",
+ "n_queries": 20,
+ "queries": [
+  {
+   "id": "R01",
+   "text": "continuous single-objective optimisation of a smooth multimodal function with 30 real-valued variables"
+  },
+  {
+   "id": "R02",
+   "text": "multi-objective optimisation with three conflicting objectives and a concave Pareto front"
+  },
+  {
+   "id": "R03",
+   "text": "travelling salesman tour over 200 cities using a permutation representation"
+  },
+  {
+   "id": "R04",
+   "text": "job shop scheduling that minimises makespan with machine and precedence constraints"
+  },
+  {
+   "id": "R05",
+   "text": "feature selection for high-dimensional gene expression classification with a binary string encoding"
+  },
+  {
+   "id": "R06",
+   "text": "symbolic regression with tree-based genetic programming on noisy data"
+  },
+  {
+   "id": "R07",
+   "text": "vehicle routing with time windows and a limited fleet of capacitated trucks"
+  },
+  {
+   "id": "R08",
+   "text": "hyperparameter tuning of a neural network treated as expensive black-box optimisation"
+  },
+  {
+   "id": "R09",
+   "text": "large-scale continuous optimisation with one thousand decision variables and partial separability"
+  },
+  {
+   "id": "R10",
+   "text": "dynamic optimisation where the fitness landscape changes every few hundred evaluations"
+  },
+  {
+   "id": "R11",
+   "text": "constrained engineering design of a pressure vessel with mixed integer and continuous variables"
+  },
+  {
+   "id": "R12",
+   "text": "bit string problem where fitness counts the number of ones, for runtime analysis of simple evolutionary algorithms"
+  },
+  {
+   "id": "R13",
+   "text": "many-objective optimisation with ten objectives and a scalable number of decision variables"
+  },
+  {
+   "id": "R14",
+   "text": "quadratic assignment of facilities to locations minimising flow times distance"
+  },
+  {
+   "id": "R15",
+   "text": "evolving controllers for a simulated robot walking task with neuroevolution"
+  },
+  {
+   "id": "R16",
+   "text": "portfolio selection balancing expected return against risk with cardinality constraints"
+  },
+  {
+   "id": "R17",
+   "text": "expensive optimisation with surrogate models when only a few hundred function evaluations are allowed"
+  },
+  {
+   "id": "R18",
+   "text": "multimodal optimisation that must locate several global optima at once with niching"
+  },
+  {
+   "id": "R19",
+   "text": "real-parameter benchmark comparison of differential evolution variants on shifted rotated functions"
+  },
+  {
+   "id": "R20",
+   "text": "bin packing of items of varying sizes into the fewest containers using a grouping encoding"
+  }
+ ]
+}

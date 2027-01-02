@@ -1,0 +1,90 @@
+{
+ "about": "Step 0 rollback record (v24/ROLLBACK.md). Recorded 2027-01-02 (UTC).",
+ "main_commit": "3ff62f5",
+ "main_contains_app": false,
+ "v24dev_head_at_recording": "749c0fb",
+ "tags": {
+  "rollback-app-2456191": {
+   "commit": "2456191",
+   "what": "last commit that changed the app; app files identical to v2.4-dev 749c0fb"
+  },
+  "rollback-v24dev-pre-eval": {
+   "commit": "749c0fb",
+   "what": "v2.4-dev before any v2.4 evaluation step"
+  }
+ },
+ "tag_not_created": {
+  "rollback-app-main-3ff62f5": "main (3ff62f5) contains no app.py or app files; a rollback tag there would restore no app"
+ },
+ "tags_on_remote": false,
+ "push_tags_setting": "NO",
+ "app_files_sha256": {
+  "read_at_startup_gallery_mode": {
+   "app.py": "3c6f21ac21cbbc51672cd6c043135369e89cc8fff624776eb5a4e613e50fbbd4",
+   "app/streamlit_app.py": "ad289fb7f9af81c3dbb0a76389e74aef0508d472d59f859354ed4f0d53660a84",
+   "app/core.py": "277d6620143b15c66f2658bfb485b660f9aefb9e90e2415615f85db2d18990b4",
+   "app/site_data.json": "97124f2f3ef0f4fd3848bf3aa98e382aba41e6ff5055bdbed18f07743fc9fc3b",
+   "app/gallery.json": "dafc70fcef9b2b785540c0ce6365de0f0bc29ce78d194125bce51514d3cd43ea",
+   "app/demo_inputs.json": "1979795e9b7df5204ecc6d074a7ddc6929fd34409f4ce8b956207d760c35bab0",
+   "retrieval_v2/evaluation/FROZEN_HASHES_v23.txt": "a58b851a5dcf55a1bb375aaab8d252ae77b11cd141ec2f6128a73236611fb155",
+   "retrieval_v2/recommend_v23.py": "48a52c2966e3c30fa6f5c11bea094f380329f8d4b331f0ea7023bbdde414a3fe"
+  },
+  "added_by_live_mode_ranking": {
+   "app/live.py": "007706b2defa2a82719a93827505411941a6e24807b125e3724643b4da0be665",
+   "entity_embeddings_v2.npy": "05bc9a29d12e6ef2d893da6fb99db1625c2544c0e298a44deaa90363736bd0e1",
+   "entity_ids_order_v2.txt": "11d341ef398cc03ed7118ebd9b71d07cf06acbfd5ee2029d03710519aaa02e59",
+   "entity_notes_v2.json": "429353214edb0a9b4ec7e48bfd9779417bd066b8b4828de477b6c51dda353791",
+   "entity_to_family_v5.csv": "fe97735e7cb3b205c0f8fbe71aabfcaf68b30009440be34dc685402101a39700",
+   "families_v5.json": "0bc4dccb2aa69d638b8629637334750168e535a9fe6d147063ea6f5d26adc2d1",
+   "family_notes_v5.json": "4a4c7ffa386e161d86bcc256dcb58765544acedfd146d672e49f05c13d34168b",
+   "paper_embeddings.npy": "fe085978336570f51fa62b77713dfb28023ac5ddccb5389d572dc49d9e4c683c",
+   "paper_to_entity_map_v2.csv": "abe4c16683529fb1a33c5aa3c94069f0aa8c1accee4521ca9fdc669c5159c73a",
+   "papers_master_with_matching_text_v2.csv": "d044beaf46234641241c75dd6d66109809a9bf92a7b87ddab7e08c62c0c8b7af",
+   "problem_entities_enriched_v2.json": "46e0f3d6d95e654151aee5783b165af7c211dbdabb89cf42e5a2c41f5ab2c6f2",
+   "retrieval_v2/config.json": "91049e910e497ce940938d9e7915cfe350e66b9f2b7f70549fe9f15b509b2767",
+   "retrieval_v2/v21_model.json": "693077aacaf6992b95072a6ca87a206fb39def398776ce8cb97904a439146aae",
+   "retrieval_v2/v22/v22_selection.json": "4a0ddb56d1bc0acfd8746f77f6f5c30f0f9e1f52c3c97cddf649d9aa2a45543a"
+  }
+ },
+ "app_files_identical_2456191_vs_749c0fb": true,
+ "app_files_in_git_lfs": [],
+ "frozen_hashes": {
+  "retrieval_v2/evaluation/FROZEN_HASHES.txt": "20/20 OK",
+  "retrieval_v2/evaluation/FROZEN_HASHES_v23.txt": "19/19 OK",
+  "checked": "start, midway and end of Step 0"
+ },
+ "python": "3.13.18",
+ "streamlit": "1.67.0",
+ "other_versions_in_venv": {
+  "sentence-transformers": "6.2.0",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1"
+ },
+ "healthy_launch": {
+  "command": "env -u DEMO_MODE streamlit run app.py --server.headless true --server.port PORT --server.address 127.0.0.1",
+  "expect": "GET /_stcore/health returns ok; the gallery shows 6 of 6 items with content; 0 page exceptions; footer 'Mode: precomputed' and recommend_v23.py sha256 matches FROZEN_HASHES_v23.txt"
+ },
+ "smoke_test_749c0fb": {
+  "health": "ok",
+  "gallery_items": "6/6",
+  "exceptions": 0
+ },
+ "rollback_drill_2456191": {
+  "worktree": "/tmp/evolve_rollback_drill (removed)",
+  "app_py_sha256_matches": true,
+  "app_files_matching": "22/22",
+  "health": "ok",
+  "gallery_items": "6/6",
+  "exceptions": 0
+ },
+ "regression": {
+  "queries": "v24/regression/regression_queries.json",
+  "queries_sha256": "0eca02a532181aec69fd029e1324746efddaa8ca199c17e25906894793090082",
+  "baseline": "v24/regression/baseline_outputs_v23.json",
+  "baseline_sha256": "8a992d7dadcd70206e980784c204a70c846f02b1d6f161c2535a6c27659d3454",
+  "function": "retrieval_v2/recommend_v23.py recommend_v23(query, k=5), the ranking app/live.py returns",
+  "runs": "three separate offline processes, byte-identical",
+  "v24_modules_imported": false
+ }
+}
